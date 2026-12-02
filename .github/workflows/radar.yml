@@ -2,8 +2,8 @@ name: Radar de vuelos
 
 on:
   schedule:
-    # Cada 3 horas, madrugada incluida (02:35, 05:35 ... 23:35 hora Tucumán).
-    - cron: "35 2-23/3 * * *"
+    # Cada 10 minutos, día y noche.
+    - cron: "*/10 * * * *"
   workflow_dispatch: {}
   push:
     branches: [main]
@@ -20,7 +20,7 @@ concurrency:
 jobs:
   radar:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 9
     steps:
       - uses: actions/checkout@v4
 

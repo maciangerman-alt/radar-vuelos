@@ -24,6 +24,8 @@ DATA = Path(__file__).parent / "data"
 HIST = DATA / "historial.json"
 ESTADO = DATA / "estado.json"
 RESUMEN = DATA / "resumen.md"
+ULTIMA = DATA / "ultima.json"
+ALERTAS = DATA / "alertas.json"
 
 AHORA = datetime.now(timezone.utc)
 
@@ -181,12 +183,28 @@ def main() -> int:
     aviso = evaluar(hist, nuevos, estado)
     if aviso:
         notificar(aviso)
+        alertas = cargar(ALERTAS, [])
+        alertas.append({k: aviso[k] for k in ("origen", "destino", "hub", "ida", "vuelta",
+                        "precio", "moneda", "aerolinea", "escalas", "nivel", "nacional",
+                        "total", "visto", "mediana", "piso_previo")}
+                       | {"link": link_google(aviso["origen"], aviso["destino"],
+                                              aviso["ida"], aviso["vuelta"])})
+        guardar(ALERTAS, alertas[-50:])
         estado["ultimo_aviso"] = {"total": aviso["total"], "visto": aviso["visto"],
                                   "clave": clave(aviso)}
 
     guardar(HIST, hist)
     guardar(ESTADO, estado)
     escribir_resumen(hist, len(nuevos), len(cola))
+    guardar(ULTIMA, {"hora": AHORA.isoformat(timespec="minutes"), "intentadas": len(cola),
+                     "con_precio": len(nuevos), "aviso": bool(aviso),
+                     "observaciones": len(hist), "aprendizaje": C.MIN_OBSERVACIONES,
+                     "resultados": [{k: o[k] for k in ("origen", "destino", "hub", "ida",
+                                    "vuelta", "precio", "nacional", "nacional_estimado",
+                                    "total", "moneda", "aerolinea", "escalas", "nivel")}
+                                   for o in sorted(nuevos, key=lambda o: o["total"])]})
+    if not ALERTAS.exists():
+        guardar(ALERTAS, [])
     print(f"Listo: {len(nuevos)} precios nuevos, historial {len(hist)}. Aviso: {bool(aviso)}")
     return 0
 

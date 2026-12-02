@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Radar de vuelos a Brasil</title>
+<meta name="theme-color" content="#0b3d2e">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛫</text></svg>">
+<style>
+  :root{
+    --bg:#f4f1ea; --card:#fffdf8; --ink:#16231d; --muted:#6b756f; --line:#e3ddd0;
+    --verde:#0b6e4f; --verde-2:#e3f2ea; --amarillo:#f2c230; --rojo:#c8342b; --rojo-2:#fbe9e7;
+    --azul:#1f5fa8;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#0f1512; --card:#18201c; --ink:#eef2ee; --muted:#9aa59e; --line:#28332d;
+      --verde:#3fc28f; --verde-2:#173527; --rojo:#ff6b5e; --rojo-2:#3a1c19; --azul:#7fb2ff; }
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font:15px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+    padding:env(safe-area-inset-top) 0 40px}
+  .wrap{max-width:720px;margin:0 auto;padding:16px}
+  header{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:6px 0 14px}
+  h1{font-size:22px;line-height:1.1;margin:0;letter-spacing:-.02em}
+  h1 small{display:block;font-size:13px;font-weight:500;color:var(--muted);letter-spacing:0;margin-top:4px}
+  h2{font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin:26px 0 10px}
+  .pill{font-size:12px;font-weight:600;padding:6px 10px;border-radius:999px;white-space:nowrap;
+    background:var(--verde-2);color:var(--verde)}
+  .pill.warn{background:#fff3cf;color:#8a6500}
+  .pill.bad{background:var(--rojo-2);color:var(--rojo)}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}
+  .hero{background:var(--verde);color:#fff;border:0;position:relative;overflow:hidden}
+  .hero .lbl{font-size:12px;text-transform:uppercase;letter-spacing:.1em;opacity:.8}
+  .hero .precio{font-size:44px;font-weight:800;letter-spacing:-.03em;margin:4px 0 2px}
+  .hero .ruta{font-size:18px;font-weight:600}
+  .hero .det{opacity:.85;font-size:14px;margin-top:6px}
+  .hero a.btn{display:inline-block;margin-top:14px;background:var(--amarillo);color:#1b1500;
+    font-weight:700;text-decoration:none;padding:10px 16px;border-radius:12px}
+  .alerta{background:var(--rojo-2);border:1px solid var(--rojo);border-radius:14px;padding:14px;margin-bottom:10px}
+  .alerta b{color:var(--rojo)}
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:10px}
+  .stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px}
+  .stat .n{font-size:22px;font-weight:800}
+  .stat .t{font-size:12px;color:var(--muted)}
+  .filtros{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+  .chip{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;
+    padding:7px 12px;font:inherit;font-size:13px;cursor:pointer}
+  .chip.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+  .fila{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);
+    text-decoration:none;color:inherit}
+  .fila:last-child{border-bottom:0}
+  .pos{width:26px;height:26px;border-radius:8px;background:var(--bg);display:grid;place-items:center;
+    font-size:12px;font-weight:700;color:var(--muted);flex:none}
+  .info{flex:1;min-width:0}
+  .info .r{font-weight:650}
+  .info .s{font-size:13px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .tot{text-align:right;flex:none}
+  .tot .p{font-weight:800;font-size:17px}
+  .tag{display:inline-block;font-size:11px;font-weight:700;padding:2px 7px;border-radius:6px;margin-left:4px;vertical-align:1px}
+  .tag.low{background:var(--verde-2);color:var(--verde)}
+  .tag.high{background:var(--rojo-2);color:var(--rojo)}
+  .tag.typical{background:var(--bg);color:var(--muted)}
+  .tag.dir{background:#e6eefb;color:var(--azul)}
+  svg{display:block;width:100%;height:auto}
+  .vacio{color:var(--muted);text-align:center;padding:18px}
+  footer{color:var(--muted);font-size:12px;text-align:center;margin-top:28px}
+  footer a{color:inherit}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Radar de vuelos a Brasil<small>Tucumán ⇄ Brasil · ida y vuelta, todas las aerolíneas</small></h1>
+    <span class="pill" id="estado">Cargando…</span>
+  </header>
+
+  <div id="alertas"></div>
+
+  <div class="card hero" id="hero"><div class="lbl">Lo más barato ahora</div><div class="precio">…</div></div>
+
+  <div class="grid">
+    <div class="stat"><div class="n" id="s-obs">–</div><div class="t">precios analizados</div></div>
+    <div class="stat"><div class="n" id="s-med">–</div><div class="t">mediana del mercado</div></div>
+    <div class="stat"><div class="n" id="s-ult">–</div><div class="t">última búsqueda</div></div>
+  </div>
+
+  <h2>Cómo viene el mejor precio</h2>
+  <div class="card"><div id="grafico" class="vacio">Juntando datos…</div></div>
+
+  <h2>Ranking: las más baratas</h2>
+  <div class="filtros" id="filtros"></div>
+  <div class="card" id="top"></div>
+
+  <h2>Lo que vio en la última búsqueda</h2>
+  <div class="card" id="ultima"></div>
+
+  <footer>
+    Precios de Google Flights por persona, buscados desde servidores de GitHub (referencia; pueden variar al comprar).<br>
+    El total suma el tramo Tucumán ⇄ Aeroparque cuando se combina por Buenos Aires.<br>
+    Se actualiza sola cada minuto · <a href="https://github.com/maciangerman-alt/radar-vuelos">ver el bot</a>
+  </footer>
+</div>
+
+<script>
+const CIUDAD = {FLN:"Florianópolis",GIG:"Río de Janeiro",GRU:"San Pablo",SSA:"Salvador",MCZ:"Maceió",
+  REC:"Recife",NVT:"Navegantes (Camboriú)",POA:"Porto Alegre",IGU:"Foz de Iguazú",BPS:"Porto Seguro",
+  NAT:"Natal",FOR:"Fortaleza",TUC:"Tucumán",EZE:"Ezeiza",AEP:"Aeroparque"};
+const NIVEL = {low:"barato",typical:"normal",high:"caro"};
+let filtro = "todos", datos = null;
+
+const $ = id => document.getElementById(id);
+const plata = (m, v) => (m === "$" ? "US$" : m + " ") + Math.round(v).toLocaleString("es-AR");
+const f = iso => { const [y,mo,d] = iso.split("-"); return `${+d}/${+mo}`; };
+const noches = (a,b) => Math.round((new Date(b) - new Date(a)) / 864e5);
+const hace = iso => { const m = Math.round((Date.now() - new Date(iso)) / 6e4);
+  return m < 1 ? "recién" : m < 60 ? `hace ${m} min` : `hace ${Math.floor(m/60)} h ${m%60} min`; };
+const gflink = h => "https://www.google.com/travel/flights?q=" +
+  encodeURIComponent(`Flights from ${h.origen} to ${h.destino} on ${h.ida} through ${h.vuelta}`);
+const via = h => h.hub ? `vía ${CIUDAD[h.hub]}` : "directo desde Tucumán";
+
+async function traer(path, def){
+  try { const r = await fetch(`${path}?t=${Date.now()}`, {cache:"no-store"}); return r.ok ? await r.json() : def; }
+  catch { return def; }
+}
+
+function vivos(hist){
+  const hoy = new Date().toISOString().slice(0,10), m = {};
+  for (const h of hist){
+    if (h.ida <= hoy) continue;
+    const k = `${h.origen}-${h.destino}|${h.ida}|${h.vuelta}`;
+    if (!m[k] || h.visto > m[k].visto) m[k] = h;   // último precio visto de cada combinación
+  }
+  return Object.values(m).sort((a,b) => a.total - b.total);
+}
+
+function fila(h, i){
+  const tags = `<span class="tag ${h.nivel||'typical'}">${NIVEL[h.nivel]||"s/d"}</span>` +
+               (h.hub ? "" : `<span class="tag dir">directo</span>`);
+  const nac = h.hub ? ` + nacional ${plata(h.moneda,h.nacional)}${h.nacional_estimado?"*":""}` : "";
+  return `<a class="fila" href="${gflink(h)}" target="_blank" rel="noopener">
+    <div class="pos">${i+1}</div>
+    <div class="info"><div class="r">${CIUDAD[h.destino]||h.destino} ${tags}</div>
+      <div class="s">${f(h.ida)} → ${f(h.vuelta)} · ${noches(h.ida,h.vuelta)} noches · ${via(h)} · ${h.aerolinea||""}</div></div>
+    <div class="tot"><div class="p">${plata(h.moneda,h.total)}</div>
+      <div class="s" style="font-size:12px;color:var(--muted)">${h.hub ? plata(h.moneda,h.precio)+nac : "todo incluido"}</div></div></a>`;
+}
+
+function grafico(hist){
+  const porCorrida = {};
+  for (const h of hist){ const k = h.visto.slice(0,16); porCorrida[k] = Math.min(porCorrida[k] ?? Infinity, h.total); }
+  // mejor acumulado a lo largo del tiempo
+  const pts = Object.entries(porCorrida).sort(); let min = Infinity;
+  const serie = pts.map(([t,v]) => { min = Math.min(min, v); return [new Date(t+"Z").getTime(), min, v]; });
+  if (serie.length < 2) return `<div class="vacio">Juntando datos… (${serie.length} búsqueda)</div>`;
+  const W=640,H=180,P=28, xs=serie.map(s=>s[0]), ys=serie.flatMap(s=>[s[1],s[2]]);
+  const x0=Math.min(...xs), x1=Math.max(...xs), y0=Math.min(...ys)*.95, y1=Math.max(...ys)*1.02;
+  const X=t=>P+(W-2*P)*(t-x0)/((x1-x0)||1), Y=v=>H-P-(H-2*P)*(v-y0)/((y1-y0)||1);
+  const linea = i => serie.map((s,j)=>`${j?"L":"M"}${X(s[0]).toFixed(1)},${Y(s[i]).toFixed(1)}`).join("");
+  const ult = serie[serie.length-1];
+  return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Evolución del mejor precio">
+    <path d="${linea(2)}" fill="none" stroke="var(--line)" stroke-width="2"/>
+    <path d="${linea(1)}" fill="none" stroke="var(--verde)" stroke-width="3" stroke-linejoin="round"/>
+    <circle cx="${X(ult[0])}" cy="${Y(ult[1])}" r="5" fill="var(--verde)"/>
+    <text x="${X(ult[0])-6}" y="${Y(ult[1])-10}" text-anchor="end" font-size="13" font-weight="700" fill="var(--ink)">${plata("$",ult[1])}</text>
+    <text x="${P}" y="${H-6}" font-size="11" fill="var(--muted)">${new Date(x0).toLocaleDateString("es-AR",{day:"numeric",month:"short"})}</text>
+    <text x="${W-P}" y="${H-6}" font-size="11" fill="var(--muted)" text-anchor="end">ahora</text>
+  </svg><div style="font-size:12px;color:var(--muted);margin-top:6px">
+  <span style="color:var(--verde);font-weight:700">━</span> mejor precio visto hasta el momento ·
+  <span style="font-weight:700">━</span> lo mejor de cada búsqueda</div>`;
+}
+
+function pintar(){
+  const {hist, ultima, alertas} = datos;
+  const lista = vivos(hist);
+  const destinos = [...new Set(lista.map(h=>h.destino))];
+
+  // Estado
+  const est = $("estado");
+  if (!ultima.hora){ est.textContent = "Sin datos aún"; est.className = "pill warn"; }
+  else {
+    const min = (Date.now() - new Date(ultima.hora)) / 6e4;
+    const aprendiendo = (ultima.observaciones||0) < (ultima.aprendizaje||300);
+    est.textContent = min > 40 ? "⚠ Radar demorado" : aprendiendo
+      ? `Aprendiendo ${ultima.observaciones}/${ultima.aprendizaje}` : "● Vigilando";
+    est.className = "pill" + (min > 40 ? " bad" : aprendiendo ? " warn" : "");
+  }
+
+  // Alertas
+  $("alertas").innerHTML = alertas.slice(-3).reverse().map(a => `<div class="alerta">
+    <b>🚨 OFERTA · ${hace(a.visto)}</b><br>${CIUDAD[a.destino]||a.destino}, ${f(a.ida)} → ${f(a.vuelta)} ·
+    <b>${plata(a.moneda,a.total)}</b> total desde Tucumán (${via(a)}) ·
+    ${Math.round(100*(1-a.total/a.mediana))}% abajo del mercado ·
+    <a href="${a.link}" target="_blank" rel="noopener">ver vuelo</a></div>`).join("");
+
+  // Hero
+  const b = lista[0];
+  $("hero").innerHTML = b ? `<div class="lbl">Lo más barato ahora</div>
+    <div class="precio">${plata(b.moneda,b.total)}</div>
+    <div class="ruta">Tucumán → ${CIUDAD[b.destino]||b.destino}</div>
+    <div class="det">${f(b.ida)} → ${f(b.vuelta)} · ${noches(b.ida,b.vuelta)} noches · ${via(b)} · ${b.aerolinea}
+      ${b.hub ? `<br>Internacional ${plata(b.moneda,b.precio)} + Tucumán⇄Aeroparque ${plata(b.moneda,b.nacional)}` : ""}</div>
+    <a class="btn" href="${gflink(b)}" target="_blank" rel="noopener">Ver en Google Flights →</a>`
+    : `<div class="lbl">Lo más barato ahora</div><div class="precio">…</div><div class="det">Todavía no hay precios.</div>`;
+
+  // Stats
+  $("s-obs").textContent = hist.length.toLocaleString("es-AR");
+  const tots = hist.map(h=>h.total).sort((a,b)=>a-b);
+  $("s-med").textContent = tots.length ? plata("$", tots[Math.floor(tots.length/2)]) : "–";
+  $("s-ult").textContent = ultima.hora ? hace(ultima.hora).replace("hace ","") : "–";
+
+  $("grafico").innerHTML = grafico(hist);
+
+  // Filtros
+  $("filtros").innerHTML = ["todos","directos",...destinos].map(k =>
+    `<button class="chip ${filtro===k?"on":""}" data-k="${k}">${k==="todos"?"Todos":k==="directos"?"Solo directos":CIUDAD[k]||k}</button>`).join("");
+  $("filtros").querySelectorAll(".chip").forEach(c => c.onclick = () => { filtro = c.dataset.k; pintar(); });
+
+  const filtrada = lista.filter(h => filtro==="todos" || (filtro==="directos" ? !h.hub : h.destino===filtro));
+  $("top").innerHTML = filtrada.slice(0,15).map(fila).join("") || `<div class="vacio">Nada todavía.</div>`;
+
+  const res = ultima.resultados || [];
+  $("ultima").innerHTML = res.length
+    ? `<div style="font-size:13px;color:var(--muted);margin-bottom:4px">${hace(ultima.hora)} · ${ultima.con_precio} de ${ultima.intentadas} búsquedas con precio</div>` + res.map(fila).join("")
+    : `<div class="vacio">Esperando la próxima búsqueda…</div>`;
+}
+
+async function cargar(){
+  const [hist, ultima, alertas] = await Promise.all([
+    traer("data/historial.json", []), traer("data/ultima.json", {}), traer("data/alertas.json", [])]);
+  datos = {hist, ultima, alertas};
+  pintar();
+}
+cargar();
+setInterval(cargar, 60000);
+</script>
+</body>
+</html>

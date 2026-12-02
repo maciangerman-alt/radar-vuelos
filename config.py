@@ -25,11 +25,11 @@ DESTINOS = ["FLN", "GIG", "GRU", "SSA", "MCZ", "REC", "NVT", "POA",
 HUBS = ["EZE", "AEP"]
 
 # Búsquedas por corrida (para no quemar minutos ni que Google nos bloquee).
-MAX_BUSQUEDAS = 70
+MAX_BUSQUEDAS = 18          # corre cada 10 min: pocas por vez
 PAUSA_SEG = (2.0, 4.5)
 
 # Cuántas veces por corrida se re-chequean las mejores opciones ya vistas.
-RECHEQUEOS = 6
+RECHEQUEOS = 3
 
 # Para combinaciones por Buenos Aires: se cotiza TUC<->hub saliendo
 # el día anterior al vuelo internacional (pasajes separados = colchón).
@@ -43,7 +43,7 @@ AEROPUERTO_NACIONAL = "AEP"
 TRAMO_NACIONAL_ESTIMADO = 110.0
 
 # --- Criterio de aviso: solo ofertas excepcionales ---
-MIN_OBSERVACIONES = 300       # aprendizaje (~medio día de corridas): no avisa antes
+MIN_OBSERVACIONES = 300       # aprendizaje (~3-4 horas de corridas): no avisa antes
 MIN_POR_DESTINO = 20          # datos mínimos para comparar contra el mismo destino
 FACTOR_MERCADO = 0.75         # total <= 75% de la mediana del mercado (7 días)
 FACTOR_MERCADO_SIN_LOW = 0.65 # si Google no la marca "low", tiene que ser aún mejor
