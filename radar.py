@@ -76,7 +76,7 @@ def buscar_ida_vuelta(origen: str, destino: str, ida: date, vuelta: date) -> dic
             res = get_flights(**kwargs)
             break
         except Exception as e:  # bloqueos, cambios de HTML, etc.
-            print(f"   ! {origen}-{destino} {ida} ({modo}): {type(e).__name__}: {e}"[:200])
+            print(f"   ! {origen}-{destino} {ida} ({modo}): {type(e).__name__}: {str(e).splitlines()[0][:120]}")
             res = None
     if not res or not getattr(res, "flights", None):
         return None
