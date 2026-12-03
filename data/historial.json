@@ -5710,5 +5710,37 @@
   "nacional_estimado": false,
   "total": 581.0,
   "visto": "2026-12-03T06:20+00:00"
+ },
+ {
+  "origen": "AEP",
+  "destino": "IGU",
+  "hub": "AEP",
+  "ida": "2027-01-03",
+  "vuelta": "2027-01-12",
+  "precio": 836.0,
+  "moneda": "$",
+  "aerolinea": "JetSMART",
+  "escalas": 1,
+  "nivel": "high",
+  "nacional": 110.0,
+  "nacional_estimado": true,
+  "total": 946.0,
+  "visto": "2026-12-03T07:05+00:00"
+ },
+ {
+  "origen": "AEP",
+  "destino": "MCZ",
+  "hub": "AEP",
+  "ida": "2027-03-26",
+  "vuelta": "2027-04-01",
+  "precio": 648.0,
+  "moneda": "$",
+  "aerolinea": "LATAM",
+  "escalas": 1,
+  "nivel": "high",
+  "nacional": 119.0,
+  "nacional_estimado": false,
+  "total": 767.0,
+  "visto": "2026-12-03T07:05+00:00"
  }
 ]
