@@ -5,7 +5,7 @@ name: Radar de vuelos
 # El horario de abajo es solo un respaldo por si la cadena se corta.
 on:
   schedule:
-    - cron: "17 */6 * * *"
+    - cron: "17 * * * *"
   workflow_dispatch: {}
   push:
     branches: [main]
@@ -43,7 +43,9 @@ jobs:
         run: |
           git config user.name "radar-vuelos"
           git config user.email "radar-vuelos@users.noreply.github.com"
-          fin=$(( $(date +%s) + 350*60 ))
+          # 290 min + la última espera de 45 min < 360 min del límite de GitHub,
+          # así siempre llega al paso de relevo.
+          fin=$(( $(date +%s) + 290*60 ))
           while [ "$(date +%s)" -lt "$fin" ]; do
             inicio=$(date +%s)
             python radar.py || echo "::warning::La búsqueda falló, sigo en la próxima vuelta"
