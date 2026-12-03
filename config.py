@@ -3,8 +3,7 @@ from datetime import date
 
 # Ventanas de salida (inclusive). Fechas flexibles: manda el precio.
 VENTANAS = [
-    (date(2027, 1, 3), date(2027, 2, 28)),   # verano
-    (date(2027, 3, 18), date(2027, 4, 30)),  # otoño (incluye Semana Santa 24-28/3)
+    (date(2027, 1, 3), date(2027, 4, 30)),   # todo el verano y otoño, sin huecos
 ]
 
 # Duración del viaje en noches. Ideal 7-8, pero si 6 o 10 sale más barato, vale.
