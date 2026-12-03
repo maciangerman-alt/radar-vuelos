@@ -1,25 +1,9 @@
 {
- "hora": "2026-12-03T02:18+00:00",
+ "hora": "2026-12-03T02:25+00:00",
  "intentadas": 18,
- "con_precio": 1,
+ "con_precio": 0,
  "aviso": false,
  "observaciones": 236,
  "aprendizaje": 300,
- "resultados": [
-  {
-   "origen": "EZE",
-   "destino": "GIG",
-   "hub": "EZE",
-   "ida": "2027-04-23",
-   "vuelta": "2027-05-01",
-   "precio": 530.0,
-   "nacional": 110.0,
-   "nacional_estimado": true,
-   "total": 640.0,
-   "moneda": "$",
-   "aerolinea": "LATAM",
-   "escalas": 1,
-   "nivel": "high"
-  }
- ]
+ "resultados": []
 }
