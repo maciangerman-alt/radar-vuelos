@@ -3758,5 +3758,21 @@
   "nacional_estimado": false,
   "total": 677.0,
   "visto": "2026-12-03T01:58+00:00"
+ },
+ {
+  "origen": "EZE",
+  "destino": "GIG",
+  "hub": "EZE",
+  "ida": "2027-04-23",
+  "vuelta": "2027-05-01",
+  "precio": 530.0,
+  "moneda": "$",
+  "aerolinea": "LATAM",
+  "escalas": 1,
+  "nivel": "high",
+  "nacional": 110.0,
+  "nacional_estimado": true,
+  "total": 640.0,
+  "visto": "2026-12-03T02:18+00:00"
  }
 ]
