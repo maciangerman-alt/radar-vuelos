@@ -1,16 +1,16 @@
 # Radar de vuelos a Brasil
 
-Última corrida: 2026-12-03 01:18 UTC · 16/18 búsquedas con precio · 183 precios en historial.
+Última corrida: 2026-12-03 01:28 UTC · 14/18 búsquedas con precio · 197 precios en historial.
 
 ## Las 15 más baratas desde Tucumán (precio total ida y vuelta)
 
 | # | Ruta | Fechas | Internac. | Nacional | **Total** | Nivel | Visto |
 |---|---|---|---|---|---|---|---|
-| 1 | [EZE→FLN](https://www.google.com/travel/flights?q=Flights%20from%20EZE%20to%20FLN%20on%202027-02-26%20through%202027-03-05) | 02-26 → 03-05 | $194 | 105 | **$299** | low | 12-03T01:18 |
-| 2 | [TUC→FLN](https://www.google.com/travel/flights?q=Flights%20from%20TUC%20to%20FLN%20on%202027-02-24%20through%202027-03-02) | 02-24 → 03-02 | $386 | — | **$386** | typical | 12-03T01:18 |
+| 1 | [EZE→FLN](https://www.google.com/travel/flights?q=Flights%20from%20EZE%20to%20FLN%20on%202027-02-26%20through%202027-03-05) | 02-26 → 03-05 | $194 | 105 | **$299** | low | 12-03T01:28 |
+| 2 | [TUC→FLN](https://www.google.com/travel/flights?q=Flights%20from%20TUC%20to%20FLN%20on%202027-02-24%20through%202027-03-02) | 02-24 → 03-02 | $386 | — | **$386** | typical | 12-03T01:28 |
 | 3 | [EZE→FLN](https://www.google.com/travel/flights?q=Flights%20from%20EZE%20to%20FLN%20on%202027-03-18%20through%202027-03-26) | 03-18 → 03-26 | $240 | 150 | **$390** | typical | 12-03T01:18 |
 | 4 | [AEP→FLN](https://www.google.com/travel/flights?q=Flights%20from%20AEP%20to%20FLN%20on%202027-04-21%20through%202027-04-30) | 04-21 → 04-30 | $306 | 102 | **$408** | typical | 12-03T01:08 |
-| 5 | [TUC→FLN](https://www.google.com/travel/flights?q=Flights%20from%20TUC%20to%20FLN%20on%202027-02-28%20through%202027-03-09) | 02-28 → 03-09 | $417 | — | **$417** | typical | 12-03T01:18 |
+| 5 | [TUC→FLN](https://www.google.com/travel/flights?q=Flights%20from%20TUC%20to%20FLN%20on%202027-02-28%20through%202027-03-09) | 02-28 → 03-09 | $417 | — | **$417** | typical | 12-03T01:28 |
 | 6 | [AEP→GIG](https://www.google.com/travel/flights?q=Flights%20from%20AEP%20to%20GIG%20on%202027-02-26%20through%202027-03-05) | 02-26 → 03-05 | $331 | 105 | **$436** | typical | 12-02T23:17 |
 | 7 | [TUC→FLN](https://www.google.com/travel/flights?q=Flights%20from%20TUC%20to%20FLN%20on%202027-02-26%20through%202027-03-07) | 02-26 → 03-07 | $442 | — | **$442** | typical | 12-03T01:18 |
 | 8 | [AEP→FLN](https://www.google.com/travel/flights?q=Flights%20from%20AEP%20to%20FLN%20on%202027-02-24%20through%202027-03-04) | 02-24 → 03-04 | $345 | 105 | **$450** | typical | 12-02T23:43 |
