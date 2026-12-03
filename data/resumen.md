@@ -1,6 +1,6 @@
 # Radar de vuelos a Brasil
 
-Última corrida: 2026-12-03 01:58 UTC · 15/18 búsquedas con precio · 235 precios en historial.
+Última corrida: 2026-12-03 02:08 UTC · 0/18 búsquedas con precio · 235 precios en historial.
 
 ## Las 15 más baratas desde Tucumán (precio total ida y vuelta)
 
