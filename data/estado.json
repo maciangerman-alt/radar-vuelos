@@ -1,5 +1,5 @@
 {
- "cursor": 630,
+ "cursor": 642,
  "nacionales": {
   "TUC-AEP|2027-02-17|2027-02-25": 119.0,
   "TUC-AEP|2027-02-09|2027-02-19": 140.0,
@@ -167,23 +167,36 @@
   "TUC-AEP|2027-03-31|2027-04-10": 119.0,
   "TUC-AEP|2027-03-29|2027-04-05": 132.0,
   "TUC-AEP|2027-02-03|2027-02-13": 113.0,
-  "TUC-AEP|2027-04-24|2027-05-03": 113.0
+  "TUC-AEP|2027-04-24|2027-05-03": 113.0,
+  "TUC-AEP|2027-01-30|2027-02-10": 114.0,
+  "TUC-AEP|2027-04-10|2027-04-18": 111.0
  },
  "ultimo_aviso": null,
  "promos_vistas": [
+  "https://promociones-aereas.com.ar/2026/12/alquiler-de-autos-en-rio-de-janeiro-por-dia-tarifa-flexible-au-p.html",
   "https://promociones-aereas.com.ar/2026/12/bombazo-paquetes-a-natal-hotel-all-inclusive-y-vuelos-directos-desde-buenos-aires-jetsmart-pa-p-2.html",
   "https://promociones-aereas.com.ar/2026/12/colombia-te-espera-paquetes-a-santa-marta-vuelos-con-carry-on-hotel-con-desayuno-desde-buenos-aires-copa-airlines-pa-p.html",
+  "https://promociones-aereas.com.ar/2026/12/conseguis-tu-asistencia-al-viajero-por-un-ano-y-en-cuotas-sin-interes-av-p.html",
   "https://promociones-aereas.com.ar/2026/12/el-hotel-mas-buscado-eagle-aruba-resort-off-y-cuotas-con-tarifa-flexible-ho-p.html",
   "https://promociones-aereas.com.ar/2026/12/excelentes-paquetes-rio-vuelos-directos-y-hotel-en-copacabana-con-desayuno-desde-buenos-aires-jetsmart-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/hoteles-all-inclusive-en-brasil-y-las-tarifas-mas-baratas-que-hay-en-natal-maceio-o-porto-de-galinhas-ho-p.html",
+  "https://promociones-aereas.com.ar/2026/12/hoteles-all-inclusive-en-maragogi-en-hasta-cuotas-y-tarifa-flexible-para-completar-los-vuelos-a-recife-ho-p.html",
   "https://promociones-aereas.com.ar/2026/12/hoteles-en-roma-cuotas-o-super-recomendados-con-muy-buena-ubicacion-ho-p.html",
+  "https://promociones-aereas.com.ar/2026/12/la-reserva-virgin-lodge-en-primavera-con-balcon-y-en-cuotas-ho-p.html",
   "https://promociones-aereas.com.ar/2026/12/las-valijas-que-necesitas-para-tu-proximo-viaje-m.html",
   "https://promociones-aereas.com.ar/2026/12/madrid-roma-desde-buenos-aires-con-carry-on-tramos-directos-md-p.html",
+  "https://promociones-aereas.com.ar/2026/12/maragogi-te-espera-paquetes-vuelos-y-hotel-con-desayuno-media-pension-o-con-all-inclusive-elegi-la-opcion-que-mas-te-guste-latam-pa-p.html",
+  "https://promociones-aereas.com.ar/2026/12/multi-europeo-lisboa-madrid-desde-buenos-aires-con-carry-on-air-europa-latam-rt-p.html",
+  "https://promociones-aereas.com.ar/2026/12/muy-bueno-vuelos-a-madrid-con-carry-on-y-en-hasta-seis-cuotas-latam-rt-p.html",
+  "https://promociones-aereas.com.ar/2026/12/paquetazos-a-punta-cana-hotel-all-inclusive-y-vuelos-directos-desde-buenos-aires-arajet-pa-p-6.html",
   "https://promociones-aereas.com.ar/2026/12/paquetes-a-arraial-do-cabo-vuelos-directos-hotel-desde-buenos-aires-aerolineas-argentinas-jetsmart-pa-p.html",
+  "https://promociones-aereas.com.ar/2026/12/que-vuelos-a-lisboa-desde-cordoba-latam-rt-p.html",
+  "https://promociones-aereas.com.ar/2026/12/tremendos-a-buzios-vuelos-directos-y-hotel-con-desayuno-desde-buenos-aires-gol-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/viajes-maragogi-vuelos-directos-a-maceio-para-conocer-mas-del-caribe-brasileno-desde-buenos-aires-jetsmart-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/visita-guiada-a-la-sagrada-familia-con-guia-acceso-a-las-torres-ac.html",
   "https://promociones-aereas.com.ar/2026/12/vuelos-a-aruba-directos-carry-on-hasta-en-6-cuotas-aerolineas-argentinas-copa-airlines-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/vuelos-a-miami-desde-cordoba-con-carry-on-y-entre-tres-o-seis-en-cuotas-delta-rt-p.html",
+  "https://promociones-aereas.com.ar/2026/12/vuelos-baratos-a-miami-desde-aeroparque-opciones-en-cuotas-sky-airline-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/vuelos-directos-a-rio-de-janeiro-con-carry-on-desde-aeroparque-y-opciones-en-cuotas-aerolineas-argentinas-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/vuelos-directos-florianopolis-en-enero-y-con-opciones-en-cuotas-desde-bs-as-jetsmart-rt-p.html"
  ]
