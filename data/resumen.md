@@ -1,25 +1,25 @@
 # Radar de vuelos a Brasil
 
-Última corrida: 2026-12-03 03:25 UTC · 13/18 búsquedas con precio · 279 precios en historial.
+Última corrida: 2026-12-03 03:35 UTC · 14/18 búsquedas con precio · 293 precios en historial.
 
 ## Las 15 más baratas desde Tucumán (precio total ida y vuelta)
 
 | # | Ruta | Fechas | Internac. | Nacional | **Total** | Nivel | Visto |
 |---|---|---|---|---|---|---|---|
 | 1 | [EZE→FLN](https://www.google.com/travel/flights?q=Flights%20from%20EZE%20to%20FLN%20on%202027-03-18%20through%202027-03-26) | 03-18 → 03-26 | $240 | 150 | **$390** | typical | 12-03T01:18 |
-| 2 | [TUC→FLN](https://www.google.com/travel/flights?q=Flights%20from%20TUC%20to%20FLN%20on%202027-02-24%20through%202027-03-02) | 02-24 → 03-02 | $401 | — | **$401** | typical | 12-03T03:25 |
-| 3 | [AEP→FLN](https://www.google.com/travel/flights?q=Flights%20from%20AEP%20to%20FLN%20on%202027-04-21%20through%202027-04-30) | 04-21 → 04-30 | $306 | 102 | **$408** | typical | 12-03T01:08 |
-| 4 | [EZE→FLN](https://www.google.com/travel/flights?q=Flights%20from%20EZE%20to%20FLN%20on%202027-03-26%20through%202027-04-02) | 03-26 → 04-02 | $282 | 132 | **$414** | typical | 12-03T01:58 |
-| 5 | [TUC→FLN](https://www.google.com/travel/flights?q=Flights%20from%20TUC%20to%20FLN%20on%202027-02-28%20through%202027-03-09) | 02-28 → 03-09 | $416 | — | **$416** | typical | 12-03T03:15 |
-| 6 | [TUC→FLN](https://www.google.com/travel/flights?q=Flights%20from%20TUC%20to%20FLN%20on%202027-02-20%20through%202027-02-27) | 02-20 → 02-27 | $416 | — | **$416** | typical | 12-03T01:48 |
-| 7 | [EZE→GRU](https://www.google.com/travel/flights?q=Flights%20from%20EZE%20to%20GRU%20on%202027-04-21%20through%202027-05-01) | 04-21 → 05-01 | $305 | 112 | **$417** | typical | 12-03T01:38 |
-| 8 | [AEP→GIG](https://www.google.com/travel/flights?q=Flights%20from%20AEP%20to%20GIG%20on%202027-04-13%20through%202027-04-19) | 04-13 → 04-19 | $321 | 102 | **$423** | typical | 12-03T01:58 |
-| 9 | [AEP→FLN](https://www.google.com/travel/flights?q=Flights%20from%20AEP%20to%20FLN%20on%202027-04-27%20through%202027-05-04) | 04-27 → 05-04 | $322 | 102 | **$424** | typical | 12-03T03:05 |
-| 10 | [AEP→GIG](https://www.google.com/travel/flights?q=Flights%20from%20AEP%20to%20GIG%20on%202027-02-26%20through%202027-03-05) | 02-26 → 03-05 | $331 | 105 | **$436** | typical | 12-02T23:17 |
-| 11 | [EZE→FLN](https://www.google.com/travel/flights?q=Flights%20from%20EZE%20to%20FLN%20on%202027-02-26%20through%202027-03-05) | 02-26 → 03-05 | $332 | 105 | **$437** | typical | 12-03T03:25 |
-| 12 | [TUC→FLN](https://www.google.com/travel/flights?q=Flights%20from%20TUC%20to%20FLN%20on%202027-02-26%20through%202027-03-07) | 02-26 → 03-07 | $442 | — | **$442** | typical | 12-03T01:18 |
-| 13 | [AEP→FLN](https://www.google.com/travel/flights?q=Flights%20from%20AEP%20to%20FLN%20on%202027-02-24%20through%202027-03-04) | 02-24 → 03-04 | $345 | 105 | **$450** | typical | 12-02T23:43 |
-| 14 | [AEP→FLN](https://www.google.com/travel/flights?q=Flights%20from%20AEP%20to%20FLN%20on%202027-02-24%20through%202027-03-05) | 02-24 → 03-05 | $345 | 105 | **$450** | typical | 12-03T01:08 |
-| 15 | [AEP→FLN](https://www.google.com/travel/flights?q=Flights%20from%20AEP%20to%20FLN%20on%202027-02-22%20through%202027-03-04) | 02-22 → 03-04 | $344 | 111 | **$455** | typical | 12-03T01:18 |
+| 2 | [AEP→FLN](https://www.google.com/travel/flights?q=Flights%20from%20AEP%20to%20FLN%20on%202027-04-21%20through%202027-04-30) | 04-21 → 04-30 | $306 | 102 | **$408** | typical | 12-03T01:08 |
+| 3 | [EZE→FLN](https://www.google.com/travel/flights?q=Flights%20from%20EZE%20to%20FLN%20on%202027-03-26%20through%202027-04-02) | 03-26 → 04-02 | $282 | 132 | **$414** | typical | 12-03T01:58 |
+| 4 | [TUC→FLN](https://www.google.com/travel/flights?q=Flights%20from%20TUC%20to%20FLN%20on%202027-02-20%20through%202027-02-27) | 02-20 → 02-27 | $416 | — | **$416** | typical | 12-03T01:48 |
+| 5 | [EZE→GRU](https://www.google.com/travel/flights?q=Flights%20from%20EZE%20to%20GRU%20on%202027-04-21%20through%202027-05-01) | 04-21 → 05-01 | $305 | 112 | **$417** | typical | 12-03T01:38 |
+| 6 | [TUC→FLN](https://www.google.com/travel/flights?q=Flights%20from%20TUC%20to%20FLN%20on%202027-02-24%20through%202027-03-02) | 02-24 → 03-02 | $423 | — | **$423** | typical | 12-03T03:35 |
+| 7 | [AEP→GIG](https://www.google.com/travel/flights?q=Flights%20from%20AEP%20to%20GIG%20on%202027-04-13%20through%202027-04-19) | 04-13 → 04-19 | $321 | 102 | **$423** | typical | 12-03T01:58 |
+| 8 | [AEP→FLN](https://www.google.com/travel/flights?q=Flights%20from%20AEP%20to%20FLN%20on%202027-04-27%20through%202027-05-04) | 04-27 → 05-04 | $322 | 102 | **$424** | typical | 12-03T03:05 |
+| 9 | [AEP→GIG](https://www.google.com/travel/flights?q=Flights%20from%20AEP%20to%20GIG%20on%202027-02-26%20through%202027-03-05) | 02-26 → 03-05 | $331 | 105 | **$436** | typical | 12-02T23:17 |
+| 10 | [EZE→FLN](https://www.google.com/travel/flights?q=Flights%20from%20EZE%20to%20FLN%20on%202027-02-26%20through%202027-03-05) | 02-26 → 03-05 | $332 | 105 | **$437** | typical | 12-03T03:35 |
+| 11 | [TUC→FLN](https://www.google.com/travel/flights?q=Flights%20from%20TUC%20to%20FLN%20on%202027-02-26%20through%202027-03-07) | 02-26 → 03-07 | $442 | — | **$442** | typical | 12-03T01:18 |
+| 12 | [AEP→FLN](https://www.google.com/travel/flights?q=Flights%20from%20AEP%20to%20FLN%20on%202027-02-24%20through%202027-03-04) | 02-24 → 03-04 | $345 | 105 | **$450** | typical | 12-02T23:43 |
+| 13 | [AEP→FLN](https://www.google.com/travel/flights?q=Flights%20from%20AEP%20to%20FLN%20on%202027-02-24%20through%202027-03-05) | 02-24 → 03-05 | $345 | 105 | **$450** | typical | 12-03T01:08 |
+| 14 | [AEP→FLN](https://www.google.com/travel/flights?q=Flights%20from%20AEP%20to%20FLN%20on%202027-02-22%20through%202027-03-04) | 02-22 → 03-04 | $344 | 111 | **$455** | typical | 12-03T01:18 |
+| 15 | [TUC→FLN](https://www.google.com/travel/flights?q=Flights%20from%20TUC%20to%20FLN%20on%202027-02-28%20through%202027-03-09) | 02-28 → 03-09 | $460 | — | **$460** | typical | 12-03T03:35 |
 
 *Nacional estimado (todavía sin cotizar).*
