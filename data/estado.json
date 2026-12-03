@@ -1,5 +1,5 @@
 {
- "cursor": 678,
+ "cursor": 690,
  "nacionales": {
   "TUC-AEP|2027-02-17|2027-02-25": 119.0,
   "TUC-AEP|2027-02-09|2027-02-19": 140.0,
@@ -171,7 +171,9 @@
   "TUC-AEP|2027-01-30|2027-02-10": 114.0,
   "TUC-AEP|2027-04-10|2027-04-18": 111.0,
   "TUC-AEP|2027-03-05|2027-03-13": 119.0,
-  "TUC-AEP|2027-02-07|2027-02-15": 111.0
+  "TUC-AEP|2027-02-07|2027-02-15": 111.0,
+  "TUC-AEP|2027-02-21|2027-03-02": 96.0,
+  "TUC-AEP|2027-01-16|2027-01-27": 259.0
  },
  "ultimo_aviso": null,
  "promos_vistas": [
@@ -184,6 +186,7 @@
   "https://promociones-aereas.com.ar/2026/12/el-hotel-mas-buscado-eagle-aruba-resort-off-y-cuotas-con-tarifa-flexible-ho-p.html",
   "https://promociones-aereas.com.ar/2026/12/excelente-tarifa-a-rio-vuelos-desde-aeroparque-gol-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/excelente-vuelos-a-los-angeles-desde-bs-as-latam-rt-p.html",
+  "https://promociones-aereas.com.ar/2026/12/excelentes-paquetes-a-cancun-hotel-all-inclusive-y-vuelos-directos-con-carry-on-desde-buenos-aires-aerolineas-argentinas-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/excelentes-paquetes-rio-vuelos-directos-y-hotel-en-copacabana-con-desayuno-desde-buenos-aires-jetsmart-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/hoteles-all-inclusive-en-brasil-y-las-tarifas-mas-baratas-que-hay-en-natal-maceio-o-porto-de-galinhas-ho-p.html",
   "https://promociones-aereas.com.ar/2026/12/hoteles-all-inclusive-en-maragogi-en-hasta-cuotas-y-tarifa-flexible-para-completar-los-vuelos-a-recife-ho-p.html",
