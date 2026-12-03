@@ -2,8 +2,8 @@ name: Radar de vuelos
 
 on:
   schedule:
-    # Cada 10 minutos, día y noche.
-    - cron: "*/10 * * * *"
+    # Cada 10 minutos, día y noche (evita el minuto 0, que GitHub demora).
+    - cron: "3,13,23,33,43,53 * * * *"
   workflow_dispatch: {}
   push:
     branches: [main]
