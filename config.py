@@ -24,7 +24,7 @@ DESTINOS = ["FLN", "GIG", "GRU", "SSA", "MCZ", "REC", "NVT", "POA",
 HUBS = ["EZE", "AEP"]
 
 # Búsquedas por corrida (para no quemar minutos ni que Google nos bloquee).
-MAX_BUSQUEDAS = 18          # corre cada 10 min: pocas por vez
+MAX_BUSQUEDAS = 15          # una tanda cada 45 min: ritmo tranquilo para Google
 PAUSA_SEG = (2.0, 4.5)
 
 # Cuántas veces por corrida se re-chequean las mejores opciones ya vistas.

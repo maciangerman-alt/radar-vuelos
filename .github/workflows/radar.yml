@@ -1,6 +1,6 @@
 name: Radar de vuelos
 
-# El bot corre en bucle: busca, guarda y espera hasta completar 10 minutos,
+# El bot corre en bucle: busca, guarda y espera hasta completar 45 minutos,
 # durante ~5 h 50 min. Al terminar se relanza solo (workflow_dispatch).
 # El horario de abajo es solo un respaldo por si la cadena se corta.
 on:
@@ -35,7 +35,7 @@ jobs:
 
       - run: pip install -r requirements.txt
 
-      - name: Buscar vuelos cada 10 minutos
+      - name: Buscar vuelos cada 45 minutos
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
@@ -53,7 +53,7 @@ jobs:
               git pull -q --rebase || git rebase --abort
               git push -q || echo "::warning::No pude guardar esta vuelta"
             fi
-            espera=$(( 600 - ($(date +%s) - inicio) ))
+            espera=$(( 2700 - ($(date +%s) - inicio) ))
             if [ "$espera" -gt 0 ]; then sleep "$espera"; fi
           done
 

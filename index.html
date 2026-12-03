@@ -92,13 +92,16 @@
   <div class="filtros" id="filtros"></div>
   <div class="card" id="top"></div>
 
+  <h2>Promos de vuelos a Brasil (Promociones Aéreas)</h2>
+  <div class="card" id="promos"></div>
+
   <h2>Lo que vio en la última búsqueda</h2>
   <div class="card" id="ultima"></div>
 
   <footer>
     Precios de Google Flights por persona, buscados desde servidores de GitHub (referencia; pueden variar al comprar).<br>
     El total suma el tramo Tucumán ⇄ Aeroparque cuando se combina por Buenos Aires.<br>
-    Se actualiza sola cada minuto · <a href="https://github.com/maciangerman-alt/radar-vuelos">ver el bot</a>
+    Busca cada 45 minutos · la página se refresca sola · <a href="https://github.com/maciangerman-alt/radar-vuelos">ver el bot</a>
   </footer>
 </div>
 
@@ -181,13 +184,16 @@ function pintar(){
   else {
     const min = (Date.now() - new Date(ultima.hora)) / 6e4;
     const aprendiendo = (ultima.observaciones||0) < (ultima.aprendizaje||300);
-    est.textContent = min > 40 ? "⚠ Radar demorado" : aprendiendo
+    est.textContent = min > 100 ? "⚠ Radar demorado" : aprendiendo
       ? `Aprendiendo ${ultima.observaciones}/${ultima.aprendizaje}` : "● Vigilando";
-    est.className = "pill" + (min > 40 ? " bad" : aprendiendo ? " warn" : "");
+    est.className = "pill" + (min > 100 ? " bad" : aprendiendo ? " warn" : "");
   }
 
   // Alertas
-  $("alertas").innerHTML = alertas.slice(-3).reverse().map(a => `<div class="alerta">
+  $("alertas").innerHTML = alertas.slice(-3).reverse().map(a => a.tipo === "promo" ? `<div class="alerta">
+    <b>🚨 PROMO · ${hace(a.visto)}</b><br>${a.titulo} · <b>US$${Math.round(a.precio)}</b>
+    (lo mejor del radar era US$${Math.round(a.referencia)}) ·
+    <a href="${a.link}" target="_blank" rel="noopener">ver promo</a></div>` : `<div class="alerta">
     <b>🚨 OFERTA · ${hace(a.visto)}</b><br>${CIUDAD[a.destino]||a.destino}, ${f(a.ida)} → ${f(a.vuelta)} ·
     <b>${plata(a.moneda,a.total)}</b> total desde Tucumán (${via(a)}) ·
     ${Math.round(100*(1-a.total/a.mediana))}% abajo del mercado ·
@@ -219,6 +225,13 @@ function pintar(){
   const filtrada = lista.filter(h => filtro==="todos" || (filtro==="directos" ? !h.hub : h.destino===filtro));
   $("top").innerHTML = filtrada.slice(0,15).map(fila).join("") || `<div class="vacio">Nada todavía.</div>`;
 
+  const pr = datos.promos || [];
+  $("promos").innerHTML = pr.length ? pr.slice(0,8).map(p => `<a class="fila" href="${p.link}" target="_blank" rel="noopener">
+      <div class="info"><div class="r" style="white-space:normal">${p.titulo}</div>
+      <div class="s">${p.fecha ? hace(p.fecha) : ""}</div></div>
+      <div class="tot"><div class="p">${p.precio ? "US$" + Math.round(p.precio) : ""}</div></div></a>`).join("")
+    : `<div class="vacio">Sin promos de vuelos a Brasil en este momento.</div>`;
+
   const res = ultima.resultados || [];
   $("ultima").innerHTML = res.length
     ? `<div style="font-size:13px;color:var(--muted);margin-bottom:4px">${hace(ultima.hora)} · ${ultima.con_precio} de ${ultima.intentadas} búsquedas con precio</div>` + res.map(fila).join("")
@@ -226,9 +239,10 @@ function pintar(){
 }
 
 async function cargar(){
-  const [hist, ultima, alertas] = await Promise.all([
-    traer("data/historial.json", []), traer("data/ultima.json", {}), traer("data/alertas.json", [])]);
-  datos = {hist, ultima, alertas};
+  const [hist, ultima, alertas, promos] = await Promise.all([
+    traer("data/historial.json", []), traer("data/ultima.json", {}), traer("data/alertas.json", []),
+    traer("data/promos.json", [])]);
+  datos = {hist, ultima, alertas, promos};
   pintar();
 }
 cargar();

@@ -19,6 +19,7 @@ from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 import config as C
+import promos
 
 DATA = Path(__file__).parent / "data"
 HIST = DATA / "historial.json"
@@ -26,6 +27,7 @@ ESTADO = DATA / "estado.json"
 RESUMEN = DATA / "resumen.md"
 ULTIMA = DATA / "ultima.json"
 ALERTAS = DATA / "alertas.json"
+PROMOS = DATA / "promos.json"
 
 AHORA = datetime.now(timezone.utc)
 
@@ -193,6 +195,20 @@ def main() -> int:
         estado["ultimo_aviso"] = {"total": aviso["total"], "visto": aviso["visto"],
                                   "clave": clave(aviso)}
 
+    # Promos de Promociones Aéreas (RSS): avisa si una promo nueva a Brasil está
+    # igual o más barata que el mejor internacional Buenos Aires⇄Brasil visto.
+    ref = min((h["precio"] for h in hist if h["hub"] and h["moneda"] == "$"), default=None)
+    brasil, nuevas = promos.revisar(estado, ref)
+    if brasil:
+        guardar(PROMOS, brasil)
+    for p in nuevas:
+        notificar_promo(p, ref)
+        alertas = cargar(ALERTAS, [])
+        alertas.append({"tipo": "promo", "titulo": p["titulo"], "precio": p["precio"],
+                        "link": p["link"], "referencia": ref,
+                        "visto": AHORA.isoformat(timespec="minutes")})
+        guardar(ALERTAS, alertas[-50:])
+
     guardar(HIST, hist)
     guardar(ESTADO, estado)
     escribir_resumen(hist, len(nuevos), len(cola))
@@ -278,8 +294,24 @@ def notificar(a: dict) -> None:
         "Para cuotas, compralo en JetSmart, Despegar o la aerolínea.",
     ]
     cuerpo = "\n".join(lineas)
-    print("\n" + titulo + "\n" + cuerpo)
+    publicar(titulo, cuerpo)
 
+
+def notificar_promo(p: dict, ref: float | None) -> None:
+    titulo = f'🚨 PROMO Brasil: US${p["precio"]:.0f} · {p["titulo"][:90]}'
+    cuerpo = "\n".join([
+        f'**{p["titulo"]}**', "",
+        f'- Precio publicado: **US${p["precio"]:.0f}** (desde Buenos Aires; sumá el tramo Tucumán ⇄ Aeroparque).',
+        f'- Lo más barato que vio el radar en Google Flights saliendo de Buenos Aires: US${ref:.0f}.',
+        f'- Ver fechas y comprar: {p["link"]}', "",
+        "Promos así vuelan en horas. Pagando en dólares te ahorrás la percepción RG 5617; en pesos, cuotas.",
+    ])
+    publicar(titulo, cuerpo)
+
+
+def publicar(titulo: str, cuerpo: str) -> None:
+    """Abre un Issue (push + mail de GitHub) y, si está configurado, manda Telegram."""
+    print("\n" + titulo + "\n" + cuerpo)
     repo, token = os.getenv("GITHUB_REPOSITORY"), os.getenv("GITHUB_TOKEN")
     if repo and token:
         try:
