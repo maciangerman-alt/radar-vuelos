@@ -1,6 +1,6 @@
 # Radar de vuelos a Brasil
 
-Última corrida: 2026-12-03 15:20 UTC · 10/15 búsquedas con precio · 385 precios en historial.
+Última corrida: 2026-12-03 16:05 UTC · 5/15 búsquedas con precio · 390 precios en historial.
 
 ## Las 15 más baratas desde Tucumán (precio total ida y vuelta)
 
@@ -17,9 +17,9 @@
 | 9 | [AEP→FLN](https://www.google.com/travel/flights?q=Flights%20from%20AEP%20to%20FLN%20on%202027-03-30%20through%202027-04-09) | 03-30 → 04-09 | $317 | 110* | **$427** | typical | 12-03T15:20 |
 | 10 | [AEP→FLN](https://www.google.com/travel/flights?q=Flights%20from%20AEP%20to%20FLN%20on%202027-04-25%20through%202027-05-03) | 04-25 → 05-03 | $322 | 113 | **$435** | typical | 12-03T09:20 |
 | 11 | [AEP→GIG](https://www.google.com/travel/flights?q=Flights%20from%20AEP%20to%20GIG%20on%202027-02-26%20through%202027-03-05) | 02-26 → 03-05 | $331 | 105 | **$436** | typical | 12-02T23:17 |
-| 12 | [EZE→FLN](https://www.google.com/travel/flights?q=Flights%20from%20EZE%20to%20FLN%20on%202027-02-26%20through%202027-03-05) | 02-26 → 03-05 | $332 | 105 | **$437** | typical | 12-03T15:20 |
-| 13 | [TUC→FLN](https://www.google.com/travel/flights?q=Flights%20from%20TUC%20to%20FLN%20on%202027-02-24%20through%202027-03-02) | 02-24 → 03-02 | $442 | — | **$442** | typical | 12-03T15:20 |
-| 14 | [TUC→FLN](https://www.google.com/travel/flights?q=Flights%20from%20TUC%20to%20FLN%20on%202027-02-26%20through%202027-03-07) | 02-26 → 03-07 | $442 | — | **$442** | typical | 12-03T01:18 |
-| 15 | [TUC→FLN](https://www.google.com/travel/flights?q=Flights%20from%20TUC%20to%20FLN%20on%202027-02-28%20through%202027-03-09) | 02-28 → 03-09 | $443 | — | **$443** | typical | 12-03T09:20 |
+| 12 | [EZE→FLN](https://www.google.com/travel/flights?q=Flights%20from%20EZE%20to%20FLN%20on%202027-02-26%20through%202027-03-05) | 02-26 → 03-05 | $332 | 105 | **$437** | typical | 12-03T16:05 |
+| 13 | [TUC→FLN](https://www.google.com/travel/flights?q=Flights%20from%20TUC%20to%20FLN%20on%202027-02-28%20through%202027-03-09) | 02-28 → 03-09 | $442 | — | **$442** | typical | 12-03T16:05 |
+| 14 | [TUC→FLN](https://www.google.com/travel/flights?q=Flights%20from%20TUC%20to%20FLN%20on%202027-02-24%20through%202027-03-02) | 02-24 → 03-02 | $442 | — | **$442** | typical | 12-03T16:05 |
+| 15 | [TUC→FLN](https://www.google.com/travel/flights?q=Flights%20from%20TUC%20to%20FLN%20on%202027-02-26%20through%202027-03-07) | 02-26 → 03-07 | $442 | — | **$442** | typical | 12-03T01:18 |
 
 *Nacional estimado (todavía sin cotizar).*
