@@ -1,9 +1,11 @@
 name: Radar de vuelos
 
+# El bot corre en bucle: busca, guarda y espera hasta completar 10 minutos,
+# durante ~5 h 50 min. Al terminar se relanza solo (workflow_dispatch).
+# El horario de abajo es solo un respaldo por si la cadena se corta.
 on:
   schedule:
-    # Cada 10 minutos, día y noche (evita el minuto 0, que GitHub demora).
-    - cron: "3,13,23,33,43,53 * * * *"
+    - cron: "17 */6 * * *"
   workflow_dispatch: {}
   push:
     branches: [main]
@@ -12,15 +14,17 @@ on:
 permissions:
   contents: write
   issues: write
+  actions: write
 
+# Una sola instancia: la corrida nueva reemplaza a la anterior.
 concurrency:
   group: radar
-  cancel-in-progress: false
+  cancel-in-progress: true
 
 jobs:
   radar:
     runs-on: ubuntu-latest
-    timeout-minutes: 9
+    timeout-minutes: 360
     steps:
       - uses: actions/checkout@v4
 
@@ -31,18 +35,29 @@ jobs:
 
       - run: pip install -r requirements.txt
 
-      - name: Buscar vuelos
+      - name: Buscar vuelos cada 10 minutos
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-        run: python radar.py
-
-      - name: Guardar historial
-        if: always()
         run: |
           git config user.name "radar-vuelos"
           git config user.email "radar-vuelos@users.noreply.github.com"
-          mkdir -p data && git add data/
-          git diff --cached --quiet || git commit -m "Radar: $(date -u +'%Y-%m-%d %H:%M') UTC"
-          git push || (git pull --rebase && git push)
+          fin=$(( $(date +%s) + 350*60 ))
+          while [ "$(date +%s)" -lt "$fin" ]; do
+            inicio=$(date +%s)
+            python radar.py || echo "::warning::La búsqueda falló, sigo en la próxima vuelta"
+            mkdir -p data && git add data/
+            if ! git diff --cached --quiet; then
+              git commit -q -m "Radar: $(date -u +'%Y-%m-%d %H:%M') UTC"
+              git pull -q --rebase || git rebase --abort
+              git push -q || echo "::warning::No pude guardar esta vuelta"
+            fi
+            espera=$(( 600 - ($(date +%s) - inicio) ))
+            if [ "$espera" -gt 0 ]; then sleep "$espera"; fi
+          done
+
+      - name: Relevo (relanzar el bot)
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh workflow run radar.yml --ref main -R "$GITHUB_REPOSITORY"
