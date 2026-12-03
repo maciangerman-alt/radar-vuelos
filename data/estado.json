@@ -1,5 +1,5 @@
 {
- "cursor": 726,
+ "cursor": 738,
  "nacionales": {
   "TUC-AEP|2027-02-17|2027-02-25": 119.0,
   "TUC-AEP|2027-02-09|2027-02-19": 140.0,
@@ -178,12 +178,16 @@
   "TUC-AEP|2027-02-11|2027-02-18": 107.0,
   "TUC-AEP|2027-04-22|2027-04-29": 102.0,
   "TUC-AEP|2027-03-17|2027-03-24": 168.0,
-  "TUC-AEP|2027-03-15|2027-03-26": 132.0
+  "TUC-AEP|2027-03-15|2027-03-26": 132.0,
+  "TUC-AEP|2027-03-27|2027-04-05": 140.0,
+  "TUC-AEP|2027-03-31|2027-04-08": 118.0,
+  "TUC-AEP|2027-04-06|2027-04-15": 102.0
  },
  "ultimo_aviso": null,
  "promos_vistas": [
   "https://promociones-aereas.com.ar/2026/12/alquiler-de-autos-en-rio-de-janeiro-por-dia-tarifa-flexible-au-p.html",
   "https://promociones-aereas.com.ar/2026/12/aruba-regalado-vuelos-con-conexion-o-directo-desde-bs-as-con-carry-on-copa-airlines-aerolineas-argentinas-rt-p.html",
+  "https://promociones-aereas.com.ar/2026/12/barcelona-en-cuotas-vuelos-directos-desde-buenos-aires-level-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/bombazo-paquetes-a-natal-hotel-all-inclusive-y-vuelos-directos-desde-buenos-aires-jetsmart-pa-p-2.html",
   "https://promociones-aereas.com.ar/2026/12/brasil-desde-cordoba-vuelos-directos-a-florianopolis-pago-en-cuotas-jetsmart-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/colombia-te-espera-paquetes-a-santa-marta-vuelos-con-carry-on-hotel-con-desayuno-desde-buenos-aires-copa-airlines-pa-p.html",
