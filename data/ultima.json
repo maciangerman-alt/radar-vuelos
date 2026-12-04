@@ -1,9 +1,25 @@
 {
- "hora": "2026-12-04T09:41+00:00",
+ "hora": "2026-12-04T10:26+00:00",
  "intentadas": 15,
- "con_precio": 0,
+ "con_precio": 1,
  "aviso": false,
- "observaciones": 582,
+ "observaciones": 583,
  "aprendizaje": 300,
- "resultados": []
+ "resultados": [
+  {
+   "origen": "TUC",
+   "destino": "FLN",
+   "hub": null,
+   "ida": "2027-02-24",
+   "vuelta": "2027-03-02",
+   "precio": 446.0,
+   "nacional": 0.0,
+   "nacional_estimado": false,
+   "total": 446.0,
+   "moneda": "$",
+   "aerolinea": "Aerolineas Argentinas",
+   "escalas": 1,
+   "nivel": "typical"
+  }
+ ]
 }
