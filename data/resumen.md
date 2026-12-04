@@ -1,12 +1,12 @@
 # Radar de vuelos a Brasil
 
-Última corrida: 2026-12-04 12:41 UTC · 11/15 búsquedas con precio · 606 precios en historial.
+Última corrida: 2026-12-04 13:26 UTC · 10/15 búsquedas con precio · 616 precios en historial.
 
 ## Las 15 más baratas desde Tucumán (precio total ida y vuelta)
 
 | # | Ruta | Fechas | Internac. | Nacional | **Total** | Nivel | Visto |
 |---|---|---|---|---|---|---|---|
-| 1 | [AEP→GIG](https://www.google.com/travel/flights?q=Flights%20from%20AEP%20to%20GIG%20on%202027-04-21%20through%202027-04-28) | 04-21 → 04-28 | $281 | 102 | **$383** | typical | 12-04T11:11 |
+| 1 | [AEP→GIG](https://www.google.com/travel/flights?q=Flights%20from%20AEP%20to%20GIG%20on%202027-04-21%20through%202027-04-28) | 04-21 → 04-28 | $280 | 102 | **$382** | typical | 12-04T13:26 |
 | 2 | [EZE→FLN](https://www.google.com/travel/flights?q=Flights%20from%20EZE%20to%20FLN%20on%202027-03-18%20through%202027-03-26) | 03-18 → 03-26 | $240 | 150 | **$390** | typical | 12-03T01:18 |
 | 3 | [EZE→GRU](https://www.google.com/travel/flights?q=Flights%20from%20EZE%20to%20GRU%20on%202027-04-07%20through%202027-04-14) | 04-07 → 04-14 | $305 | 102 | **$407** | typical | 12-04T01:05 |
 | 4 | [AEP→FLN](https://www.google.com/travel/flights?q=Flights%20from%20AEP%20to%20FLN%20on%202027-04-21%20through%202027-04-30) | 04-21 → 04-30 | $306 | 102 | **$408** | typical | 12-04T07:06 |
@@ -20,6 +20,6 @@
 | 12 | [EZE→FLN](https://www.google.com/travel/flights?q=Flights%20from%20EZE%20to%20FLN%20on%202027-02-22%20through%202027-03-02) | 02-22 → 03-02 | $331 | 96 | **$427** | typical | 12-03T18:20 |
 | 13 | [AEP→FLN](https://www.google.com/travel/flights?q=Flights%20from%20AEP%20to%20FLN%20on%202027-04-25%20through%202027-05-03) | 04-25 → 05-03 | $322 | 113 | **$435** | typical | 12-03T09:20 |
 | 14 | [EZE→FLN](https://www.google.com/travel/flights?q=Flights%20from%20EZE%20to%20FLN%20on%202027-03-04%20through%202027-03-12) | 03-04 → 03-12 | $316 | 119 | **$435** | typical | 12-03T19:05 |
-| 15 | [EZE→FLN](https://www.google.com/travel/flights?q=Flights%20from%20EZE%20to%20FLN%20on%202027-02-26%20through%202027-03-05) | 02-26 → 03-05 | $331 | 105 | **$436** | typical | 12-04T12:41 |
+| 15 | [EZE→FLN](https://www.google.com/travel/flights?q=Flights%20from%20EZE%20to%20FLN%20on%202027-02-26%20through%202027-03-05) | 02-26 → 03-05 | $331 | 105 | **$436** | typical | 12-04T13:26 |
 
 *Nacional estimado (todavía sin cotizar).*
