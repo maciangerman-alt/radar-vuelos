@@ -1,9 +1,9 @@
 {
- "hora": "2026-12-05T09:47+00:00",
+ "hora": "2026-12-05T10:32+00:00",
  "intentadas": 15,
- "con_precio": 3,
+ "con_precio": 2,
  "aviso": false,
- "observaciones": 852,
+ "observaciones": 854,
  "aprendizaje": 300,
  "resultados": [
   {
@@ -23,32 +23,17 @@
   },
   {
    "origen": "EZE",
-   "destino": "FLN",
+   "destino": "NVT",
    "hub": "EZE",
-   "ida": "2027-02-26",
-   "vuelta": "2027-03-05",
-   "precio": 332.0,
-   "nacional": 105.0,
+   "ida": "2027-01-13",
+   "vuelta": "2027-01-19",
+   "precio": 713.0,
+   "nacional": 287.0,
    "nacional_estimado": false,
-   "total": 437.0,
+   "total": 1000.0,
    "moneda": "$",
-   "aerolinea": "JetSMART",
-   "escalas": 0,
-   "nivel": "typical"
-  },
-  {
-   "origen": "AEP",
-   "destino": "SSA",
-   "hub": "AEP",
-   "ida": "2027-03-16",
-   "vuelta": "2027-03-22",
-   "precio": 560.0,
-   "nacional": 134.0,
-   "nacional_estimado": false,
-   "total": 694.0,
-   "moneda": "$",
-   "aerolinea": "LATAM",
-   "escalas": 1,
+   "aerolinea": "Gol",
+   "escalas": 2,
    "nivel": "high"
   }
  ]
