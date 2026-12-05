@@ -1,40 +1,9 @@
 {
- "hora": "2026-12-05T06:12+00:00",
+ "hora": "2026-12-05T06:57+00:00",
  "intentadas": 15,
- "con_precio": 2,
+ "con_precio": 0,
  "aviso": false,
  "observaciones": 840,
  "aprendizaje": 300,
- "resultados": [
-  {
-   "origen": "EZE",
-   "destino": "SSA",
-   "hub": "EZE",
-   "ida": "2027-04-23",
-   "vuelta": "2027-05-03",
-   "precio": 583.0,
-   "nacional": 107.0,
-   "nacional_estimado": false,
-   "total": 690.0,
-   "moneda": "$",
-   "aerolinea": "LATAM",
-   "escalas": 1,
-   "nivel": "high"
-  },
-  {
-   "origen": "AEP",
-   "destino": "BPS",
-   "hub": "AEP",
-   "ida": "2027-03-24",
-   "vuelta": "2027-03-30",
-   "precio": 727.0,
-   "nacional": 150.0,
-   "nacional_estimado": false,
-   "total": 877.0,
-   "moneda": "$",
-   "aerolinea": "LATAM",
-   "escalas": 1,
-   "nivel": "high"
-  }
- ]
+ "resultados": []
 }
