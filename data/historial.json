@@ -13406,5 +13406,37 @@
   "nacional_estimado": false,
   "total": 629.0,
   "visto": "2026-12-05T05:26+00:00"
+ },
+ {
+  "origen": "AEP",
+  "destino": "BPS",
+  "hub": "AEP",
+  "ida": "2027-03-24",
+  "vuelta": "2027-03-30",
+  "precio": 727.0,
+  "moneda": "$",
+  "aerolinea": "LATAM",
+  "escalas": 1,
+  "nivel": "high",
+  "nacional": 150.0,
+  "nacional_estimado": false,
+  "total": 877.0,
+  "visto": "2026-12-05T06:12+00:00"
+ },
+ {
+  "origen": "EZE",
+  "destino": "SSA",
+  "hub": "EZE",
+  "ida": "2027-04-23",
+  "vuelta": "2027-05-03",
+  "precio": 583.0,
+  "moneda": "$",
+  "aerolinea": "LATAM",
+  "escalas": 1,
+  "nivel": "high",
+  "nacional": 107.0,
+  "nacional_estimado": false,
+  "total": 690.0,
+  "visto": "2026-12-05T06:12+00:00"
  }
 ]
