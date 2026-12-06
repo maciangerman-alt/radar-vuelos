@@ -1,9 +1,25 @@
 {
- "hora": "2026-12-06T09:44+00:00",
+ "hora": "2026-12-06T10:29+00:00",
  "intentadas": 15,
- "con_precio": 0,
+ "con_precio": 1,
  "aviso": false,
- "observaciones": 1128,
+ "observaciones": 1129,
  "aprendizaje": 300,
- "resultados": []
+ "resultados": [
+  {
+   "origen": "TUC",
+   "destino": "FLN",
+   "hub": null,
+   "ida": "2027-02-28",
+   "vuelta": "2027-03-08",
+   "precio": 449.0,
+   "nacional": 0.0,
+   "nacional_estimado": false,
+   "total": 449.0,
+   "moneda": "$",
+   "aerolinea": "JetSMART",
+   "escalas": 1,
+   "nivel": "typical"
+  }
+ ]
 }

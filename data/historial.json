@@ -18046,5 +18046,21 @@
   "nacional_estimado": false,
   "total": 928.0,
   "visto": "2026-12-06T08:59+00:00"
+ },
+ {
+  "origen": "TUC",
+  "destino": "FLN",
+  "hub": null,
+  "ida": "2027-02-28",
+  "vuelta": "2027-03-08",
+  "precio": 449.0,
+  "moneda": "$",
+  "aerolinea": "JetSMART",
+  "escalas": 1,
+  "nivel": "typical",
+  "nacional": 0.0,
+  "nacional_estimado": false,
+  "total": 449.0,
+  "visto": "2026-12-06T10:29+00:00"
  }
 ]
