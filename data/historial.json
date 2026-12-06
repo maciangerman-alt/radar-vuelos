@@ -17694,5 +17694,21 @@
   "nacional_estimado": false,
   "total": 734.0,
   "visto": "2026-12-06T06:47+00:00"
+ },
+ {
+  "origen": "EZE",
+  "destino": "FOR",
+  "hub": "EZE",
+  "ida": "2027-01-31",
+  "vuelta": "2027-02-10",
+  "precio": 790.0,
+  "moneda": "$",
+  "aerolinea": "Gol",
+  "escalas": 2,
+  "nivel": "typical",
+  "nacional": 114.0,
+  "nacional_estimado": false,
+  "total": 904.0,
+  "visto": "2026-12-06T07:29+00:00"
  }
 ]
