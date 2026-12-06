@@ -18062,5 +18062,21 @@
   "nacional_estimado": false,
   "total": 449.0,
   "visto": "2026-12-06T10:29+00:00"
+ },
+ {
+  "origen": "AEP",
+  "destino": "GIG",
+  "hub": "AEP",
+  "ida": "2027-04-21",
+  "vuelta": "2027-04-28",
+  "precio": 281.0,
+  "moneda": "$",
+  "aerolinea": "Gol",
+  "escalas": 0,
+  "nivel": "typical",
+  "nacional": 102.0,
+  "nacional_estimado": false,
+  "total": 383.0,
+  "visto": "2026-12-06T11:14+00:00"
  }
 ]
