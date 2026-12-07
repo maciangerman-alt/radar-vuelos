@@ -1,40 +1,9 @@
 {
- "hora": "2026-12-07T12:36+00:00",
+ "hora": "2026-12-07T13:21+00:00",
  "intentadas": 15,
- "con_precio": 2,
+ "con_precio": 0,
  "aviso": false,
  "observaciones": 1383,
  "aprendizaje": 300,
- "resultados": [
-  {
-   "origen": "EZE",
-   "destino": "FLN",
-   "hub": "EZE",
-   "ida": "2027-02-26",
-   "vuelta": "2027-03-05",
-   "precio": 332.0,
-   "nacional": 105.0,
-   "nacional_estimado": false,
-   "total": 437.0,
-   "moneda": "$",
-   "aerolinea": "JetSMART",
-   "escalas": 0,
-   "nivel": "typical"
-  },
-  {
-   "origen": "TUC",
-   "destino": "FLN",
-   "hub": null,
-   "ida": "2027-02-14",
-   "vuelta": "2027-02-23",
-   "precio": 567.0,
-   "nacional": 0.0,
-   "nacional_estimado": false,
-   "total": 567.0,
-   "moneda": "$",
-   "aerolinea": "JetSMART",
-   "escalas": 1,
-   "nivel": "high"
-  }
- ]
+ "resultados": []
 }
