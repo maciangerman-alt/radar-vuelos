@@ -21646,5 +21646,21 @@
   "nacional_estimado": false,
   "total": 1157.0,
   "visto": "2026-12-07T06:06+00:00"
+ },
+ {
+  "origen": "AEP",
+  "destino": "SSA",
+  "hub": "AEP",
+  "ida": "2027-04-19",
+  "vuelta": "2027-04-27",
+  "precio": 563.0,
+  "moneda": "$",
+  "aerolinea": "LATAM",
+  "escalas": 1,
+  "nivel": "high",
+  "nacional": 102.0,
+  "nacional_estimado": false,
+  "total": 665.0,
+  "visto": "2026-12-07T06:51+00:00"
  }
 ]

@@ -1,24 +1,24 @@
 {
- "hora": "2026-12-07T06:06+00:00",
+ "hora": "2026-12-07T06:51+00:00",
  "intentadas": 15,
  "con_precio": 1,
  "aviso": false,
- "observaciones": 1353,
+ "observaciones": 1354,
  "aprendizaje": 300,
  "resultados": [
   {
-   "origen": "EZE",
-   "destino": "POA",
-   "hub": "EZE",
-   "ida": "2027-01-05",
-   "vuelta": "2027-01-15",
-   "precio": 743.0,
-   "nacional": 414.0,
+   "origen": "AEP",
+   "destino": "SSA",
+   "hub": "AEP",
+   "ida": "2027-04-19",
+   "vuelta": "2027-04-27",
+   "precio": 563.0,
+   "nacional": 102.0,
    "nacional_estimado": false,
-   "total": 1157.0,
+   "total": 665.0,
    "moneda": "$",
-   "aerolinea": "Gol",
-   "escalas": 2,
+   "aerolinea": "LATAM",
+   "escalas": 1,
    "nivel": "high"
   }
  ]
