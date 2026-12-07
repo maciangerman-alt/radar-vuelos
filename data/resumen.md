@@ -1,13 +1,13 @@
 # Radar de vuelos a Brasil
 
-Última corrida: 2026-12-07 19:21 UTC · 14/15 búsquedas con precio · 1460 precios en historial.
+Última corrida: 2026-12-07 20:06 UTC · 11/15 búsquedas con precio · 1471 precios en historial.
 
 ## Las 15 más baratas desde Tucumán (precio total ida y vuelta)
 
 | # | Ruta | Fechas | Internac. | Nacional | **Total** | Nivel | Visto |
 |---|---|---|---|---|---|---|---|
-| 1 | [AEP→GIG](https://www.google.com/travel/flights?q=Flights%20from%20AEP%20to%20GIG%20on%202027-04-21%20through%202027-04-28) | 04-21 → 04-28 | $282 | 102 | **$384** | typical | 12-07T19:21 |
-| 2 | [AEP→GIG](https://www.google.com/travel/flights?q=Flights%20from%20AEP%20to%20GIG%20on%202027-04-21%20through%202027-04-29) | 04-21 → 04-29 | $282 | 102 | **$384** | typical | 12-07T19:21 |
+| 1 | [AEP→GIG](https://www.google.com/travel/flights?q=Flights%20from%20AEP%20to%20GIG%20on%202027-04-21%20through%202027-04-28) | 04-21 → 04-28 | $282 | 102 | **$384** | typical | 12-07T20:06 |
+| 2 | [AEP→GIG](https://www.google.com/travel/flights?q=Flights%20from%20AEP%20to%20GIG%20on%202027-04-21%20through%202027-04-29) | 04-21 → 04-29 | $282 | 102 | **$384** | typical | 12-07T20:06 |
 | 3 | [EZE→FLN](https://www.google.com/travel/flights?q=Flights%20from%20EZE%20to%20FLN%20on%202027-03-18%20through%202027-03-26) | 03-18 → 03-26 | $240 | 150 | **$390** | typical | 12-03T01:18 |
 | 4 | [AEP→FLN](https://www.google.com/travel/flights?q=Flights%20from%20AEP%20to%20FLN%20on%202027-04-27%20through%202027-05-06) | 04-27 → 05-06 | $257 | 145 | **$402** | low | 12-07T19:21 |
 | 5 | [EZE→GRU](https://www.google.com/travel/flights?q=Flights%20from%20EZE%20to%20GRU%20on%202027-04-07%20through%202027-04-14) | 04-07 → 04-14 | $305 | 102 | **$407** | typical | 12-04T01:05 |
