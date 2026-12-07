@@ -1,5 +1,5 @@
 {
- "cursor": 2214,
+ "cursor": 2226,
  "nacionales": {
   "TUC-AEP|2027-02-17|2027-02-25": 119.0,
   "TUC-AEP|2027-02-09|2027-02-19": 140.0,
@@ -277,7 +277,8 @@
   "TUC-AEP|2027-03-15|2027-03-23": 142.0,
   "TUC-AEP|2027-03-09|2027-03-19": 110.0,
   "TUC-AEP|2027-03-05|2027-03-12": 133.0,
-  "TUC-AEP|2027-02-25|2027-03-04": 96.0
+  "TUC-AEP|2027-02-25|2027-03-04": 96.0,
+  "TUC-AEP|2027-03-03|2027-03-11": 96.0
  },
  "ultimo_aviso": null,
  "promos_vistas": [
@@ -337,6 +338,7 @@
   "https://promociones-aereas.com.ar/2026/12/paquetes-a-praia-da-pipa-vuelos-directos-alojamiento-desde-buenos-aires-jetsmart-pa-p-2.html",
   "https://promociones-aereas.com.ar/2026/12/para-emitir-vuelos-baratos-a-nueva-york-desde-buenos-aires-arajet-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/paraiso-mexicano-paquetes-a-holbox-vuelos-directos-con-carry-on-y-hotel-a-pasos-de-la-playa-desde-buenos-aires-aerolineas-argentinas-pa-p.html",
+  "https://promociones-aereas.com.ar/2026/12/planazo-madrid-con-carry-on-desde-buenos-aires-latam-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/planeando-las-vacaciones-de-verano-te-contamos-cuales-son-los-articulos-de-playa-imperdibles-m.html",
   "https://promociones-aereas.com.ar/2026/12/preciazo-a-rio-de-janeiro-vuelos-directos-con-carry-on-desde-aeroparque-gol-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/punta-cana-directo-desde-buenos-aires-temporada-alta-y-en-cuotas-arajet-rt-p.html",
