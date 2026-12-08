@@ -1,25 +1,9 @@
 {
- "hora": "2026-12-08T07:37+00:00",
+ "hora": "2026-12-08T07:41+00:00",
  "intentadas": 15,
- "con_precio": 1,
+ "con_precio": 0,
  "aviso": false,
  "observaciones": 1611,
  "aprendizaje": 300,
- "resultados": [
-  {
-   "origen": "EZE",
-   "destino": "NVT",
-   "hub": "EZE",
-   "ida": "2027-04-07",
-   "vuelta": "2027-04-17",
-   "precio": 594.0,
-   "nacional": 111.0,
-   "nacional_estimado": false,
-   "total": 705.0,
-   "moneda": "$",
-   "aerolinea": "LATAM",
-   "escalas": 1,
-   "nivel": "typical"
-  }
- ]
+ "resultados": []
 }
