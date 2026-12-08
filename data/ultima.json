@@ -1,9 +1,40 @@
 {
- "hora": "2026-12-08T09:56+00:00",
+ "hora": "2026-12-08T10:41+00:00",
  "intentadas": 15,
- "con_precio": 0,
+ "con_precio": 2,
  "aviso": false,
- "observaciones": 1617,
+ "observaciones": 1619,
  "aprendizaje": 300,
- "resultados": []
+ "resultados": [
+  {
+   "origen": "TUC",
+   "destino": "GIG",
+   "hub": null,
+   "ida": "2027-04-29",
+   "vuelta": "2027-05-05",
+   "precio": 342.0,
+   "nacional": 0.0,
+   "nacional_estimado": false,
+   "total": 342.0,
+   "moneda": "$",
+   "aerolinea": "JetSMART",
+   "escalas": 1,
+   "nivel": "typical"
+  },
+  {
+   "origen": "AEP",
+   "destino": "REC",
+   "hub": "AEP",
+   "ida": "2027-01-29",
+   "vuelta": "2027-02-05",
+   "precio": 850.0,
+   "nacional": 185.0,
+   "nacional_estimado": false,
+   "total": 1035.0,
+   "moneda": "$",
+   "aerolinea": "LATAM",
+   "escalas": 1,
+   "nivel": "high"
+  }
+ ]
 }
