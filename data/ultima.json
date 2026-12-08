@@ -1,25 +1,9 @@
 {
- "hora": "2026-12-08T09:11+00:00",
+ "hora": "2026-12-08T09:56+00:00",
  "intentadas": 15,
- "con_precio": 1,
+ "con_precio": 0,
  "aviso": false,
  "observaciones": 1617,
  "aprendizaje": 300,
- "resultados": [
-  {
-   "origen": "AEP",
-   "destino": "MCZ",
-   "hub": "AEP",
-   "ida": "2027-01-03",
-   "vuelta": "2027-01-13",
-   "precio": 1183.0,
-   "nacional": 466.0,
-   "nacional_estimado": false,
-   "total": 1649.0,
-   "moneda": "$",
-   "aerolinea": "LATAM",
-   "escalas": 1,
-   "nivel": "high"
-  }
- ]
+ "resultados": []
 }
