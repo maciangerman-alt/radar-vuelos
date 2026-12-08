@@ -25854,5 +25854,21 @@
   "nacional_estimado": false,
   "total": 705.0,
   "visto": "2026-12-08T08:26+00:00"
+ },
+ {
+  "origen": "AEP",
+  "destino": "MCZ",
+  "hub": "AEP",
+  "ida": "2027-01-03",
+  "vuelta": "2027-01-13",
+  "precio": 1183.0,
+  "moneda": "$",
+  "aerolinea": "LATAM",
+  "escalas": 1,
+  "nivel": "high",
+  "nacional": 466.0,
+  "nacional_estimado": false,
+  "total": 1649.0,
+  "visto": "2026-12-08T09:11+00:00"
  }
 ]
