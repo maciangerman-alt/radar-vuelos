@@ -1,9 +1,55 @@
 {
- "hora": "2026-12-09T03:10+00:00",
+ "hora": "2026-12-09T03:55+00:00",
  "intentadas": 15,
- "con_precio": 0,
+ "con_precio": 3,
  "aviso": false,
- "observaciones": 1809,
+ "observaciones": 1812,
  "aprendizaje": 300,
- "resultados": []
+ "resultados": [
+  {
+   "origen": "AEP",
+   "destino": "FLN",
+   "hub": "AEP",
+   "ida": "2027-04-29",
+   "vuelta": "2027-05-06",
+   "precio": 258.0,
+   "nacional": 102.0,
+   "nacional_estimado": false,
+   "total": 360.0,
+   "moneda": "$",
+   "aerolinea": "JetSMART",
+   "escalas": 0,
+   "nivel": "low"
+  },
+  {
+   "origen": "EZE",
+   "destino": "FLN",
+   "hub": "EZE",
+   "ida": "2027-01-25",
+   "vuelta": "2027-02-01",
+   "precio": 370.0,
+   "nacional": 110.0,
+   "nacional_estimado": true,
+   "total": 480.0,
+   "moneda": "$",
+   "aerolinea": "JetSMART",
+   "escalas": 0,
+   "nivel": "typical"
+  },
+  {
+   "origen": "EZE",
+   "destino": "SSA",
+   "hub": "EZE",
+   "ida": "2027-01-27",
+   "vuelta": "2027-02-02",
+   "precio": 697.0,
+   "nacional": 128.0,
+   "nacional_estimado": false,
+   "total": 825.0,
+   "moneda": "$",
+   "aerolinea": "Turkish Airlines, LATAM",
+   "escalas": 1,
+   "nivel": "typical"
+  }
+ ]
 }
