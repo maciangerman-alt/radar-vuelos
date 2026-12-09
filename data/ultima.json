@@ -1,9 +1,9 @@
 {
- "hora": "2026-12-09T07:58+00:00",
+ "hora": "2026-12-09T08:43+00:00",
  "intentadas": 15,
- "con_precio": 1,
+ "con_precio": 4,
  "aviso": false,
- "observaciones": 1869,
+ "observaciones": 1873,
  "aprendizaje": 300,
  "resultados": [
   {
@@ -20,6 +20,51 @@
    "aerolinea": "JetSMART",
    "escalas": 0,
    "nivel": "typical"
+  },
+  {
+   "origen": "AEP",
+   "destino": "GIG",
+   "hub": "AEP",
+   "ida": "2027-04-25",
+   "vuelta": "2027-05-02",
+   "precio": 358.0,
+   "nacional": 102.0,
+   "nacional_estimado": false,
+   "total": 460.0,
+   "moneda": "$",
+   "aerolinea": "JetSMART",
+   "escalas": 1,
+   "nivel": "typical"
+  },
+  {
+   "origen": "AEP",
+   "destino": "BPS",
+   "hub": "AEP",
+   "ida": "2027-01-21",
+   "vuelta": "2027-01-28",
+   "precio": 747.0,
+   "nacional": 151.0,
+   "nacional_estimado": false,
+   "total": 898.0,
+   "moneda": "$",
+   "aerolinea": "Gol",
+   "escalas": 2,
+   "nivel": "typical"
+  },
+  {
+   "origen": "AEP",
+   "destino": "FOR",
+   "hub": "AEP",
+   "ida": "2027-01-13",
+   "vuelta": "2027-01-20",
+   "precio": 894.0,
+   "nacional": 267.0,
+   "nacional_estimado": false,
+   "total": 1161.0,
+   "moneda": "$",
+   "aerolinea": "Gol",
+   "escalas": 2,
+   "nivel": "high"
   }
  ]
 }
