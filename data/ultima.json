@@ -1,55 +1,25 @@
 {
- "hora": "2026-12-09T09:28+00:00",
+ "hora": "2026-12-09T10:13+00:00",
  "intentadas": 15,
- "con_precio": 3,
+ "con_precio": 1,
  "aviso": false,
- "observaciones": 1876,
+ "observaciones": 1877,
  "aprendizaje": 300,
  "resultados": [
   {
-   "origen": "AEP",
-   "destino": "GRU",
-   "hub": "AEP",
-   "ida": "2027-02-08",
-   "vuelta": "2027-02-17",
-   "precio": 333.0,
-   "nacional": 119.0,
+   "origen": "EZE",
+   "destino": "POA",
+   "hub": "EZE",
+   "ida": "2027-03-08",
+   "vuelta": "2027-03-18",
+   "precio": 393.0,
+   "nacional": 111.0,
    "nacional_estimado": false,
-   "total": 452.0,
-   "moneda": "$",
-   "aerolinea": "Gol",
-   "escalas": 0,
-   "nivel": "typical"
-  },
-  {
-   "origen": "AEP",
-   "destino": "REC",
-   "hub": "AEP",
-   "ida": "2027-03-24",
-   "vuelta": "2027-03-30",
-   "precio": 636.0,
-   "nacional": 150.0,
-   "nacional_estimado": false,
-   "total": 786.0,
+   "total": 504.0,
    "moneda": "$",
    "aerolinea": "LATAM",
    "escalas": 1,
-   "nivel": "high"
-  },
-  {
-   "origen": "EZE",
-   "destino": "BPS",
-   "hub": "EZE",
-   "ida": "2027-01-25",
-   "vuelta": "2027-02-03",
-   "precio": 876.0,
-   "nacional": 170.0,
-   "nacional_estimado": false,
-   "total": 1046.0,
-   "moneda": "$",
-   "aerolinea": "Gol",
-   "escalas": 2,
-   "nivel": "high"
+   "nivel": "typical"
   }
  ]
 }
