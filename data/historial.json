@@ -29886,5 +29886,21 @@
   "nacional_estimado": false,
   "total": 703.0,
   "visto": "2026-12-09T07:13+00:00"
+ },
+ {
+  "origen": "EZE",
+  "destino": "FLN",
+  "hub": "EZE",
+  "ida": "2027-02-26",
+  "vuelta": "2027-03-05",
+  "precio": 333.0,
+  "moneda": "$",
+  "aerolinea": "JetSMART",
+  "escalas": 0,
+  "nivel": "typical",
+  "nacional": 105.0,
+  "nacional_estimado": false,
+  "total": 438.0,
+  "visto": "2026-12-09T07:58+00:00"
  }
 ]
