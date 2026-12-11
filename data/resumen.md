@@ -1,13 +1,13 @@
 # Radar de vuelos a Brasil
 
-Última corrida: 2026-12-11 04:10 UTC · 4/15 búsquedas con precio · 2365 precios en historial.
+Última corrida: 2026-12-11 04:55 UTC · 9/15 búsquedas con precio · 2374 precios en historial.
 
 ## Las 15 más baratas desde Tucumán (precio total ida y vuelta)
 
 | # | Ruta | Fechas | Internac. | Nacional | **Total** | Nivel | Visto |
 |---|---|---|---|---|---|---|---|
-| 1 | [TUC→GIG](https://www.google.com/travel/flights?q=Flights%20from%20TUC%20to%20GIG%20on%202027-04-29%20through%202027-05-05) | 04-29 → 05-05 | $342 | — | **$342** | typical | 12-11T03:25 |
-| 2 | [TUC→GIG](https://www.google.com/travel/flights?q=Flights%20from%20TUC%20to%20GIG%20on%202027-04-19%20through%202027-04-27) | 04-19 → 04-27 | $342 | — | **$342** | typical | 12-11T04:10 |
+| 1 | [TUC→GIG](https://www.google.com/travel/flights?q=Flights%20from%20TUC%20to%20GIG%20on%202027-04-29%20through%202027-05-05) | 04-29 → 05-05 | $342 | — | **$342** | typical | 12-11T04:55 |
+| 2 | [TUC→GIG](https://www.google.com/travel/flights?q=Flights%20from%20TUC%20to%20GIG%20on%202027-04-19%20through%202027-04-27) | 04-19 → 04-27 | $342 | — | **$342** | typical | 12-11T04:55 |
 | 3 | [TUC→GIG](https://www.google.com/travel/flights?q=Flights%20from%20TUC%20to%20GIG%20on%202027-04-27%20through%202027-05-03) | 04-27 → 05-03 | $343 | — | **$343** | typical | 12-09T19:58 |
 | 4 | [AEP→FLN](https://www.google.com/travel/flights?q=Flights%20from%20AEP%20to%20FLN%20on%202027-04-29%20through%202027-05-07) | 04-29 → 05-07 | $255 | 102 | **$357** | low | 12-10T23:04 |
 | 5 | [AEP→FLN](https://www.google.com/travel/flights?q=Flights%20from%20AEP%20to%20FLN%20on%202027-04-29%20through%202027-05-06) | 04-29 → 05-06 | $258 | 102 | **$360** | low | 12-09T16:13 |
