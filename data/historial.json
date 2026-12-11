@@ -40334,5 +40334,21 @@
   "nacional_estimado": false,
   "total": 751.0,
   "visto": "2026-12-11T17:41+00:00"
+ },
+ {
+  "origen": "EZE",
+  "destino": "BPS",
+  "hub": "EZE",
+  "ida": "2027-03-06",
+  "vuelta": "2027-03-12",
+  "precio": 478.0,
+  "moneda": "$",
+  "aerolinea": "JetSMART",
+  "escalas": 0,
+  "nivel": "typical",
+  "nacional": 133.0,
+  "nacional_estimado": false,
+  "total": 611.0,
+  "visto": "2026-12-11T18:26+00:00"
  }
 ]
