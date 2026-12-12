@@ -41454,5 +41454,53 @@
   "nacional_estimado": false,
   "total": 1214.0,
   "visto": "2026-12-12T00:35+00:00"
+ },
+ {
+  "origen": "EZE",
+  "destino": "FLN",
+  "hub": "EZE",
+  "ida": "2027-02-26",
+  "vuelta": "2027-03-05",
+  "precio": 346.0,
+  "moneda": "$",
+  "aerolinea": "JetSMART",
+  "escalas": 0,
+  "nivel": "typical",
+  "nacional": 105.0,
+  "nacional_estimado": false,
+  "total": 451.0,
+  "visto": "2026-12-12T01:20+00:00"
+ },
+ {
+  "origen": "EZE",
+  "destino": "SSA",
+  "hub": "EZE",
+  "ida": "2027-02-10",
+  "vuelta": "2027-02-19",
+  "precio": 686.0,
+  "moneda": "$",
+  "aerolinea": "LATAM",
+  "escalas": 1,
+  "nivel": "high",
+  "nacional": 140.0,
+  "nacional_estimado": false,
+  "total": 826.0,
+  "visto": "2026-12-12T01:20+00:00"
+ },
+ {
+  "origen": "EZE",
+  "destino": "GIG",
+  "hub": "EZE",
+  "ida": "2027-01-31",
+  "vuelta": "2027-02-07",
+  "precio": 518.0,
+  "moneda": "$",
+  "aerolinea": "JetSMART",
+  "escalas": 0,
+  "nivel": "typical",
+  "nacional": 107.0,
+  "nacional_estimado": false,
+  "total": 625.0,
+  "visto": "2026-12-12T01:20+00:00"
  }
 ]
