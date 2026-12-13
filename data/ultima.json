@@ -1,9 +1,9 @@
 {
- "hora": "2026-12-13T22:53+00:00",
+ "hora": "2026-12-13T23:38+00:00",
  "intentadas": 15,
- "con_precio": 5,
+ "con_precio": 2,
  "aviso": false,
- "observaciones": 3084,
+ "observaciones": 3086,
  "aprendizaje": 300,
  "resultados": [
   {
@@ -35,51 +35,6 @@
    "aerolinea": "JetSMART",
    "escalas": 0,
    "nivel": "typical"
-  },
-  {
-   "origen": "AEP",
-   "destino": "SSA",
-   "hub": "AEP",
-   "ida": "2027-03-20",
-   "vuelta": "2027-03-27",
-   "precio": 639.0,
-   "nacional": 269.0,
-   "nacional_estimado": false,
-   "total": 908.0,
-   "moneda": "$",
-   "aerolinea": "LATAM",
-   "escalas": 1,
-   "nivel": "high"
-  },
-  {
-   "origen": "EZE",
-   "destino": "NAT",
-   "hub": "EZE",
-   "ida": "2027-02-10",
-   "vuelta": "2027-02-16",
-   "precio": 959.0,
-   "nacional": 140.0,
-   "nacional_estimado": false,
-   "total": 1099.0,
-   "moneda": "$",
-   "aerolinea": "Turkish Airlines, LATAM",
-   "escalas": 1,
-   "nivel": "high"
-  },
-  {
-   "origen": "AEP",
-   "destino": "POA",
-   "hub": "AEP",
-   "ida": "2027-01-03",
-   "vuelta": "2027-01-10",
-   "precio": 716.0,
-   "nacional": 474.0,
-   "nacional_estimado": false,
-   "total": 1190.0,
-   "moneda": "$",
-   "aerolinea": "Gol",
-   "escalas": 2,
-   "nivel": "high"
   }
  ]
 }
