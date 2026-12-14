@@ -1,9 +1,25 @@
 {
- "hora": "2026-12-14T07:08+00:00",
+ "hora": "2026-12-14T07:51+00:00",
  "intentadas": 15,
- "con_precio": 0,
+ "con_precio": 1,
  "aviso": false,
- "observaciones": 3138,
+ "observaciones": 3139,
  "aprendizaje": 300,
- "resultados": []
+ "resultados": [
+  {
+   "origen": "EZE",
+   "destino": "GRU",
+   "hub": "EZE",
+   "ida": "2027-04-21",
+   "vuelta": "2027-04-29",
+   "precio": 377.0,
+   "nacional": 102.0,
+   "nacional_estimado": false,
+   "total": 479.0,
+   "moneda": "$",
+   "aerolinea": "Ethiopian",
+   "escalas": 0,
+   "nivel": "high"
+  }
+ ]
 }

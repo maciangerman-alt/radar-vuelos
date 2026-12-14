@@ -50206,5 +50206,21 @@
   "nacional_estimado": false,
   "total": 757.0,
   "visto": "2026-12-14T06:23+00:00"
+ },
+ {
+  "origen": "EZE",
+  "destino": "GRU",
+  "hub": "EZE",
+  "ida": "2027-04-21",
+  "vuelta": "2027-04-29",
+  "precio": 377.0,
+  "moneda": "$",
+  "aerolinea": "Ethiopian",
+  "escalas": 0,
+  "nivel": "high",
+  "nacional": 102.0,
+  "nacional_estimado": false,
+  "total": 479.0,
+  "visto": "2026-12-14T07:51+00:00"
  }
 ]
