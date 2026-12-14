@@ -1,70 +1,9 @@
 {
- "hora": "2026-12-14T06:23+00:00",
+ "hora": "2026-12-14T07:08+00:00",
  "intentadas": 15,
- "con_precio": 4,
+ "con_precio": 0,
  "aviso": false,
  "observaciones": 3138,
  "aprendizaje": 300,
- "resultados": [
-  {
-   "origen": "AEP",
-   "destino": "SSA",
-   "hub": "AEP",
-   "ida": "2027-04-01",
-   "vuelta": "2027-04-09",
-   "precio": 562.0,
-   "nacional": 119.0,
-   "nacional_estimado": false,
-   "total": 681.0,
-   "moneda": "$",
-   "aerolinea": "LATAM",
-   "escalas": 1,
-   "nivel": "high"
-  },
-  {
-   "origen": "EZE",
-   "destino": "FLN",
-   "hub": "EZE",
-   "ida": "2027-02-08",
-   "vuelta": "2027-02-14",
-   "precio": 452.0,
-   "nacional": 242.0,
-   "nacional_estimado": false,
-   "total": 694.0,
-   "moneda": "$",
-   "aerolinea": "JetSMART",
-   "escalas": 0,
-   "nivel": "high"
-  },
-  {
-   "origen": "AEP",
-   "destino": "FOR",
-   "hub": "AEP",
-   "ida": "2027-04-09",
-   "vuelta": "2027-04-15",
-   "precio": 655.0,
-   "nacional": 102.0,
-   "nacional_estimado": false,
-   "total": 757.0,
-   "moneda": "$",
-   "aerolinea": "LATAM",
-   "escalas": 1,
-   "nivel": "high"
-  },
-  {
-   "origen": "EZE",
-   "destino": "SSA",
-   "hub": "EZE",
-   "ida": "2027-03-18",
-   "vuelta": "2027-03-28",
-   "precio": 720.0,
-   "nacional": 150.0,
-   "nacional_estimado": false,
-   "total": 870.0,
-   "moneda": "$",
-   "aerolinea": "LATAM",
-   "escalas": 1,
-   "nivel": "high"
-  }
- ]
+ "resultados": []
 }
