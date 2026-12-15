@@ -1,6 +1,6 @@
 # Radar de vuelos a Brasil
 
-Última corrida: 2026-12-15 11:50 UTC · 6/15 búsquedas con precio · 3448 precios en historial.
+Última corrida: 2026-12-15 12:35 UTC · 7/15 búsquedas con precio · 3455 precios en historial.
 
 ## Las 15 más baratas desde Tucumán (precio total ida y vuelta)
 
@@ -16,10 +16,10 @@
 | 8 | [AEP→GIG](https://www.google.com/travel/flights?q=Flights%20from%20AEP%20to%20GIG%20on%202027-04-21%20through%202027-04-27) | 04-21 → 04-27 | $281 | 102 | **$383** | typical | 12-14T21:22 |
 | 9 | [EZE→FLN](https://www.google.com/travel/flights?q=Flights%20from%20EZE%20to%20FLN%20on%202027-03-18%20through%202027-03-26) | 03-18 → 03-26 | $240 | 150 | **$390** | typical | 12-03T01:18 |
 | 10 | [AEP→GIG](https://www.google.com/travel/flights?q=Flights%20from%20AEP%20to%20GIG%20on%202027-04-23%20through%202027-05-01) | 04-23 → 05-01 | $282 | 112 | **$394** | typical | 12-09T10:58 |
-| 11 | [TUC→GIG](https://www.google.com/travel/flights?q=Flights%20from%20TUC%20to%20GIG%20on%202027-04-21%20through%202027-04-28) | 04-21 → 04-28 | $395 | — | **$395** | typical | 12-12T23:49 |
-| 12 | [TUC→GIG](https://www.google.com/travel/flights?q=Flights%20from%20TUC%20to%20GIG%20on%202027-04-23%20through%202027-05-01) | 04-23 → 05-01 | $398 | — | **$398** | typical | 12-11T23:50 |
-| 13 | [TUC→GIG](https://www.google.com/travel/flights?q=Flights%20from%20TUC%20to%20GIG%20on%202027-04-13%20through%202027-04-20) | 04-13 → 04-20 | $401 | — | **$401** | typical | 12-10T19:19 |
-| 14 | [AEP→FLN](https://www.google.com/travel/flights?q=Flights%20from%20AEP%20to%20FLN%20on%202027-04-27%20through%202027-05-06) | 04-27 → 05-06 | $257 | 145 | **$402** | low | 12-07T19:21 |
-| 15 | [TUC→GIG](https://www.google.com/travel/flights?q=Flights%20from%20TUC%20to%20GIG%20on%202027-04-27%20through%202027-05-06) | 04-27 → 05-06 | $402 | — | **$402** | typical | 12-08T11:26 |
+| 11 | [AEP→GIG](https://www.google.com/travel/flights?q=Flights%20from%20AEP%20to%20GIG%20on%202027-04-21%20through%202027-05-01) | 04-21 → 05-01 | $282 | 112 | **$394** | typical | 12-15T12:35 |
+| 12 | [TUC→GIG](https://www.google.com/travel/flights?q=Flights%20from%20TUC%20to%20GIG%20on%202027-04-21%20through%202027-04-28) | 04-21 → 04-28 | $395 | — | **$395** | typical | 12-12T23:49 |
+| 13 | [TUC→GIG](https://www.google.com/travel/flights?q=Flights%20from%20TUC%20to%20GIG%20on%202027-04-23%20through%202027-05-01) | 04-23 → 05-01 | $398 | — | **$398** | typical | 12-11T23:50 |
+| 14 | [TUC→GIG](https://www.google.com/travel/flights?q=Flights%20from%20TUC%20to%20GIG%20on%202027-04-13%20through%202027-04-20) | 04-13 → 04-20 | $401 | — | **$401** | typical | 12-10T19:19 |
+| 15 | [AEP→FLN](https://www.google.com/travel/flights?q=Flights%20from%20AEP%20to%20FLN%20on%202027-04-27%20through%202027-05-06) | 04-27 → 05-06 | $257 | 145 | **$402** | low | 12-07T19:21 |
 
 *Nacional estimado (todavía sin cotizar).*
