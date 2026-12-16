@@ -58670,5 +58670,53 @@
   "nacional_estimado": false,
   "total": 747.0,
   "visto": "2026-12-16T10:09+00:00"
+ },
+ {
+  "origen": "EZE",
+  "destino": "FLN",
+  "hub": "EZE",
+  "ida": "2027-02-26",
+  "vuelta": "2027-03-05",
+  "precio": 332.0,
+  "moneda": "$",
+  "aerolinea": "JetSMART",
+  "escalas": 0,
+  "nivel": "typical",
+  "nacional": 105.0,
+  "nacional_estimado": false,
+  "total": 437.0,
+  "visto": "2026-12-16T10:54+00:00"
+ },
+ {
+  "origen": "EZE",
+  "destino": "FOR",
+  "hub": "EZE",
+  "ida": "2027-03-18",
+  "vuelta": "2027-03-28",
+  "precio": 720.0,
+  "moneda": "$",
+  "aerolinea": "LATAM",
+  "escalas": 1,
+  "nivel": "high",
+  "nacional": 150.0,
+  "nacional_estimado": false,
+  "total": 870.0,
+  "visto": "2026-12-16T10:54+00:00"
+ },
+ {
+  "origen": "TUC",
+  "destino": "FLN",
+  "hub": null,
+  "ida": "2027-03-14",
+  "vuelta": "2027-03-23",
+  "precio": 483.0,
+  "moneda": "$",
+  "aerolinea": "Aerolineas Argentinas",
+  "escalas": 1,
+  "nivel": "typical",
+  "nacional": 0.0,
+  "nacional_estimado": false,
+  "total": 483.0,
+  "visto": "2026-12-16T10:54+00:00"
  }
 ]
