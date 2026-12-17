@@ -1,9 +1,25 @@
 {
- "hora": "2026-12-17T03:53+00:00",
+ "hora": "2026-12-17T04:38+00:00",
  "intentadas": 15,
- "con_precio": 0,
+ "con_precio": 1,
  "aviso": false,
- "observaciones": 3693,
+ "observaciones": 3694,
  "aprendizaje": 300,
- "resultados": []
+ "resultados": [
+  {
+   "origen": "AEP",
+   "destino": "NAT",
+   "hub": "AEP",
+   "ida": "2027-03-04",
+   "vuelta": "2027-03-10",
+   "precio": 617.0,
+   "nacional": 105.0,
+   "nacional_estimado": false,
+   "total": 722.0,
+   "moneda": "$",
+   "aerolinea": "LATAM",
+   "escalas": 1,
+   "nivel": "high"
+  }
+ ]
 }
