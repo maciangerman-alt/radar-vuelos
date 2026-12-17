@@ -59134,5 +59134,21 @@
   "nacional_estimado": false,
   "total": 1077.0,
   "visto": "2026-12-17T09:08+00:00"
+ },
+ {
+  "origen": "AEP",
+  "destino": "FOR",
+  "hub": "AEP",
+  "ida": "2027-04-01",
+  "vuelta": "2027-04-10",
+  "precio": 618.0,
+  "moneda": "$",
+  "aerolinea": "LATAM",
+  "escalas": 1,
+  "nivel": "high",
+  "nacional": 119.0,
+  "nacional_estimado": false,
+  "total": 737.0,
+  "visto": "2026-12-17T19:32+00:00"
  }
 ]
