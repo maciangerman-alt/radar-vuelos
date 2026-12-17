@@ -1,25 +1,9 @@
 {
- "hora": "2026-12-17T02:23+00:00",
+ "hora": "2026-12-17T03:08+00:00",
  "intentadas": 15,
- "con_precio": 1,
+ "con_precio": 0,
  "aviso": false,
  "observaciones": 3693,
  "aprendizaje": 300,
- "resultados": [
-  {
-   "origen": "AEP",
-   "destino": "SSA",
-   "hub": "AEP",
-   "ida": "2027-03-06",
-   "vuelta": "2027-03-12",
-   "precio": 610.0,
-   "nacional": 133.0,
-   "nacional_estimado": false,
-   "total": 743.0,
-   "moneda": "$",
-   "aerolinea": "Gol",
-   "escalas": 1,
-   "nivel": "high"
-  }
- ]
+ "resultados": []
 }
