@@ -1,25 +1,9 @@
 {
- "hora": "2026-12-17T05:23+00:00",
+ "hora": "2026-12-17T06:08+00:00",
  "intentadas": 15,
- "con_precio": 1,
+ "con_precio": 0,
  "aviso": false,
  "observaciones": 3695,
  "aprendizaje": 300,
- "resultados": [
-  {
-   "origen": "EZE",
-   "destino": "NAT",
-   "hub": "EZE",
-   "ida": "2027-01-11",
-   "vuelta": "2027-01-18",
-   "precio": 1034.0,
-   "nacional": 213.0,
-   "nacional_estimado": false,
-   "total": 1247.0,
-   "moneda": "$",
-   "aerolinea": "Turkish Airlines, LATAM",
-   "escalas": 1,
-   "nivel": "high"
-  }
- ]
+ "resultados": []
 }
