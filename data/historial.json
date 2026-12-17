@@ -59118,5 +59118,21 @@
   "nacional_estimado": false,
   "total": 1247.0,
   "visto": "2026-12-17T05:23+00:00"
+ },
+ {
+  "origen": "EZE",
+  "destino": "SSA",
+  "hub": "EZE",
+  "ida": "2027-01-27",
+  "vuelta": "2027-02-03",
+  "precio": 918.0,
+  "moneda": "$",
+  "aerolinea": "Gol",
+  "escalas": 2,
+  "nivel": "high",
+  "nacional": 159.0,
+  "nacional_estimado": false,
+  "total": 1077.0,
+  "visto": "2026-12-17T09:08+00:00"
  }
 ]
