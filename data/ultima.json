@@ -1,25 +1,9 @@
 {
- "hora": "2026-12-17T09:08+00:00",
+ "hora": "2026-12-17T09:47+00:00",
  "intentadas": 15,
- "con_precio": 1,
+ "con_precio": 0,
  "aviso": false,
  "observaciones": 3696,
  "aprendizaje": 300,
- "resultados": [
-  {
-   "origen": "EZE",
-   "destino": "SSA",
-   "hub": "EZE",
-   "ida": "2027-01-27",
-   "vuelta": "2027-02-03",
-   "precio": 918.0,
-   "nacional": 159.0,
-   "nacional_estimado": false,
-   "total": 1077.0,
-   "moneda": "$",
-   "aerolinea": "Gol",
-   "escalas": 2,
-   "nivel": "high"
-  }
- ]
+ "resultados": []
 }
