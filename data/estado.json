@@ -1,5 +1,5 @@
 {
- "cursor": 6522,
+ "cursor": 6534,
  "nacionales": {
   "TUC-AEP|2027-02-17|2027-02-25": 119.0,
   "TUC-AEP|2027-02-09|2027-02-19": 140.0,
@@ -338,6 +338,7 @@
   "https://promociones-aereas.com.ar/2026/12/colombia-te-espera-paquetes-a-santa-marta-vuelos-con-carry-on-hotel-con-desayuno-desde-buenos-aires-copa-airlines-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/con-estos-mini-accesorios-vas-a-viajar-con-la-maxima-comodidad-m.html",
   "https://promociones-aereas.com.ar/2026/12/conoce-los-parques-walt-disney-world-orlando-ac-p.html",
+  "https://promociones-aereas.com.ar/2026/12/conoces-portugal-esta-es-tu-oportunidad-de-sacar-tu-vuelo-a-lisboa-desde-buenos-aires-latam-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/conseguis-tu-asistencia-al-viajero-por-un-ano-y-en-cuotas-sin-interes-av-p.html",
   "https://promociones-aereas.com.ar/2026/12/conseguis-tu-asistencia-al-viajero-por-un-ano-y-en-cuotas-sin-interes.html",
   "https://promociones-aereas.com.ar/2026/12/contrata-tu-asistencia-al-viajero-anual-con-hasta-y-en-cuotas-sin-interes-av-p.html",
@@ -467,6 +468,7 @@
   "https://promociones-aereas.com.ar/2026/12/muy-buena-tarifa-a-madrid-desde-cordoba-avianca-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/muy-bueno-vuelos-a-lisboa-desde-aeroparque-y-en-verano-europeo-latam-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/muy-bueno-vuelos-a-madrid-con-carry-on-y-en-hasta-seis-cuotas-latam-rt-p.html",
+  "https://promociones-aereas.com.ar/2026/12/muy-bueno-vuelos-directos-a-maceio-desde-buenos-aire-jetsmart-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/muy-bueno-vuelos-directos-a-maceio-para-conocer-maragogi-desde-buenos-aires-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/muy-buenos-paquetes-a-maragogi-vuelos-directos-y-hotel-con-desayuno-desde-buenos-aires-jetsmart-pa-p-2.html",
   "https://promociones-aereas.com.ar/2026/12/muy-buenos-paquetes-a-maragogi-vuelos-y-hotel-con-desayuno-desde-buenos-aires-jetsmart-latam-pa-p.html",
@@ -585,6 +587,6 @@
   "https://promociones-aereas.com.ar/2026/12/zarpado-vuelos-directos-a-miami-con-equipaje-despachado-y-con-opciones-en-cuotas-aerolineas-argentinas-rt-p.html"
  ],
  "avisados": {},
- "vueltas_sin_precio": 7,
+ "vueltas_sin_precio": 8,
  "falla_avisada": true
 }
