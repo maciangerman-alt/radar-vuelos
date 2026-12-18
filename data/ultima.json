@@ -1,15 +1,76 @@
 {
- "hora": "2026-12-18T19:34+00:00",
+ "hora": "2026-12-18T20:19+00:00",
  "intentadas": 15,
- "con_precio": 0,
+ "con_precio": 4,
  "aviso": false,
  "fallos": {
-  "sin_resultados_timeout": 4,
-  "portada": 11
+  "sin_resultados_timeout": 8,
+  "portada": 3
  },
- "diagnostico": "sin_resultados_timeout: Buenos Aires to Florianópolis | Google Flights",
+ "diagnostico": "sin_resultados_timeout: San Miguel de Tucumán to Rio de Janeiro | Google Flights",
  "objetivo": 400.0,
- "observaciones": 3707,
+ "observaciones": 3711,
  "aprendizaje": 0,
- "resultados": []
+ "resultados": [
+  {
+   "origen": "EZE",
+   "destino": "FLN",
+   "hub": "EZE",
+   "ida": "2027-02-26",
+   "vuelta": "2027-03-05",
+   "precio": 336.0,
+   "nacional": 105.0,
+   "nacional_estimado": false,
+   "total": 441.0,
+   "moneda": "$",
+   "aerolinea": "LATAM",
+   "escalas": 0,
+   "nivel": "typical"
+  },
+  {
+   "origen": "AEP",
+   "destino": "SSA",
+   "hub": "AEP",
+   "ida": "2027-01-09",
+   "vuelta": "2027-01-16",
+   "precio": 958.0,
+   "nacional": 393.0,
+   "nacional_estimado": false,
+   "total": 1351.0,
+   "moneda": "$",
+   "aerolinea": "LATAM",
+   "escalas": 1,
+   "nivel": "high"
+  },
+  {
+   "origen": "EZE",
+   "destino": "BPS",
+   "hub": "EZE",
+   "ida": "2027-01-05",
+   "vuelta": "2027-01-13",
+   "precio": 945.0,
+   "nacional": 466.0,
+   "nacional_estimado": false,
+   "total": 1411.0,
+   "moneda": "$",
+   "aerolinea": "LATAM",
+   "escalas": 2,
+   "nivel": "high"
+  },
+  {
+   "origen": "EZE",
+   "destino": "IGU",
+   "hub": "EZE",
+   "ida": "2027-01-03",
+   "vuelta": "2027-01-13",
+   "precio": 1086.0,
+   "nacional": 466.0,
+   "nacional_estimado": false,
+   "total": 1552.0,
+   "moneda": "$",
+   "aerolinea": "LATAM",
+   "escalas": 1,
+   "nivel": "high"
+  }
+ ]
 }

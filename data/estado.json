@@ -1,5 +1,5 @@
 {
- "cursor": 6630,
+ "cursor": 6642,
  "nacionales": {
   "TUC-AEP|2027-02-17|2027-02-25": 119.0,
   "TUC-AEP|2027-02-09|2027-02-19": 140.0,
@@ -303,8 +303,6 @@
   "clave": "TUC-GIG|2027-04-29|2027-05-05"
  },
  "promos_vistas": [
-  "https://promociones-aereas.com.ar/2026/12/aruba-imperdible-paquetes-vuelos-con-carry-on-y-alojamiento-desde-buenos-aires-aerolineas-argentinas-pa-p.html",
-  "https://promociones-aereas.com.ar/2026/12/aruba-regalado-vuelos-con-conexion-o-directo-desde-bs-as-con-carry-on-copa-airlines-aerolineas-argentinas-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/asistencia-al-viajero-personalizada-a-tu-medida-y-con-descuento-av-p.html",
   "https://promociones-aereas.com.ar/2026/12/atenas-desde-buenos-aires-con-carry-on-incluido-air-france-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/atencion-vuelos-a-madrid-con-carry-on-desde-aeroparque-avianca-rt-p.html",
@@ -340,6 +338,7 @@
   "https://promociones-aereas.com.ar/2026/12/curazao-te-espera-paquetes-vuelos-alojamiento-desde-buenos-aires-avianca-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/curazao-te-espera-vuelos-directos-con-carry-on-desde-buenos-aires-aerolineas-argentinas-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/del-all-inclusive-a-isla-saona-vuelos-directos-a-punta-cana-para-disfrutar-del-caribe-arajet-rt-p.html",
+  "https://promociones-aereas.com.ar/2026/12/departamentos-en-aruba-muy-bien-puntuados-con-opciones-en-cuotas-ho-p.html",
   "https://promociones-aereas.com.ar/2026/12/descuento-en-asistencias-al-viajero-anuales-av-p.html",
   "https://promociones-aereas.com.ar/2026/12/descuento-para-volar-a-bahamas-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/descuentos-en-vuelos-nacionales-argentina-jetsmart-rt-p.html",
@@ -475,6 +474,7 @@
   "https://promociones-aereas.com.ar/2026/12/mira-estos-vuelos-a-lisboa-desde-aeroparque-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/morro-de-san-pablo-en-verano-paquetes-vuelos-directos-con-carry-on-y-hotel-con-desayuno-desde-buenos-aires-aerolineas-argentinas-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/multi-europeo-lisboa-madrid-desde-buenos-aires-con-carry-on-air-europa-latam-rt-p.html",
+  "https://promociones-aereas.com.ar/2026/12/muy-buen-eurotrip-vuelos-a-barcelona-con-regreso-desde-roma-con-carry-on-y-en-cuotas-air-france-md-p.html",
   "https://promociones-aereas.com.ar/2026/12/muy-buena-tarifa-a-madrid-desde-cordoba-avianca-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/muy-bueno-vuelos-a-lisboa-desde-aeroparque-y-en-verano-europeo-latam-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/muy-bueno-vuelos-a-madrid-con-carry-on-y-en-hasta-seis-cuotas-latam-rt-p.html",
@@ -607,6 +607,6 @@
  "avisados": {
   "TUC-GIG|2027-04-29|2027-05-05": 343.0
  },
- "vueltas_sin_precio": 1,
+ "vueltas_sin_precio": 0,
  "falla_avisada": false
 }
