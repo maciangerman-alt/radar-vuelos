@@ -9,17 +9,18 @@ on:
   workflow_dispatch: {}
   push:
     branches: [main]
-    paths: ["radar.py", "config.py", "requirements.txt", ".github/workflows/radar.yml"]
+    paths: ["radar.py", "gflights.py", "promos.py", "config.py", "requirements.txt", ".github/workflows/radar.yml"]
 
 permissions:
   contents: write
   issues: write
   actions: write
 
-# Una sola instancia: la corrida nueva reemplaza a la anterior.
+# Una sola instancia. La que llega mientras otra corre queda en espera (no la
+# corta): antes el horario de respaldo cortaba el bucle a mitad de camino.
 concurrency:
   group: radar
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   radar:
@@ -34,6 +35,10 @@ jobs:
           cache: pip
 
       - run: pip install -r requirements.txt
+
+      # Google Flights exige un navegador real desde el 16/12/2026.
+      # Se usa el Chrome que ya trae el runner; Chromium queda de respaldo.
+      - run: python -m playwright install --with-deps chromium
 
       - name: Buscar vuelos cada 45 minutos
         env:
