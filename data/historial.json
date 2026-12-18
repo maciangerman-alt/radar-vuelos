@@ -59182,5 +59182,21 @@
   "nacional_estimado": false,
   "total": 687.0,
   "visto": "2026-12-17T20:17+00:00"
+ },
+ {
+  "origen": "EZE",
+  "destino": "SSA",
+  "hub": "EZE",
+  "ida": "2027-02-02",
+  "vuelta": "2027-02-08",
+  "precio": 951.0,
+  "moneda": "$",
+  "aerolinea": "LATAM",
+  "escalas": 1,
+  "nivel": "high",
+  "nacional": 195.0,
+  "nacional_estimado": false,
+  "total": 1146.0,
+  "visto": "2026-12-18T07:33+00:00"
  }
 ]
