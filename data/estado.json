@@ -1,5 +1,5 @@
 {
- "cursor": 6558,
+ "cursor": 6570,
  "nacionales": {
   "TUC-AEP|2027-02-17|2027-02-25": 119.0,
   "TUC-AEP|2027-02-09|2027-02-19": 140.0,
@@ -366,6 +366,7 @@
   "https://promociones-aereas.com.ar/2026/12/excelente-hotel-wyndham-rio-de-janeiro-barra-para-dos-personas-por-noche-ho-p.html",
   "https://promociones-aereas.com.ar/2026/12/excelente-multidestino-roma-bangkok-con-equipaje-en-bodega-desde-bs-as-ita-md-p.html",
   "https://promociones-aereas.com.ar/2026/12/excelente-orlando-con-carry-on-sacalo-hasta-en-cuotas-copa-delta-rt-p.html",
+  "https://promociones-aereas.com.ar/2026/12/excelente-precio-y-ubicacion-hoteles-en-area-disney-orlando-con-desayuno-ho-p.html",
   "https://promociones-aereas.com.ar/2026/12/excelente-tarifa-a-aruba-vuelos-con-carry-on-desde-bs-as-lata-compa-airlines-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/excelente-tarifa-a-los-angeles-vuelos-desde-bs-as-delta-airlines-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/excelente-tarifa-a-rio-vuelos-desde-aeroparque-gol-rt-p.html",
@@ -495,6 +496,7 @@
   "https://promociones-aereas.com.ar/2026/12/paquetes-a-maceio-vuelos-directos-y-hotel-con-desayuno-por-persona-en-base-triple-tambien-base-doble-y-single-jetsmart-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/paquetes-a-natal-vuelos-directos-y-hotel-desayuno-media-pension-o-con-all-inclusive-elegi-la-opcion-que-mas-te-guste-jetsmart-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/paquetes-a-natal-vuelos-directos-y-hotel-desde-buenos-aires-jetsmart-pa-p-2.html",
+  "https://promociones-aereas.com.ar/2026/12/paquetes-a-natal-vuelos-directos-y-hotel-desde-buenos-aires-jetsmart-pa-p-3.html",
   "https://promociones-aereas.com.ar/2026/12/paquetes-a-porto-de-galinhas-vuelos-directos-y-hotel-con-desayuno-o-media-pension-elegi-la-opcion-que-mas-te-guste-jetsmart-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/paquetes-a-porto-de-galinhas-vuelos-y-hotel-con-desayuno-desde-buenos-aires-latam-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/paquetes-a-porto-de-galinhas-vuelos-y-hotel-con-desayuno-o-media-pension-elegi-la-opcion-que-mas-te-guste-gol-jetsmart-pa-p.html",
@@ -558,6 +560,7 @@
   "https://promociones-aereas.com.ar/2026/12/vola-a-bali-indonesia-desde-san-pablo-con-equipajes-despachados-turkish-airlines-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/vola-a-toronto-desde-buenos-aires-american-arilines-avianca-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/vuelos-a-aruba-directos-carry-on-hasta-en-6-cuotas-aerolineas-argentinas-copa-airlines-rt-p.html",
+  "https://promociones-aereas.com.ar/2026/12/vuelos-a-curazao-desde-buenos-aires-con-carry-on-incluido-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/vuelos-a-curazao-en-cuotas-con-carry-on-desde-buenos-aires-copa-airlines-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/vuelos-a-estocolmo-en-primavera-y-verano-europeos-con-equipaje-despachado-desde-buenos-aires-british-airways-finnair-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/vuelos-a-madrid-con-carry-on-desde-aeroparque-avianca-rt-p.html",
@@ -592,6 +595,6 @@
   "https://promociones-aereas.com.ar/2026/12/zarpado-vuelos-directos-a-miami-con-equipaje-despachado-y-con-opciones-en-cuotas-aerolineas-argentinas-rt-p.html"
  ],
  "avisados": {},
- "vueltas_sin_precio": 10,
+ "vueltas_sin_precio": 11,
  "falla_avisada": true
 }
