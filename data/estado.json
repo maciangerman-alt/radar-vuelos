@@ -1,5 +1,5 @@
 {
- "cursor": 6570,
+ "cursor": 6582,
  "nacionales": {
   "TUC-AEP|2027-02-17|2027-02-25": 119.0,
   "TUC-AEP|2027-02-09|2027-02-19": 140.0,
@@ -377,6 +377,7 @@
   "https://promociones-aereas.com.ar/2026/12/excelentes-paquetes-a-cancun-hotel-all-inclusive-y-vuelos-directos-con-carry-on-desde-buenos-aires-aerolineas-argentinas-pa-p-2.html",
   "https://promociones-aereas.com.ar/2026/12/excelentes-paquetes-a-cancun-hotel-all-inclusive-y-vuelos-directos-con-carry-on-desde-buenos-aires-aerolineas-argentinas-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/excelentes-paquetes-a-maragogi-vuelos-y-hotel-con-desayuno-desde-buenos-aires-latam-pa-p.html",
+  "https://promociones-aereas.com.ar/2026/12/excelentes-paquetes-a-porto-de-galinhas-hotel-enotel-all-inclusive-vuelos-directos-desde-bs-as-jetsmart-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/excelentes-paquetes-a-porto-de-galinhas-vuelos-y-hotel-con-desayuno-o-media-pension-gol-jetsmart-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/excelentes-paquetes-a-praia-da-pipa-vuelos-directos-alojamiento-desde-buenos-aires-jetsmart-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/excelentes-paquetes-a-tamandare-vuelos-directos-y-alojamiento-desde-buenos-aires-jetsmart-pa-p.html",
@@ -440,6 +441,7 @@
   "https://promociones-aereas.com.ar/2026/12/johannesburgo-con-carry-on-desde-buenos-aires-latam-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/la-nueva-joya-de-brasil-vuelos-a-espirito-santo-con-carry-on-desde-aeroparque-gol-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/la-reserva-virgin-lodge-en-primavera-con-balcon-y-en-cuotas-ho-p.html",
+  "https://promociones-aereas.com.ar/2026/12/las-mejores-actividades-para-hacer-en-miami-en-espanol-ac-p-2.html",
   "https://promociones-aereas.com.ar/2026/12/las-mejores-actividades-para-hacer-en-paris-con-descuentos-ac-p.html",
   "https://promociones-aereas.com.ar/2026/12/las-mejores-mochilas-virales-para-el-proximo-viaje-m.html",
   "https://promociones-aereas.com.ar/2026/12/las-mejores-valijas-y-sus-accesorios-fundamentales-son-estos-m.html",
@@ -517,6 +519,7 @@
   "https://promociones-aereas.com.ar/2026/12/planazo-vuelos-directos-a-punta-cana-en-seis-cuotas-desde-buenos-aires-arajet-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/planeando-las-vacaciones-de-verano-te-contamos-cuales-son-los-articulos-de-playa-imperdibles-m.html",
   "https://promociones-aereas.com.ar/2026/12/playa-y-relax-en-aruba-vuelos-con-carry-on-desde-aeroparque-latam-copa-airlines-rt-p.html",
+  "https://promociones-aereas.com.ar/2026/12/pleno-verano-en-pernambuco-vuelos-a-recife-con-carry-on-desde-aeroparque-latam-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/preciazo-a-rio-de-janeiro-vuelos-directos-con-carry-on-desde-aeroparque-gol-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/primavera-o-verano-en-valencia-vuelos-desde-buenos-aires-klm-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/primavera-y-verano-europeos-los-mejores-vuelos-desde-buenos-aires-rt-p.html",
@@ -595,6 +598,6 @@
   "https://promociones-aereas.com.ar/2026/12/zarpado-vuelos-directos-a-miami-con-equipaje-despachado-y-con-opciones-en-cuotas-aerolineas-argentinas-rt-p.html"
  ],
  "avisados": {},
- "vueltas_sin_precio": 11,
+ "vueltas_sin_precio": 12,
  "falla_avisada": true
 }
