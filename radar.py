@@ -1,8 +1,9 @@
-"""Radar de vuelos a Brasil — barre Google Flights y avisa solo con ofertas excepcionales.
+"""Radar de vuelos a Brasil — barre Google Flights y avisa cuando el total baja de US$400.
 
-Corre en GitHub Actions cada 3 horas. Guarda el historial en data/ y abre un
-Issue (que te llega como notificación en la app de GitHub) cuando encuentra
-una oferta que le gana claramente al mercado y es piso histórico.
+Corre en GitHub Actions cada 45 minutos. Busca con un Chrome headless (ver
+gflights.py), guarda el historial en data/ y abre un Issue (notificación en la
+app de GitHub) cuando el total por persona desde Tucumán es <= PRECIO_OBJETIVO.
+Si deja de traer precios varias vueltas seguidas, también avisa.
 """
 from __future__ import annotations
 
@@ -20,6 +21,7 @@ from pathlib import Path
 
 import config as C
 import promos
+from gflights import Navegador
 
 DATA = Path(__file__).parent / "data"
 HIST = DATA / "historial.json"
@@ -45,59 +47,17 @@ def guardar(path: Path, obj) -> None:
     path.write_text(json.dumps(obj, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
-def precio_a_numero(txt: str) -> tuple[float | None, str]:
-    """'$1,234' -> (1234.0, '$'); 'ARS 450.000' -> (450000.0, 'ARS')."""
-    if not txt:
-        return None, ""
-    moneda = re.sub(r"[\d.,\s]", "", txt).strip() or "?"
-    digitos = re.sub(r"[^\d]", "", txt)
-    return (float(digitos) if digitos else None), moneda
-
-
 def link_google(origen: str, destino: str, ida: str, vuelta: str) -> str:
     q = f"Flights from {origen} to {destino} on {ida} through {vuelta}"
     return "https://www.google.com/travel/flights?q=" + urllib.parse.quote(q)
 
 
-# ------------------------------------------------------------- Google Flights
+NAV: Navegador | None = None  # se abre en main()
+
+
 def buscar_ida_vuelta(origen: str, destino: str, ida: date, vuelta: date) -> dict | None:
-    """Precio más barato ida y vuelta para esas fechas. None si falla."""
-    from fast_flights import FlightData, Passengers, get_flights
-
-    legs = [
-        FlightData(date=ida.isoformat(), from_airport=origen, to_airport=destino),
-        FlightData(date=vuelta.isoformat(), from_airport=destino, to_airport=origen),
-    ]
-    kwargs = dict(flight_data=legs, trip="round-trip", seat="economy",
-                  passengers=Passengers(adults=1))
-    res = None
-    for modo in ("common", "fallback"):
-        try:
-            res = get_flights(**kwargs, fetch_mode=modo)
-            if res and getattr(res, "flights", None):
-                break
-        except TypeError:  # versión sin fetch_mode
-            res = get_flights(**kwargs)
-            break
-        except Exception as e:  # bloqueos, cambios de HTML, etc.
-            print(f"   ! {origen}-{destino} {ida} ({modo}): {type(e).__name__}: {str(e).splitlines()[0][:120]}")
-            res = None
-    if not res or not getattr(res, "flights", None):
-        return None
-
-    mejor = None
-    for f in res.flights:
-        valor, moneda = precio_a_numero(getattr(f, "price", ""))
-        if valor and (mejor is None or valor < mejor["precio"]):
-            mejor = {
-                "precio": valor,
-                "moneda": moneda,
-                "aerolinea": getattr(f, "name", ""),
-                "escalas": getattr(f, "stops", None),
-            }
-    if mejor:
-        mejor["nivel"] = getattr(res, "current_price", "") or ""
-    return mejor
+    """Precio más barato ida y vuelta para esas fechas (US$). None si falla."""
+    return NAV.buscar(origen, destino, ida.isoformat(), vuelta.isoformat())
 
 
 # ------------------------------------------------------------ plan de barrido
@@ -149,33 +109,41 @@ def main() -> int:
     estado["cursor"] = (cur + n) % len(plan)
     print(f"Plan total: {len(plan)} combinaciones. Esta corrida: {len(cola)} (cursor {cur}).")
 
+    global NAV
     nuevos = []
-    for i, c in enumerate(cola, 1):
-        if c["ida"] <= hoy:
-            continue
-        ida, vuelta = date.fromisoformat(c["ida"]), date.fromisoformat(c["vuelta"])
-        r = buscar_ida_vuelta(c["origen"], c["destino"], ida, vuelta)
-        time.sleep(random.uniform(*C.PAUSA_SEG))
-        if not r:
-            continue
-        total, nacional, nac_estimado = r["precio"], 0.0, False
-        if c["hub"]:
-            ida_nac = ida - timedelta(days=C.DIAS_COLCHON)
-            knac = f'{C.ORIGEN}-{C.AEROPUERTO_NACIONAL}|{ida_nac}|{vuelta}'
-            if knac not in estado["nacionales"]:
-                rn = buscar_ida_vuelta(C.ORIGEN, C.AEROPUERTO_NACIONAL, ida_nac, vuelta)
+    fallos, diagnostico = {}, ""
+    try:
+        with Navegador() as NAV:
+            for i, c in enumerate(cola, 1):
+                if c["ida"] <= hoy:
+                    continue
+                ida, vuelta = date.fromisoformat(c["ida"]), date.fromisoformat(c["vuelta"])
+                r = buscar_ida_vuelta(c["origen"], c["destino"], ida, vuelta)
                 time.sleep(random.uniform(*C.PAUSA_SEG))
-                if rn:
-                    estado["nacionales"][knac] = rn["precio"]
-            nacional = estado["nacionales"].get(knac)
-            if nacional is None:
-                nacional, nac_estimado = C.TRAMO_NACIONAL_ESTIMADO, True
-            total += nacional
-        obs = {**c, **r, "nacional": nacional, "nacional_estimado": nac_estimado,
-               "total": round(total, 2), "visto": AHORA.isoformat(timespec="minutes")}
-        nuevos.append(obs)
-        print(f"{i:>3}. {clave(c)}  {r['moneda']}{r['precio']:.0f} "
-              f"+nac {nacional:.0f}  = {total:.0f}  [{r['nivel']}] {r['aerolinea']}")
+                if not r:
+                    continue
+                total, nacional, nac_estimado = r["precio"], 0.0, False
+                if c["hub"]:
+                    ida_nac = ida - timedelta(days=C.DIAS_COLCHON)
+                    knac = f'{C.ORIGEN}-{C.AEROPUERTO_NACIONAL}|{ida_nac}|{vuelta}'
+                    if knac not in estado["nacionales"]:
+                        rn = buscar_ida_vuelta(C.ORIGEN, C.AEROPUERTO_NACIONAL, ida_nac, vuelta)
+                        time.sleep(random.uniform(*C.PAUSA_SEG))
+                        if rn:
+                            estado["nacionales"][knac] = rn["precio"]
+                    nacional = estado["nacionales"].get(knac)
+                    if nacional is None:
+                        nacional, nac_estimado = C.TRAMO_NACIONAL_ESTIMADO, True
+                    total += nacional
+                obs = {**c, **r, "nacional": nacional, "nacional_estimado": nac_estimado,
+                       "total": round(total, 2), "visto": AHORA.isoformat(timespec="minutes")}
+                nuevos.append(obs)
+                print(f"{i:>3}. {clave(c)}  {r['moneda']}{r['precio']:.0f} "
+                      f"+nac {nacional:.0f}  = {total:.0f}  [{r['nivel']}] {r['aerolinea']}")
+            fallos, diagnostico = dict(NAV.fallos), NAV.diagnostico
+    except Exception as e:  # no se pudo ni abrir el navegador
+        fallos, diagnostico = {"navegador_no_abre": 1}, f"{type(e).__name__}: {e}"[:300]
+        print(f"! No pude abrir el navegador: {diagnostico}")
 
     hist.extend(nuevos)
     # Mantener el historial liviano: 60 días.
@@ -188,16 +156,35 @@ def main() -> int:
         alertas = cargar(ALERTAS, [])
         alertas.append({k: aviso[k] for k in ("origen", "destino", "hub", "ida", "vuelta",
                         "precio", "moneda", "aerolinea", "escalas", "nivel", "nacional",
-                        "total", "visto", "mediana", "piso_previo")}
-                       | {"link": link_google(aviso["origen"], aviso["destino"],
+                        "nacional_estimado", "total", "visto", "mediana")}
+                       | {"objetivo": C.PRECIO_OBJETIVO,
+                          "link": link_google(aviso["origen"], aviso["destino"],
                                               aviso["ida"], aviso["vuelta"])})
         guardar(ALERTAS, alertas[-50:])
         estado["ultimo_aviso"] = {"total": aviso["total"], "visto": aviso["visto"],
                                   "clave": clave(aviso)}
+        estado.setdefault("avisados", {})[clave(aviso)] = aviso["total"]
 
-    # Promos de Promociones Aéreas (RSS): avisa si una promo nueva a Brasil está
-    # igual o más barata que el mejor internacional Buenos Aires⇄Brasil visto.
-    ref = min((h["precio"] for h in hist if h["hub"] and h["moneda"] == "$"), default=None)
+    # Salud: si varias vueltas seguidas no traen precios, avisar una vez.
+    estado["vueltas_sin_precio"] = 0 if nuevos else estado.get("vueltas_sin_precio", 0) + 1
+    if nuevos and estado.get("falla_avisada"):
+        estado["falla_avisada"] = False
+        publicar("✅ Radar de vuelos: volvió a traer precios", "Todo en orden otra vez.")
+    if (estado["vueltas_sin_precio"] >= C.VUELTAS_SIN_PRECIO_PARA_AVISAR
+            and not estado.get("falla_avisada")):
+        estado["falla_avisada"] = True
+        detalle = f"{estado['vueltas_sin_precio']} vueltas seguidas sin precios. Fallos: {fallos}. {diagnostico}"
+        publicar("⚠️ Radar de vuelos: dejó de traer precios", detalle)
+        alertas = cargar(ALERTAS, [])
+        alertas.append({"tipo": "falla", "detalle": detalle,
+                        "visto": AHORA.isoformat(timespec="minutes")})
+        guardar(ALERTAS, alertas[-50:])
+
+    # Promos de Promociones Aéreas (RSS): avisa si una promo nueva a Brasil más el
+    # tramo Tucumán⇄Aeroparque da un total <= PRECIO_OBJETIVO.
+    desde7 = (AHORA - timedelta(days=C.VENTANA_MERCADO_DIAS)).isoformat()
+    ref = min((h["precio"] for h in hist if h["hub"] and h["moneda"] == "$"
+               and h["visto"] >= desde7), default=None)
     brasil, nuevas = promos.revisar(estado, ref)
     if brasil:
         guardar(PROMOS, brasil)
@@ -206,6 +193,7 @@ def main() -> int:
         alertas = cargar(ALERTAS, [])
         alertas.append({"tipo": "promo", "titulo": p["titulo"], "precio": p["precio"],
                         "link": p["link"], "referencia": ref,
+                        "total_estimado": p["precio"] + C.TRAMO_NACIONAL_ESTIMADO,
                         "visto": AHORA.isoformat(timespec="minutes")})
         guardar(ALERTAS, alertas[-50:])
 
@@ -214,6 +202,8 @@ def main() -> int:
     escribir_resumen(hist, len(nuevos), len(cola))
     guardar(ULTIMA, {"hora": AHORA.isoformat(timespec="minutes"), "intentadas": len(cola),
                      "con_precio": len(nuevos), "aviso": bool(aviso),
+                     "fallos": fallos, "diagnostico": diagnostico,
+                     "objetivo": C.PRECIO_OBJETIVO,
                      "observaciones": len(hist), "aprendizaje": C.MIN_OBSERVACIONES,
                      "resultados": [{k: o[k] for k in ("origen", "destino", "hub", "ida",
                                     "vuelta", "precio", "nacional", "nacional_estimado",
@@ -227,38 +217,31 @@ def main() -> int:
 
 # ------------------------------------------------------------- criterio aviso
 def evaluar(hist: list, nuevos: list, estado: dict) -> dict | None:
-    if not nuevos:
-        return None
-    moneda = statistics.mode([h["moneda"] for h in hist])
-    ids_nuevos = {id(h) for h in nuevos}
-    mismos = [h for h in hist if h["moneda"] == moneda]
-    previos = [h for h in mismos if id(h) not in ids_nuevos]
-    if len(previos) < C.MIN_OBSERVACIONES:
-        print(f"Aprendiendo el mercado: {len(previos)}/{C.MIN_OBSERVACIONES} precios previos.")
-        return None
-    minimo_previo = min(h["total"] for h in previos)
-
-    mejor = min((h for h in nuevos if h["moneda"] == moneda and not h["nacional_estimado"]),
-                key=lambda h: h["total"], default=None)
-    if not mejor:
-        return None
-    # Mercado = lo que cuesta llegar a ESE destino desde Tucumán (directo o
-    # combinado) en los últimos días. Si hay pocos datos, todo el mercado.
-    desde = (AHORA - timedelta(days=C.VENTANA_MERCADO_DIAS)).isoformat()
-    recientes = [h for h in mismos if h["visto"] >= desde] or mismos
-    mismo_destino = [h["total"] for h in recientes if h["destino"] == mejor["destino"]]
-    base = mismo_destino if len(mismo_destino) >= C.MIN_POR_DESTINO else [h["total"] for h in recientes]
-    mediana = statistics.median(base)
-    t = mejor["total"]
-    es_piso = t < minimo_previo
-    factor = C.FACTOR_MERCADO if mejor["nivel"] == "low" else C.FACTOR_MERCADO_SIN_LOW
-    gana_mercado = t <= mediana * factor
+    """Avisa el más barato de esta vuelta si el total es <= PRECIO_OBJETIVO,
+    con filtros anti-spam (ver config)."""
+    avisados = estado.setdefault("avisados", {})
     ult = estado.get("ultimo_aviso")
-    mejora = (ult is None) or t <= ult["total"] * (1 - C.MEJORA_MINIMA)
-    print(f"Mejor nuevo {t:.0f} | mediana mercado {mediana:.0f} | piso previo "
-          f"{minimo_previo:.0f} | piso={es_piso} mercado={gana_mercado} mejora={mejora}")
-    if es_piso and gana_mercado and mejora:
-        return {**mejor, "mediana": mediana, "piso_previo": minimo_previo}
+    candidatos = sorted((h for h in nuevos if h["moneda"] == "$"
+                         and h["total"] <= C.PRECIO_OBJETIVO), key=lambda h: h["total"])
+    for h in candidatos:
+        t, k = h["total"], clave(h)
+        if k in avisados and t > avisados[k] * (1 - C.REAVISO_MISMA_COMBINACION):
+            continue  # ya avisada a ese precio
+        if ult and ult.get("visto"):
+            horas = (AHORA - datetime.fromisoformat(ult["visto"])).total_seconds() / 3600
+            if horas < C.PAUSA_ENTRE_AVISOS_HORAS and t > ult["total"] * (1 - C.REAVISO_SI_MAS_BARATO):
+                print(f"Hay {t:.0f} <= {C.PRECIO_OBJETIVO:.0f} pero el último aviso fue hace "
+                      f"{horas:.1f} h a {ult['total']:.0f}: espero.")
+                return None
+        desde = (AHORA - timedelta(days=C.VENTANA_MERCADO_DIAS)).isoformat()
+        base = [x["total"] for x in hist if x["moneda"] == "$" and x["visto"] >= desde
+                and x["destino"] == h["destino"]] or [t]
+        mediana = statistics.median(base)
+        print(f"AVISO: {k} total {t:.0f} <= {C.PRECIO_OBJETIVO:.0f} (mediana {mediana:.0f})")
+        return {**h, "mediana": mediana}
+    if nuevos:
+        print(f"Mejor de la vuelta: {min(h['total'] for h in nuevos):.0f} "
+              f"(objetivo {C.PRECIO_OBJETIVO:.0f})")
     return None
 
 
@@ -280,15 +263,16 @@ def notificar(a: dict) -> None:
     if a["hub"]:
         ida_nac = (date.fromisoformat(a["ida"]) - timedelta(days=C.DIAS_COLCHON)).isoformat()
         nac = C.AEROPUERTO_NACIONAL
-        lineas.append(f'- Tramo nacional TUC ⇄ {nac}: {m}{a["nacional"]:.0f} '
+        est = " (estimado, todavía sin cotizar)" if a.get("nacional_estimado") else ""
+        lineas.append(f'- Tramo nacional TUC ⇄ {nac}: {m}{a["nacional"]:.0f}{est} '
                       f'(salís el día anterior) — [ver]({link_google("TUC", nac, ida_nac, a["vuelta"])})')
         extra = " y cambiás de aeropuerto (Aeroparque ⇄ Ezeiza)" if a["hub"] != nac else ""
         lineas.append(f"- Ojo: son pasajes separados{extra}.")
     lineas += [
         "",
-        f'**Por qué avisa:** {ahorro:.0f}% por debajo de la mediana del mercado '
-        f'({m}{a["mediana"]:.0f}) y piso histórico del radar (antes: {m}{a["piso_previo"]:.0f}). '
-        f'Google marca el precio como: `{a["nivel"] or "s/d"}`.',
+        f'**Por qué avisa:** total de {m}{a["total"]:.0f}, por debajo de tu objetivo de '
+        f'{m}{C.PRECIO_OBJETIVO:.0f}; {ahorro:.0f}% abajo de la mediana del destino '
+        f'({m}{a["mediana"]:.0f}). Google marca el precio como: `{a["nivel"] or "s/d"}`.',
         "",
         "Precios de Google Flights al momento de la búsqueda; pueden cambiar. "
         "Para cuotas, compralo en JetSmart, Despegar o la aerolínea.",
@@ -302,7 +286,10 @@ def notificar_promo(p: dict, ref: float | None) -> None:
     cuerpo = "\n".join([
         f'**{p["titulo"]}**', "",
         f'- Precio publicado: **US${p["precio"]:.0f}** (desde Buenos Aires; sumá el tramo Tucumán ⇄ Aeroparque).',
-        f'- Lo más barato que vio el radar en Google Flights saliendo de Buenos Aires: US${ref:.0f}.',
+        f'- Con el tramo Tucumán ⇄ Aeroparque (~US${C.TRAMO_NACIONAL_ESTIMADO:.0f}) te queda en '
+        f'~US${p["precio"] + C.TRAMO_NACIONAL_ESTIMADO:.0f} por persona.',
+        (f'- Lo más barato que vio el radar en Google Flights saliendo de Buenos Aires '
+         f'(últimos 7 días): US${ref:.0f}.' if ref else "- El radar todavía no tiene referencia de Buenos Aires."),
         f'- Ver fechas y comprar: {p["link"]}', "",
         "Promos así vuelan en horas. Pagando en dólares te ahorrás la percepción RG 5617; en pesos, cuotas.",
     ])

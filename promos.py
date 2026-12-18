@@ -1,8 +1,8 @@
 """Promos de vuelos a Brasil desde el RSS de Promociones Aéreas.
 
 Lee el feed (hecho para consultarse seguido), se queda con los posts de VUELOS
-a Brasil y avisa cuando aparece uno nuevo con precio igual o mejor que lo más
-barato que vio el radar en Google Flights para salir de Buenos Aires.
+a Brasil y avisa cuando aparece uno nuevo cuyo precio + el tramo
+Tucumán⇄Aeroparque da un total <= PRECIO_OBJETIVO (US$400).
 """
 from __future__ import annotations
 
@@ -10,6 +10,8 @@ import re
 import urllib.request
 import xml.etree.ElementTree as ET
 from email.utils import parsedate_to_datetime
+
+import config as C
 
 FEED = "https://promociones-aereas.com.ar/feed"
 
@@ -69,7 +71,9 @@ def revisar(estado: dict, mejor_ref: float | None) -> tuple[list[dict], list[dic
     if primera_vez:  # la primera vez solo aprende lo que ya estaba publicado
         print(f"Promos: {len(brasil)} vuelos a Brasil en el feed (primera lectura, no aviso).")
         return brasil, []
-    avisar = [p for p in nuevas if p["precio"] and mejor_ref and p["precio"] <= mejor_ref * 1.02]
+    # Avisa si la promo + el tramo Tucumán⇄Aeroparque entra en el objetivo.
+    tope = C.PRECIO_OBJETIVO - C.TRAMO_NACIONAL_ESTIMADO
+    avisar = [p for p in nuevas if p["precio"] and p["precio"] <= tope]
     print(f"Promos: {len(brasil)} a Brasil, {len(nuevas)} nuevas, {len(avisar)} para avisar "
-          f"(referencia US${mejor_ref or 0:.0f}).")
+          f"(tope US${tope:.0f}; referencia Google US${mejor_ref or 0:.0f}).")
     return brasil, avisar

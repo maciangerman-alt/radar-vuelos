@@ -37,14 +37,22 @@ DIAS_COLCHON = 1
 # de Ezeiza, se avisa del cambio de aeropuerto.
 AEROPUERTO_NACIONAL = "AEP"
 
-# Si todavía no se cotizó el tramo nacional, se estima con esto (misma moneda
-# que devuelve Google; en los runners de GitHub suele ser USD).
+# Si todavía no se cotizó el tramo nacional, se estima con esto (US$).
 TRAMO_NACIONAL_ESTIMADO = 110.0
 
-# --- Criterio de aviso: solo ofertas excepcionales ---
-MIN_OBSERVACIONES = 300       # aprendizaje (~3-4 horas de corridas): no avisa antes
-MIN_POR_DESTINO = 20          # datos mínimos para comparar contra el mismo destino
-FACTOR_MERCADO = 0.75         # total <= 75% de la mediana del mercado (7 días)
-FACTOR_MERCADO_SIN_LOW = 0.65 # si Google no la marca "low", tiene que ser aún mejor
-MEJORA_MINIMA = 0.03          # tiene que ganarle 3% al último aviso
+# --- Criterio de aviso ---
+# Avisa cuando el TOTAL por persona desde Tucumán (internacional + tramo
+# Tucumán⇄Aeroparque si sale de Buenos Aires) es de US$400 o menos.
+PRECIO_OBJETIVO = 400.0
+# Anti-spam: la misma combinación (ruta + fechas) se vuelve a avisar solo si
+# bajó al menos 3%; y entre un aviso y otro pasan 6 horas, salvo que el nuevo
+# sea al menos 5% más barato que el último avisado.
+REAVISO_MISMA_COMBINACION = 0.03
+PAUSA_ENTRE_AVISOS_HORAS = 6
+REAVISO_SI_MAS_BARATO = 0.05
+# Solo para mostrar "X% abajo del mercado" (mediana de los últimos 7 días).
 VENTANA_MERCADO_DIAS = 7
+MIN_OBSERVACIONES = 0         # se mantiene por compatibilidad con la página
+
+# Si varias vueltas seguidas no traen ni un precio, avisa que el radar se rompió.
+VUELTAS_SIN_PRECIO_PARA_AVISAR = 6   # ~4,5 horas

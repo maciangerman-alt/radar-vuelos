@@ -184,15 +184,18 @@ function pintar(){
   else {
     const min = (Date.now() - new Date(ultima.hora)) / 6e4;
     const aprendiendo = (ultima.observaciones||0) < (ultima.aprendizaje||300);
-    est.textContent = min > 100 ? "⚠ Radar demorado" : aprendiendo
-      ? `Aprendiendo ${ultima.observaciones}/${ultima.aprendizaje}` : "● Vigilando";
-    est.className = "pill" + (min > 100 ? " bad" : aprendiendo ? " warn" : "");
+    const ciego = ultima.intentadas && !ultima.con_precio;
+    est.textContent = min > 100 ? "⚠ Radar demorado" : ciego ? "⚠ Sin precios en la última vuelta"
+      : aprendiendo ? `Aprendiendo ${ultima.observaciones}/${ultima.aprendizaje}`
+      : `● Vigilando · avisa ≤ US$${ultima.objetivo || 400}`;
+    est.className = "pill" + (min > 100 || ciego ? " bad" : aprendiendo ? " warn" : "");
   }
 
   // Alertas
-  $("alertas").innerHTML = alertas.slice(-3).reverse().map(a => a.tipo === "promo" ? `<div class="alerta">
+  $("alertas").innerHTML = alertas.slice(-3).reverse().map(a => a.tipo === "falla" ? `<div class="alerta">
+    <b>⚠️ FALLA · ${hace(a.visto)}</b><br>${a.detalle}</div>` : a.tipo === "promo" ? `<div class="alerta">
     <b>🚨 PROMO · ${hace(a.visto)}</b><br>${a.titulo} · <b>US$${Math.round(a.precio)}</b>
-    (lo mejor del radar era US$${Math.round(a.referencia)}) ·
+    (~US$${Math.round(a.total_estimado || a.precio + 110)} con el tramo Tucumán⇄Aeroparque) ·
     <a href="${a.link}" target="_blank" rel="noopener">ver promo</a></div>` : `<div class="alerta">
     <b>🚨 OFERTA · ${hace(a.visto)}</b><br>${CIUDAD[a.destino]||a.destino}, ${f(a.ida)} → ${f(a.vuelta)} ·
     <b>${plata(a.moneda,a.total)}</b> total desde Tucumán (${via(a)}) ·
