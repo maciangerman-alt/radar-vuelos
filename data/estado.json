@@ -1,5 +1,5 @@
 {
- "cursor": 6618,
+ "cursor": 6630,
  "nacionales": {
   "TUC-AEP|2027-02-17|2027-02-25": 119.0,
   "TUC-AEP|2027-02-09|2027-02-19": 140.0,
@@ -303,10 +303,6 @@
   "clave": "TUC-GIG|2027-04-29|2027-05-05"
  },
  "promos_vistas": [
-  "https://promociones-aereas.com.ar/2026/12/anota-estas-actividades-para-tu-eurotrip-lo-mas-buscado-en-roma-paris-londres-madrid-y-barcelona-ac-p.html",
-  "https://promociones-aereas.com.ar/2026/12/aruba-en-la-mejor-epoca-desde-cordoba-avianca-copa-airlines-rt-p.html",
-  "https://promociones-aereas.com.ar/2026/12/aruba-en-la-mejor-epoca-vuelos-con-carry-on-desde-bs-as-aerolineas-argentinas-latam-rt-p.html",
-  "https://promociones-aereas.com.ar/2026/12/aruba-hoteles-riu-con-descuento-cuotas-y-tarifa-flexible-ho-p.html",
   "https://promociones-aereas.com.ar/2026/12/aruba-imperdible-paquetes-vuelos-con-carry-on-y-alojamiento-desde-buenos-aires-aerolineas-argentinas-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/aruba-regalado-vuelos-con-conexion-o-directo-desde-bs-as-con-carry-on-copa-airlines-aerolineas-argentinas-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/asistencia-al-viajero-personalizada-a-tu-medida-y-con-descuento-av-p.html",
@@ -329,6 +325,7 @@
   "https://promociones-aereas.com.ar/2026/12/brasil-desde-cordoba-vuelos-directos-a-florianopolis-pago-en-cuotas-jetsmart-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/buzios-en-verano-paquetes-vuelos-directos-y-hotel-con-desayuno-desde-buenos-aires-gol-jetsmart-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/cancun-sin-gargazo-en-febrero-y-marzo-con-carry-on-desde-bs-as-latam-avianca-aerolineas-argentinas-rt-p.html",
+  "https://promociones-aereas.com.ar/2026/12/cancun-sin-sargazo-en-febrero-y-marzo-con-carry-on-desde-bs-as-latam-avianca-aerolineas-argentinas-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/caribe-colombiano-paquetes-a-isla-de-san-andres-vuelos-y-hotel-con-desayuno-desde-buenos-aires-copa-airlines-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/caribe-colombiano-y-tayrona-vuelos-a-santa-marta-en-tres-cuotas-copa-airlines-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/caribe-sin-sargazo-paquetes-a-aruba-vuelos-con-carry-on-y-alojamiento-desde-buenos-aires-copa-airlines-pa-p.html",
@@ -385,6 +382,7 @@
   "https://promociones-aereas.com.ar/2026/12/excelentes-vuelos-a-malaga-hay-opciones-en-verano-de-alla-desde-bs-as-klm-air-france-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/excelentes-vuelos-a-san-andres-desde-bs-as-y-con-carry-on-avianca-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/excelentes-vuelos-directos-a-maceio-desde-buenos-aires-opcion-de-pago-en-cuotas-jetsmart-rt-p.html",
+  "https://promociones-aereas.com.ar/2026/12/excelentes-vuelos-orlando-con-carry-on-desde-buenos-aires-copa-airlines-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/fin-de-ano-en-la-costa-hoteles-en-mar-del-plata-tienen-cuotas-ho-p.html",
   "https://promociones-aereas.com.ar/2026/12/florianopolis-desde-aeroparque-vuelos-directos-jetsmart-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/florianopolis-en-verano-2027-vuelos-directos-desde-buenos-aires-jetsmart-rt-p.html",
@@ -402,6 +400,7 @@
   "https://promociones-aereas.com.ar/2026/12/hermoso-vola-directo-a-miami-con-equipaje-despachado-en-ambos-tramos-delta-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/hermoso-vuelos-a-cartagena-con-carry-on-desde-buenos-aires-cuotas-copa-airlines-aerolineas-argentinas-jetsmart-latam-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/hermosos-paquetes-a-angra-dos-reis-vuelos-directos-hotel-desde-buenos-aires-gol-pa-p.html",
+  "https://promociones-aereas.com.ar/2026/12/hermosos-paquetes-a-angra-dos-reis-vuelos-directos-hotel-por-persona-en-base-doble-desde-buenos-aires-gol-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/hermosos-vuelos-a-bangkok-con-equipaje-despachado-desde-buenos-aires-ita-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/hotel-en-milan-por-noche-para-dos-personas-ho-p.html",
   "https://promociones-aereas.com.ar/2026/12/hotel-llao-llao-resort-golf-spa-en-bariloche-tiene-descuento-en-un-pago-con-desayuno-buffet-y-tarifa-flexible-ho-p-3.html",
@@ -440,6 +439,7 @@
   "https://promociones-aereas.com.ar/2026/12/increible-vuelos-directos-a-miami-con-carry-on-y-con-opciones-en-cuotas-delta-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/increibles-tarifas-hoteles-en-maragogi-por-noche-en-base-doble-ho-p-2.html",
   "https://promociones-aereas.com.ar/2026/12/increibles-tarifas-hoteles-en-maragogi-por-noche-en-base-doble-ho-p-3.html",
+  "https://promociones-aereas.com.ar/2026/12/insolito-este-precio-vuelos-a-madrid-desde-buenos-aires-con-equipaje-despachado-china-easter-gol-latam-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/johannesburgo-con-carry-on-desde-buenos-aires-latam-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/la-nueva-joya-de-brasil-vuelos-a-espirito-santo-con-carry-on-desde-aeroparque-gol-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/la-reserva-virgin-lodge-en-primavera-con-balcon-y-en-cuotas-ho-p.html",
@@ -607,6 +607,6 @@
  "avisados": {
   "TUC-GIG|2027-04-29|2027-05-05": 343.0
  },
- "vueltas_sin_precio": 0,
+ "vueltas_sin_precio": 1,
  "falla_avisada": false
 }
