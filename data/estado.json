@@ -1,5 +1,5 @@
 {
- "cursor": 6534,
+ "cursor": 6546,
  "nacionales": {
   "TUC-AEP|2027-02-17|2027-02-25": 119.0,
   "TUC-AEP|2027-02-09|2027-02-19": 140.0,
@@ -345,6 +345,7 @@
   "https://promociones-aereas.com.ar/2026/12/cuotas-sin-interes-en-la-asistencia-al-viajero-mas-completa-para-tus-proximos-viajes-av-p.html",
   "https://promociones-aereas.com.ar/2026/12/curazao-te-espera-paquetes-vuelos-alojamiento-desde-buenos-aires-avianca-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/curazao-te-espera-vuelos-directos-con-carry-on-desde-buenos-aires-aerolineas-argentinas-rt-p.html",
+  "https://promociones-aereas.com.ar/2026/12/del-all-inclusive-a-isla-saona-vuelos-directos-a-punta-cana-para-disfrutar-del-caribe-arajet-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/descuento-en-asistencias-al-viajero-anuales-av-p.html",
   "https://promociones-aereas.com.ar/2026/12/descuento-para-volar-a-bahamas-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/descuentos-en-vuelos-nacionales-argentina-jetsmart-rt-p.html",
@@ -409,6 +410,7 @@
   "https://promociones-aereas.com.ar/2026/12/hoteles-en-buenos-aires-con-excelente-ubicacion-descuento-en-un-pago-y-cuotas-ho-p.html",
   "https://promociones-aereas.com.ar/2026/12/hoteles-en-buzios-por-noche-para-dos-personas-opciones-en-verano-y-en-cuotas-ho-p.html",
   "https://promociones-aereas.com.ar/2026/12/hoteles-en-cabo-frio-por-noche-para-dos-personas-opciones-en-verano-y-en-cuotas-ho-p.html",
+  "https://promociones-aereas.com.ar/2026/12/hoteles-en-copacabana-rio-con-desayuno-y-otras-opciones-en-cuotas-ho-p.html",
   "https://promociones-aereas.com.ar/2026/12/hoteles-en-copacabana-rio-de-janeiro-con-desayuno-y-opciones-en-cuotas-ho-p-6.html",
   "https://promociones-aereas.com.ar/2026/12/hoteles-en-gramado-y-canela-para-navidad-con-excelente-tarifa-por-noche-para-dos-personas-ho-p.html",
   "https://promociones-aereas.com.ar/2026/12/hoteles-en-mar-del-plata-en-cuotas-sin-interes-con-desayuno-por-noche-para-dos-personas-ho-p-2.html",
@@ -534,6 +536,7 @@
   "https://promociones-aereas.com.ar/2026/12/tremendos-a-buzios-vuelos-directos-y-hotel-con-desayuno-desde-buenos-aires-latam-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/tremendos-paquetes-a-arraial-do-cabo-vuelos-directos-alojamiento-desde-buenos-aires-gol-pa-p-2.html",
   "https://promociones-aereas.com.ar/2026/12/tremendos-paquetes-a-arraial-do-cabo-vuelos-directos-alojamiento-desde-buenos-aires-gol-pa-p.html",
+  "https://promociones-aereas.com.ar/2026/12/tremendos-paquetes-a-maragogi-vuelos-directos-y-hotel-con-desayuno-desde-buenos-aires-jetsmart-l-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/tremendos-paquetes-a-paraty-vuelos-directos-y-hotel-con-desayuno-desde-buenos-aires-gol-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/tremendos-vuelos-a-isla-de-san-andres-desde-bs-as-el-caribe-colombiano-te-espera-latam-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/un-lujo-paquetes-a-punta-cana-hotel-riu-all-inclusive-vuelos-directos-desde-buenos-aires-arajet-pa-p.html",
@@ -587,6 +590,6 @@
   "https://promociones-aereas.com.ar/2026/12/zarpado-vuelos-directos-a-miami-con-equipaje-despachado-y-con-opciones-en-cuotas-aerolineas-argentinas-rt-p.html"
  ],
  "avisados": {},
- "vueltas_sin_precio": 8,
+ "vueltas_sin_precio": 9,
  "falla_avisada": true
 }
