@@ -46,7 +46,14 @@ def url_busqueda(origen: str, destino: str, ida: str, vuelta: str) -> str:
             + bytes([0x48, 0x01])   # clase turista
             + bytes([0x98, 0x01, 0x01]))  # ida y vuelta
     tfs = b64encode(info).decode()
-    return f"https://www.google.com/travel/flights?tfs={tfs}&hl=en&curr=USD&gl=AR"
+    return f"https://www.google.com/travel/flights/search?tfs={tfs}&tfu=EgYIABAAGAA&hl=en&curr=USD"
+
+
+def url_texto(origen: str, destino: str, ida: str, vuelta: str) -> str:
+    """Respaldo: búsqueda en lenguaje natural (Google la entiende igual)."""
+    from urllib.parse import quote
+    q = f"Flights from {origen} to {destino} on {ida} through {vuelta} round trip"
+    return f"https://www.google.com/travel/flights?q={quote(q)}&hl=en&curr=USD"
 
 
 # --------------------------------------------------------------- navegador
@@ -91,8 +98,16 @@ class Navegador:
         print(f"   ! {motivo} {detalle[:120]}")
 
     def buscar(self, origen: str, destino: str, ida: str, vuelta: str) -> dict | None:
-        """Precio más barato ida y vuelta. None si no hay o si falla."""
-        url = url_busqueda(origen, destino, ida, vuelta)
+        """Precio más barato ida y vuelta. None si no hay o si falla.
+        Prueba la URL exacta (tfs) y, si Google muestra la portada, la de texto."""
+        for armar in (url_busqueda, url_texto):
+            r = self._buscar_url(armar(origen, destino, ida, vuelta))
+            if r != "portada":
+                return r
+        self._falla("portada", "Google mostró la portada en vez de resultados")
+        return None
+
+    def _buscar_url(self, url: str):
         page = self._ctx.new_page()
         try:
             page.goto(url, wait_until="domcontentloaded", timeout=45_000)
@@ -112,7 +127,10 @@ class Navegador:
                           || /No results|There are no|no flights/i.test(document.body.innerText)""",
                     timeout=30_000)
             except Exception:
-                self._falla("sin_resultados_timeout", page.title())
+                titulo = page.title()
+                if titulo.startswith("Find Cheap Flights") or titulo == "Google Flights":
+                    return "portada"
+                self._falla("sin_resultados_timeout", titulo)
                 return None
             page.wait_for_timeout(1500)  # que terminen de cargar "otros vuelos"
             etiquetas = page.eval_on_selector_all(
