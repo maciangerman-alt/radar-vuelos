@@ -24,7 +24,8 @@ concurrency:
 
 jobs:
   radar:
-    runs-on: ubuntu-latest
+    # 24.04 fijo: en ubuntu-latest (26.04) Playwright no instala Chromium.
+    runs-on: ubuntu-24.04
     timeout-minutes: 360
     steps:
       - uses: actions/checkout@v4
@@ -39,6 +40,7 @@ jobs:
       # Google Flights exige un navegador real desde el 16/12/2026.
       # Se usa el Chrome que ya trae el runner; Chromium queda de respaldo.
       - run: python -m playwright install --with-deps chromium
+        continue-on-error: true
 
       - name: Buscar vuelos cada 45 minutos
         env:
