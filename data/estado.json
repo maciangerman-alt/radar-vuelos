@@ -1,5 +1,5 @@
 {
- "cursor": 6942,
+ "cursor": 6954,
  "nacionales": {
   "TUC-AEP|2027-02-17|2027-02-25": 119.0,
   "TUC-AEP|2027-02-09|2027-02-19": 140.0,
@@ -303,8 +303,6 @@
   "clave": "TUC-GIG|2027-04-29|2027-05-05"
  },
  "promos_vistas": [
-  "https://promociones-aereas.com.ar/2026/12/bajaron-los-precios-vuelos-directos-a-rio-de-janeiro-desde-cordoba-y-pago-en-cuotas-jetsmart-rt-p.html",
-  "https://promociones-aereas.com.ar/2026/12/bajaron-los-tickets-para-disneyland-paris-ac-p.html",
   "https://promociones-aereas.com.ar/2026/12/bajaron-los-vuelos-a-florianopolis-para-enero-opciones-desde-bs-as-jetsmart.html",
   "https://promociones-aereas.com.ar/2026/12/bajo-la-tarifa-hoteles-gran-palladium-en-punta-cana-con-off-en-un-pago-o-cuotas-ho-p.html",
   "https://promociones-aereas.com.ar/2026/12/bajo-madrid-vuelos-desde-aeroparque-avianca.html",
@@ -399,6 +397,7 @@
   "https://promociones-aereas.com.ar/2026/12/hotel-llao-llao-resort-golf-spa-en-bariloche-tiene-descuento-en-un-pago-con-desayuno-buffet-y-tarifa-flexible-ho-p-3.html",
   "https://promociones-aereas.com.ar/2026/12/hotel-mabu-thermas-grand-resort-foz-de-iguazu-por-noche-para-dos-ho-p.html",
   "https://promociones-aereas.com.ar/2026/12/hoteles-all-inclusive-en-aruba-con-descuento-y-cuotas-ho-p.html",
+  "https://promociones-aereas.com.ar/2026/12/hoteles-all-inclusive-en-bayahibe-o-la-romana-con-descuento-en-un-pago-o-cuotas-ho-p-3.html",
   "https://promociones-aereas.com.ar/2026/12/hoteles-all-inclusive-en-brasil-y-las-tarifas-mas-baratas-que-hay-en-natal-maceio-o-porto-de-galinhas-ho-p.html",
   "https://promociones-aereas.com.ar/2026/12/hoteles-all-inclusive-en-maragogi-en-hasta-cuotas-y-tarifa-flexible-para-completar-los-vuelos-a-recife-ho-p.html",
   "https://promociones-aereas.com.ar/2026/12/hoteles-con-media-pension-en-porto-de-galinhas-por-noche-para-dos-personas-y-en-cuotas-ho-p.html",
@@ -467,6 +466,7 @@
   "https://promociones-aereas.com.ar/2026/12/miami-para-compras-vuelos-directos-con-equipaje-en-bodega-desde-buenos-aires-aerolineas-argentinas-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/mira-estos-vuelos-a-lisboa-desde-aeroparque-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/morro-de-san-pablo-en-verano-paquetes-vuelos-directos-con-carry-on-y-hotel-con-desayuno-desde-buenos-aires-aerolineas-argentinas-pa-p.html",
+  "https://promociones-aereas.com.ar/2026/12/morro-de-san-pablo-re-ga-la-do-paquetes-desde-bs-as-por-persona-en-base-doble-triple-o-cuadruple-latam.html",
   "https://promociones-aereas.com.ar/2026/12/multi-europeo-lisboa-madrid-desde-buenos-aires-con-carry-on-air-europa-latam-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/muy-buen-eurotrip-vuelos-a-barcelona-con-regreso-desde-roma-con-carry-on-y-en-cuotas-air-france-md-p.html",
   "https://promociones-aereas.com.ar/2026/12/muy-buena-tarifa-a-madrid-desde-cordoba-avianca-rt-p.html",
@@ -607,6 +607,6 @@
  "avisados": {
   "TUC-GIG|2027-04-29|2027-05-05": 343.0
  },
- "vueltas_sin_precio": 13,
+ "vueltas_sin_precio": 14,
  "falla_avisada": true
 }
