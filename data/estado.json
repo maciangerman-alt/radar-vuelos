@@ -1,5 +1,5 @@
 {
- "cursor": 6990,
+ "cursor": 7002,
  "nacionales": {
   "TUC-AEP|2027-02-17|2027-02-25": 119.0,
   "TUC-AEP|2027-02-09|2027-02-19": 140.0,
@@ -298,9 +298,9 @@
   "TUC-AEP|2027-02-03|2027-02-11": 146.0
  },
  "ultimo_aviso": {
-  "total": 343.0,
-  "visto": "2026-12-18T18:49+00:00",
-  "clave": "TUC-GIG|2027-04-29|2027-05-05"
+  "total": 362.0,
+  "visto": "2026-12-19T18:52+00:00",
+  "clave": "TUC-GIG|2027-04-19|2027-04-27"
  },
  "promos_vistas": [
   "https://promociones-aereas.com.ar/2026/12/bajo-madrid-vuelos-desde-aeroparque-avianca.html",
@@ -605,8 +605,9 @@
   "https://promociones-aereas.com.ar/2026/12/zarpado-vuelos-directos-a-miami-con-equipaje-despachado-y-con-opciones-en-cuotas-aerolineas-argentinas-rt-p.html"
  ],
  "avisados": {
-  "TUC-GIG|2027-04-29|2027-05-05": 343.0
+  "TUC-GIG|2027-04-29|2027-05-05": 343.0,
+  "TUC-GIG|2027-04-19|2027-04-27": 362.0
  },
- "vueltas_sin_precio": 2,
+ "vueltas_sin_precio": 0,
  "falla_avisada": false
 }
