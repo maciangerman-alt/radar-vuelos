@@ -1,5 +1,5 @@
 {
- "cursor": 6906,
+ "cursor": 6918,
  "nacionales": {
   "TUC-AEP|2027-02-17|2027-02-25": 119.0,
   "TUC-AEP|2027-02-09|2027-02-19": 140.0,
@@ -303,7 +303,6 @@
   "clave": "TUC-GIG|2027-04-29|2027-05-05"
  },
  "promos_vistas": [
-  "https://promociones-aereas.com.ar/2026/12/atenas-desde-buenos-aires-con-carry-on-incluido-air-france-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/atencion-vuelos-a-madrid-con-carry-on-desde-aeroparque-avianca-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/auriculares-traductores-candados-adaptadores-y-mas-productos-para-tu-proximo-viaje-m.html",
   "https://promociones-aereas.com.ar/2026/12/bajaron-de-precio-hoteles-en-miami-super-recomendados-por-noche-para-dos-personas-ho-p.html",
@@ -555,6 +554,7 @@
   "https://promociones-aereas.com.ar/2026/12/vacaciones-en-el-caribe-vuelos-a-cartagena-desde-buenos-aires-latam-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/vacaciones-en-florianopolis-vuelos-directos-desde-aeroparque-hasta-en-cuotas-jetsmart-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/vacaciones-en-rio-vuelos-directos-con-carry-on-desde-aeroparque-en-lindas-fechas-gol-rt-p.html",
+  "https://promociones-aereas.com.ar/2026/12/verano-en-arraial-do-cabo-paquetes-vuelos-directos-alojamiento-desde-buenos-aires-gol-jetsmart-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/verano-en-florianopolis-vuelos-directos-desde-buenos-aires-opciones-en-cuotas-jetsmart-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/verano-en-morro-de-san-pablo-paquetes-vuelos-directos-con-carry-on-y-hotel-con-desayuno-desde-buenos-aires-latam-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/viaja-a-cartagena-paquetes-vuelos-y-hotel-con-desayuno-desde-buenos-aires-jetsmart-pa-p-2.html",
@@ -607,6 +607,6 @@
  "avisados": {
   "TUC-GIG|2027-04-29|2027-05-05": 343.0
  },
- "vueltas_sin_precio": 10,
+ "vueltas_sin_precio": 11,
  "falla_avisada": true
 }
