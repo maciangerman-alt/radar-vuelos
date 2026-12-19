@@ -37,5 +37,14 @@
   "tipo": "falla",
   "detalle": "6 vueltas seguidas sin precios. Fallos: {'sin_resultados_timeout': 15}. sin_resultados_timeout: https://www.google.com/sgsync?url=https%3A%2F%2Fwww.google.com%2Ftravel%2Fflights%2Fsearch%3Ftfs%3DGhoSCjIwMjctMDItMjZqBRIDRVpFcgUSA0ZMThoaEgoyMDI3LTAzLTA1agUSA0ZMTnIFEgNFWkVCAQFIAZgBAQ%253D%253D%26tfu%3DEgYIABAAGAA%26hl%3Den%26curr%3DUSD&sig=1797673849_AeR99zlIZ6b3JN8OVcf_s2",
   "visto": "2026-12-19T09:50+00:00"
+ },
+ {
+  "tipo": "promo",
+  "titulo": "¡Directos a Río! ✈️ a partir de U$D 270 con opciones en Cuotas desde Aeroparque 🔥🔥",
+  "precio": 270.0,
+  "link": "https://promociones-aereas.com.ar/2026/12/directos-a-rio-con-opciones-en-cuotas-desde-aeroparque-gol-latam-rt-p.html",
+  "referencia": 243.0,
+  "total_estimado": 380.0,
+  "visto": "2026-12-19T17:22+00:00"
  }
 ]

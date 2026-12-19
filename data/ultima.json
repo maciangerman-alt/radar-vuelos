@@ -1,31 +1,15 @@
 {
- "hora": "2026-12-19T16:37+00:00",
+ "hora": "2026-12-19T17:22+00:00",
  "intentadas": 15,
- "con_precio": 1,
+ "con_precio": 0,
  "aviso": false,
  "fallos": {
-  "sin_resultados_timeout": 8,
-  "portada": 6
+  "portada": 12,
+  "sin_resultados_timeout": 3
  },
- "diagnostico": "sin_resultados_timeout: Buenos Aires to Florianópolis | Google Flights",
+ "diagnostico": "portada: Google mostró la portada en vez de resultados",
  "objetivo": 400.0,
  "observaciones": 3720,
  "aprendizaje": 0,
- "resultados": [
-  {
-   "origen": "AEP",
-   "destino": "FLN",
-   "hub": "AEP",
-   "ida": "2027-04-19",
-   "vuelta": "2027-04-26",
-   "precio": 295.0,
-   "nacional": 112.0,
-   "nacional_estimado": false,
-   "total": 407.0,
-   "moneda": "$",
-   "aerolinea": "JetSMART",
-   "escalas": 0,
-   "nivel": "typical"
-  }
- ]
+ "resultados": []
 }
