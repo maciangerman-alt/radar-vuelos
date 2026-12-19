@@ -1,5 +1,5 @@
 {
- "cursor": 6918,
+ "cursor": 6930,
  "nacionales": {
   "TUC-AEP|2027-02-17|2027-02-25": 119.0,
   "TUC-AEP|2027-02-09|2027-02-19": 140.0,
@@ -303,9 +303,6 @@
   "clave": "TUC-GIG|2027-04-29|2027-05-05"
  },
  "promos_vistas": [
-  "https://promociones-aereas.com.ar/2026/12/atencion-vuelos-a-madrid-con-carry-on-desde-aeroparque-avianca-rt-p.html",
-  "https://promociones-aereas.com.ar/2026/12/auriculares-traductores-candados-adaptadores-y-mas-productos-para-tu-proximo-viaje-m.html",
-  "https://promociones-aereas.com.ar/2026/12/bajaron-de-precio-hoteles-en-miami-super-recomendados-por-noche-para-dos-personas-ho-p.html",
   "https://promociones-aereas.com.ar/2026/12/bajaron-los-precios-a-miami-vola-directo-con-carry-on-desde-buenos-aires-aerolineas-argentinas-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/bajaron-los-precios-directos-a-rio-de-janeiro-desde-bs-as-con-opciones-en-cuotas-gol-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/bajaron-los-precios-vuelos-directos-a-rio-de-janeiro-desde-cordoba-y-pago-en-cuotas-jetsmart-rt-p.html",
@@ -332,6 +329,7 @@
   "https://promociones-aereas.com.ar/2026/12/conseguis-tu-asistencia-al-viajero-por-un-ano-y-en-cuotas-sin-interes-av-p.html",
   "https://promociones-aereas.com.ar/2026/12/conseguis-tu-asistencia-al-viajero-por-un-ano-y-en-cuotas-sin-interes.html",
   "https://promociones-aereas.com.ar/2026/12/contrata-tu-asistencia-al-viajero-anual-con-hasta-y-en-cuotas-sin-interes-av-p.html",
+  "https://promociones-aereas.com.ar/2026/12/cordoba-festival-jesus-maria-cosquin-cosquin-rock-descuentos-en-vuelos-nacionales-argentina-jetsmart-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/cuotas-sin-interes-en-la-asistencia-al-viajero-mas-completa-para-tus-proximos-viajes-av-p.html",
   "https://promociones-aereas.com.ar/2026/12/curazao-te-espera-paquetes-vuelos-alojamiento-desde-buenos-aires-avianca-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/curazao-te-espera-vuelos-directos-con-carry-on-desde-buenos-aires-aerolineas-argentinas-rt-p.html",
@@ -550,6 +548,7 @@
   "https://promociones-aereas.com.ar/2026/12/tremendos-paquetes-a-maragogi-vuelos-directos-y-hotel-con-desayuno-desde-buenos-aires-jetsmart-l-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/tremendos-paquetes-a-paraty-vuelos-directos-y-hotel-con-desayuno-desde-buenos-aires-gol-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/tremendos-vuelos-a-isla-de-san-andres-desde-bs-as-el-caribe-colombiano-te-espera-latam-rt-p.html",
+  "https://promociones-aereas.com.ar/2026/12/ultimo-dia-asistencia-al-viajero-off-tanto-en-coberturas-anuales-como-diarias-y-con-cuotas-av-p.html",
   "https://promociones-aereas.com.ar/2026/12/un-lujo-paquetes-a-punta-cana-hotel-riu-all-inclusive-vuelos-directos-desde-buenos-aires-arajet-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/vacaciones-en-el-caribe-vuelos-a-cartagena-desde-buenos-aires-latam-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/vacaciones-en-florianopolis-vuelos-directos-desde-aeroparque-hasta-en-cuotas-jetsmart-rt-p.html",
@@ -557,6 +556,7 @@
   "https://promociones-aereas.com.ar/2026/12/verano-en-arraial-do-cabo-paquetes-vuelos-directos-alojamiento-desde-buenos-aires-gol-jetsmart-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/verano-en-florianopolis-vuelos-directos-desde-buenos-aires-opciones-en-cuotas-jetsmart-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/verano-en-morro-de-san-pablo-paquetes-vuelos-directos-con-carry-on-y-hotel-con-desayuno-desde-buenos-aires-latam-pa-p.html",
+  "https://promociones-aereas.com.ar/2026/12/verano-en-ubatuba-o-guaruja-vuelos-directos-a-san-pablo-con-full-equipaje-desde-bs-as-ho-p.html",
   "https://promociones-aereas.com.ar/2026/12/viaja-a-cartagena-paquetes-vuelos-y-hotel-con-desayuno-desde-buenos-aires-jetsmart-pa-p-2.html",
   "https://promociones-aereas.com.ar/2026/12/viaja-a-florianopolis-paquetes-vuelos-directos-y-hotel-desde-buenos-aires-jetsmart-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/viaje-a-maragogi-vuelos-directos-a-recife-con-carry-on-desde-buenos-aires-gol-jetsmart-rt-p.html",
@@ -607,6 +607,6 @@
  "avisados": {
   "TUC-GIG|2027-04-29|2027-05-05": 343.0
  },
- "vueltas_sin_precio": 11,
+ "vueltas_sin_precio": 12,
  "falla_avisada": true
 }
