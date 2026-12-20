@@ -59566,5 +59566,53 @@
   "nacional_estimado": false,
   "total": 362.0,
   "visto": "2026-12-19T21:07+00:00"
+ },
+ {
+  "origen": "AEP",
+  "destino": "IGU",
+  "hub": "AEP",
+  "ida": "2027-03-18",
+  "vuelta": "2027-03-28",
+  "precio": 605.0,
+  "moneda": "$",
+  "aerolinea": "JetSMART",
+  "escalas": 1,
+  "nivel": "high",
+  "nacional": 150.0,
+  "nacional_estimado": false,
+  "total": 755.0,
+  "visto": "2026-12-20T09:09+00:00"
+ },
+ {
+  "origen": "EZE",
+  "destino": "SSA",
+  "hub": "EZE",
+  "ida": "2027-04-29",
+  "vuelta": "2027-05-06",
+  "precio": 606.0,
+  "moneda": "$",
+  "aerolinea": "Aerolineas Argentinas and LATAM",
+  "escalas": 2,
+  "nivel": "high",
+  "nacional": 102.0,
+  "nacional_estimado": false,
+  "total": 708.0,
+  "visto": "2026-12-20T09:09+00:00"
+ },
+ {
+  "origen": "EZE",
+  "destino": "FLN",
+  "hub": "EZE",
+  "ida": "2027-02-28",
+  "vuelta": "2027-03-10",
+  "precio": 332.0,
+  "moneda": "$",
+  "aerolinea": "JetSMART",
+  "escalas": 0,
+  "nivel": "typical",
+  "nacional": 105.0,
+  "nacional_estimado": false,
+  "total": 437.0,
+  "visto": "2026-12-20T09:09+00:00"
  }
 ]
