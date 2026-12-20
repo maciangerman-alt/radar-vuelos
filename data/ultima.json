@@ -1,31 +1,15 @@
 {
- "hora": "2026-12-20T09:54+00:00",
+ "hora": "2026-12-20T10:39+00:00",
  "intentadas": 15,
- "con_precio": 1,
+ "con_precio": 0,
  "aviso": false,
  "fallos": {
-  "portada": 13,
-  "sin_resultados_timeout": 1
+  "portada": 12,
+  "sin_resultados_timeout": 3
  },
  "diagnostico": "portada: Google mostró la portada en vez de resultados",
  "objetivo": 400.0,
  "observaciones": 3727,
  "aprendizaje": 0,
- "resultados": [
-  {
-   "origen": "AEP",
-   "destino": "POA",
-   "hub": "AEP",
-   "ida": "2027-03-26",
-   "vuelta": "2027-04-01",
-   "precio": 389.0,
-   "nacional": 119.0,
-   "nacional_estimado": false,
-   "total": 508.0,
-   "moneda": "$",
-   "aerolinea": "LATAM",
-   "escalas": 1,
-   "nivel": "typical"
-  }
- ]
+ "resultados": []
 }
