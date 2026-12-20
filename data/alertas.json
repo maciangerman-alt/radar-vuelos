@@ -65,5 +65,10 @@
   "mediana": 438.0,
   "objetivo": 400.0,
   "link": "https://www.google.com/travel/flights?q=Flights%20from%20TUC%20to%20GIG%20on%202027-04-19%20through%202027-04-27"
+ },
+ {
+  "tipo": "falla",
+  "detalle": "6 vueltas seguidas sin precios. Fallos: {'portada': 15}. portada: Google mostró la portada en vez de resultados",
+  "visto": "2026-12-20T01:37+00:00"
  }
 ]
