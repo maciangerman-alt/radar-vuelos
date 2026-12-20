@@ -1,61 +1,15 @@
 {
- "hora": "2026-12-20T21:57+00:00",
+ "hora": "2026-12-20T22:42+00:00",
  "intentadas": 15,
- "con_precio": 3,
+ "con_precio": 0,
  "aviso": false,
  "fallos": {
-  "sin_resultados_timeout": 3,
-  "portada": 9
+  "portada": 14,
+  "sin_resultados_timeout": 1
  },
- "diagnostico": "sin_resultados_timeout: Buenos Aires to Florianópolis | Google Flights",
+ "diagnostico": "portada: Google mostró la portada en vez de resultados",
  "objetivo": 400.0,
  "observaciones": 3731,
  "aprendizaje": 0,
- "resultados": [
-  {
-   "origen": "TUC",
-   "destino": "GIG",
-   "hub": null,
-   "ida": "2027-04-19",
-   "vuelta": "2027-04-27",
-   "precio": 362.0,
-   "nacional": 0.0,
-   "nacional_estimado": false,
-   "total": 362.0,
-   "moneda": "$",
-   "aerolinea": "JetSMART",
-   "escalas": 1,
-   "nivel": "typical"
-  },
-  {
-   "origen": "EZE",
-   "destino": "FLN",
-   "hub": "EZE",
-   "ida": "2027-02-10",
-   "vuelta": "2027-02-18",
-   "precio": 365.0,
-   "nacional": 148.0,
-   "nacional_estimado": false,
-   "total": 513.0,
-   "moneda": "$",
-   "aerolinea": "JetSMART",
-   "escalas": 0,
-   "nivel": "typical"
-  },
-  {
-   "origen": "AEP",
-   "destino": "NVT",
-   "hub": "AEP",
-   "ida": "2027-03-28",
-   "vuelta": "2027-04-03",
-   "precio": 593.0,
-   "nacional": 119.0,
-   "nacional_estimado": false,
-   "total": 712.0,
-   "moneda": "$",
-   "aerolinea": "LATAM",
-   "escalas": 1,
-   "nivel": "high"
-  }
- ]
+ "resultados": []
 }
