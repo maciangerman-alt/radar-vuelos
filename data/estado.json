@@ -1,5 +1,5 @@
 {
- "cursor": 7758,
+ "cursor": 7770,
  "nacionales": {
   "TUC-AEP|2027-02-17|2027-02-25": 119.0,
   "TUC-AEP|2027-02-09|2027-02-19": 140.0,
@@ -303,7 +303,6 @@
   "clave": "TUC-GIG|2027-04-19|2027-04-27"
  },
  "promos_vistas": [
-  "https://promociones-aereas.com.ar/2026/12/curazao-te-espera-paquetes-vuelos-alojamiento-desde-buenos-aires-avianca-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/curazao-te-espera-vuelos-directos-con-carry-on-desde-buenos-aires-aerolineas-argentinas-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/del-all-inclusive-a-isla-saona-vuelos-directos-a-punta-cana-para-disfrutar-del-caribe-arajet-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/departamentos-en-aruba-muy-bien-puntuados-con-opciones-en-cuotas-ho-p.html",
@@ -538,6 +537,7 @@
   "https://promociones-aereas.com.ar/2026/12/tremendos-a-buzios-vuelos-directos-y-hotel-con-desayuno-desde-buenos-aires-latam-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/tremendos-paquetes-a-arraial-do-cabo-vuelos-directos-alojamiento-desde-buenos-aires-gol-pa-p-2.html",
   "https://promociones-aereas.com.ar/2026/12/tremendos-paquetes-a-arraial-do-cabo-vuelos-directos-alojamiento-desde-buenos-aires-gol-pa-p.html",
+  "https://promociones-aereas.com.ar/2026/12/tremendos-paquetes-a-arraial-do-cabo-vuelos-directos-alojamiento-por-persona-en-base-doble-desde-buenos-aires-latam-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/tremendos-paquetes-a-maragogi-vuelos-directos-y-hotel-con-desayuno-desde-buenos-aires-jetsmart-l-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/tremendos-paquetes-a-paraty-vuelos-directos-y-hotel-con-desayuno-desde-buenos-aires-gol-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/tremendos-vuelos-a-isla-de-san-andres-desde-bs-as-el-caribe-colombiano-te-espera-latam-rt-p.html",
@@ -608,6 +608,6 @@
   "TUC-GIG|2027-04-29|2027-05-05": 343.0,
   "TUC-GIG|2027-04-19|2027-04-27": 362.0
  },
- "vueltas_sin_precio": 3,
+ "vueltas_sin_precio": 0,
  "falla_avisada": false
 }

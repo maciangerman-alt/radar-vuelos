@@ -1,15 +1,76 @@
 {
- "hora": "2026-12-21T18:14+00:00",
+ "hora": "2026-12-21T18:59+00:00",
  "intentadas": 15,
- "con_precio": 0,
+ "con_precio": 4,
  "aviso": false,
  "fallos": {
-  "portada": 14,
-  "sin_resultados_timeout": 1
+  "portada": 2,
+  "sin_resultados_timeout": 9
  },
  "diagnostico": "portada: Google mostró la portada en vez de resultados",
  "objetivo": 400.0,
- "observaciones": 3740,
+ "observaciones": 3744,
  "aprendizaje": 0,
- "resultados": []
+ "resultados": [
+  {
+   "origen": "EZE",
+   "destino": "FLN",
+   "hub": "EZE",
+   "ida": "2027-02-26",
+   "vuelta": "2027-03-05",
+   "precio": 323.0,
+   "nacional": 105.0,
+   "nacional_estimado": false,
+   "total": 428.0,
+   "moneda": "$",
+   "aerolinea": "JetSMART",
+   "escalas": 0,
+   "nivel": "typical"
+  },
+  {
+   "origen": "EZE",
+   "destino": "GIG",
+   "hub": "EZE",
+   "ida": "2027-04-11",
+   "vuelta": "2027-04-18",
+   "precio": 502.0,
+   "nacional": 111.0,
+   "nacional_estimado": false,
+   "total": 613.0,
+   "moneda": "$",
+   "aerolinea": "LATAM",
+   "escalas": 1,
+   "nivel": "high"
+  },
+  {
+   "origen": "EZE",
+   "destino": "BPS",
+   "hub": "EZE",
+   "ida": "2027-02-22",
+   "vuelta": "2027-02-28",
+   "precio": 641.0,
+   "nacional": 147.0,
+   "nacional_estimado": false,
+   "total": 788.0,
+   "moneda": "$",
+   "aerolinea": "JetSMART",
+   "escalas": 0,
+   "nivel": "typical"
+  },
+  {
+   "origen": "AEP",
+   "destino": "GIG",
+   "hub": "AEP",
+   "ida": "2027-01-17",
+   "vuelta": "2027-01-27",
+   "precio": 745.0,
+   "nacional": 259.0,
+   "nacional_estimado": false,
+   "total": 1004.0,
+   "moneda": "$",
+   "aerolinea": "Aerolineas Argentinas",
+   "escalas": 0,
+   "nivel": "high"
+  }
+ ]
 }
