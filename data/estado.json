@@ -1,5 +1,5 @@
 {
- "cursor": 7782,
+ "cursor": 7794,
  "nacionales": {
   "TUC-AEP|2027-02-17|2027-02-25": 119.0,
   "TUC-AEP|2027-02-09|2027-02-19": 140.0,
@@ -303,12 +303,10 @@
   "clave": "TUC-GIG|2027-04-19|2027-04-27"
  },
  "promos_vistas": [
-  "https://promociones-aereas.com.ar/2026/12/del-all-inclusive-a-isla-saona-vuelos-directos-a-punta-cana-para-disfrutar-del-caribe-arajet-rt-p.html",
-  "https://promociones-aereas.com.ar/2026/12/departamentos-en-aruba-muy-bien-puntuados-con-opciones-en-cuotas-ho-p.html",
-  "https://promociones-aereas.com.ar/2026/12/descuento-en-asistencias-al-viajero-anuales-av-p.html",
   "https://promociones-aereas.com.ar/2026/12/descuento-para-volar-a-bahamas-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/descuentos-en-vuelos-nacionales-argentina-jetsmart-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/directos-a-rio-con-opciones-en-cuotas-desde-aeroparque-gol-latam-rt-p.html",
+  "https://promociones-aereas.com.ar/2026/12/disney-universal-vuelos-a-orlando-con-carry-on-desde-buenos-aires-american-airlines-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/dominicana-paquetes-a-samana-hotel-all-inclusive-y-vuelos-directos-arajet-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/dominicazo-paquete-all-inclusive-de-lujo-a-miches-pa-ra-i-so-del-caribe-desde-bs-as-con-vuelo-directo-por-persona-en-base-doble-opciones-en-base-singl-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/dubrovnik-croacia-desde-buenos-aires-con-carry-on-y-en-primavera-de-alla-level-rt-p.html",
@@ -347,6 +345,7 @@
   "https://promociones-aereas.com.ar/2026/12/excelentes-paquetes-rio-vuelos-directos-y-hotel-en-copacabana-con-desayuno-desde-buenos-aires-gol-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/excelentes-paquetes-rio-vuelos-directos-y-hotel-en-copacabana-con-desayuno-desde-buenos-aires-jetsmart-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/excelentes-vuelos-a-malaga-hay-opciones-en-verano-de-alla-desde-bs-as-klm-air-france-rt-p.html",
+  "https://promociones-aereas.com.ar/2026/12/excelentes-vuelos-a-recife-desde-buenos-aires-ideales-para-visitar-maragogi-y-porto-de-galinhas-latam-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/excelentes-vuelos-a-san-andres-desde-bs-as-y-con-carry-on-avianca-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/excelentes-vuelos-directos-a-maceio-desde-buenos-aires-opcion-de-pago-en-cuotas-jetsmart-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/excelentes-vuelos-orlando-con-carry-on-desde-buenos-aires-copa-airlines-rt-p.html",
@@ -378,6 +377,7 @@
   "https://promociones-aereas.com.ar/2026/12/hoteles-all-inclusive-en-brasil-y-las-tarifas-mas-baratas-que-hay-en-natal-maceio-o-porto-de-galinhas-ho-p.html",
   "https://promociones-aereas.com.ar/2026/12/hoteles-all-inclusive-en-maragogi-en-hasta-cuotas-y-tarifa-flexible-para-completar-los-vuelos-a-recife-ho-p.html",
   "https://promociones-aereas.com.ar/2026/12/hoteles-con-media-pension-en-porto-de-galinhas-por-noche-para-dos-personas-y-en-cuotas-ho-p.html",
+  "https://promociones-aereas.com.ar/2026/12/hoteles-en-barra-de-tijuca-rio-con-opciones-en-cuotas-ho-p.html",
   "https://promociones-aereas.com.ar/2026/12/hoteles-en-barra-de-tijuca-rio-en-cuotas-ho-p.html",
   "https://promociones-aereas.com.ar/2026/12/hoteles-en-buenos-aires-con-excelente-ubicacion-descuento-en-un-pago-y-cuotas-ho-p.html",
   "https://promociones-aereas.com.ar/2026/12/hoteles-en-buzios-por-noche-para-dos-personas-opciones-en-verano-y-en-cuotas-ho-p.html",
@@ -608,6 +608,6 @@
   "TUC-GIG|2027-04-29|2027-05-05": 343.0,
   "TUC-GIG|2027-04-19|2027-04-27": 362.0
  },
- "vueltas_sin_precio": 1,
+ "vueltas_sin_precio": 2,
  "falla_avisada": false
 }
