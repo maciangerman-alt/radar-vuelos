@@ -1,5 +1,5 @@
 {
- "cursor": 7770,
+ "cursor": 7782,
  "nacionales": {
   "TUC-AEP|2027-02-17|2027-02-25": 119.0,
   "TUC-AEP|2027-02-09|2027-02-19": 140.0,
@@ -303,7 +303,6 @@
   "clave": "TUC-GIG|2027-04-19|2027-04-27"
  },
  "promos_vistas": [
-  "https://promociones-aereas.com.ar/2026/12/curazao-te-espera-vuelos-directos-con-carry-on-desde-buenos-aires-aerolineas-argentinas-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/del-all-inclusive-a-isla-saona-vuelos-directos-a-punta-cana-para-disfrutar-del-caribe-arajet-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/departamentos-en-aruba-muy-bien-puntuados-con-opciones-en-cuotas-ho-p.html",
   "https://promociones-aereas.com.ar/2026/12/descuento-en-asistencias-al-viajero-anuales-av-p.html",
@@ -439,6 +438,7 @@
   "https://promociones-aereas.com.ar/2026/12/madrid-desde-aeroparque-avianca-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/madrid-desde-bs-as-con-carry-on-latam.html",
   "https://promociones-aereas.com.ar/2026/12/madrid-directo-vuelos-desde-buenos-aires-iberia-rt-p.html",
+  "https://promociones-aereas.com.ar/2026/12/madrid-londres-desde-buenos-aires-latam-iberia-ryanair-md-p-md-p.html",
   "https://promociones-aereas.com.ar/2026/12/madrid-roma-desde-buenos-aires-con-carry-on-tramos-directos-md-p.html",
   "https://promociones-aereas.com.ar/2026/12/maragogi-te-espera-paquetes-vuelos-y-hotel-con-desayuno-desde-buenos-aires-latam-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/maragogi-te-espera-paquetes-vuelos-y-hotel-con-desayuno-media-pension-o-con-all-inclusive-elegi-la-opcion-que-mas-te-guste-latam-pa-p.html",
@@ -608,6 +608,6 @@
   "TUC-GIG|2027-04-29|2027-05-05": 343.0,
   "TUC-GIG|2027-04-19|2027-04-27": 362.0
  },
- "vueltas_sin_precio": 0,
+ "vueltas_sin_precio": 1,
  "falla_avisada": false
 }
