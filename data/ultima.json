@@ -1,76 +1,15 @@
 {
- "hora": "2026-12-21T15:59+00:00",
+ "hora": "2026-12-21T16:44+00:00",
  "intentadas": 15,
- "con_precio": 4,
+ "con_precio": 0,
  "aviso": false,
  "fallos": {
-  "portada": 7,
-  "sin_resultados_timeout": 4
+  "portada": 14,
+  "sin_resultados_timeout": 1
  },
  "diagnostico": "portada: Google mostró la portada en vez de resultados",
  "objetivo": 400.0,
  "observaciones": 3740,
  "aprendizaje": 0,
- "resultados": [
-  {
-   "origen": "TUC",
-   "destino": "GIG",
-   "hub": null,
-   "ida": "2027-04-29",
-   "vuelta": "2027-05-05",
-   "precio": 362.0,
-   "nacional": 0.0,
-   "nacional_estimado": false,
-   "total": 362.0,
-   "moneda": "$",
-   "aerolinea": "JetSMART",
-   "escalas": 1,
-   "nivel": "typical"
-  },
-  {
-   "origen": "TUC",
-   "destino": "GIG",
-   "hub": null,
-   "ida": "2027-04-19",
-   "vuelta": "2027-04-27",
-   "precio": 402.0,
-   "nacional": 0.0,
-   "nacional_estimado": false,
-   "total": 402.0,
-   "moneda": "$",
-   "aerolinea": "JetSMART",
-   "escalas": 1,
-   "nivel": "typical"
-  },
-  {
-   "origen": "AEP",
-   "destino": "BPS",
-   "hub": "AEP",
-   "ida": "2027-04-25",
-   "vuelta": "2027-05-02",
-   "precio": 606.0,
-   "nacional": 102.0,
-   "nacional_estimado": false,
-   "total": 708.0,
-   "moneda": "$",
-   "aerolinea": "LATAM",
-   "escalas": 1,
-   "nivel": "high"
-  },
-  {
-   "origen": "AEP",
-   "destino": "BPS",
-   "hub": "AEP",
-   "ida": "2027-01-13",
-   "vuelta": "2027-01-19",
-   "precio": 883.0,
-   "nacional": 287.0,
-   "nacional_estimado": false,
-   "total": 1170.0,
-   "moneda": "$",
-   "aerolinea": "Aerolineas Argentinas and Gol",
-   "escalas": 1,
-   "nivel": "high"
-  }
- ]
+ "resultados": []
 }
