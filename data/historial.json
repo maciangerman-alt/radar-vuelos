@@ -59902,5 +59902,37 @@
   "nacional_estimado": false,
   "total": 1004.0,
   "visto": "2026-12-21T18:59+00:00"
+ },
+ {
+  "origen": "EZE",
+  "destino": "FLN",
+  "hub": "EZE",
+  "ida": "2027-02-26",
+  "vuelta": "2027-03-05",
+  "precio": 323.0,
+  "moneda": "$",
+  "aerolinea": "JetSMART",
+  "escalas": 0,
+  "nivel": "typical",
+  "nacional": 105.0,
+  "nacional_estimado": false,
+  "total": 428.0,
+  "visto": "2026-12-21T22:00+00:00"
+ },
+ {
+  "origen": "EZE",
+  "destino": "REC",
+  "hub": "EZE",
+  "ida": "2027-02-02",
+  "vuelta": "2027-02-11",
+  "precio": 748.0,
+  "moneda": "$",
+  "aerolinea": "LATAM",
+  "escalas": 1,
+  "nivel": "high",
+  "nacional": 140.0,
+  "nacional_estimado": false,
+  "total": 888.0,
+  "visto": "2026-12-21T22:00+00:00"
  }
 ]
