@@ -1,91 +1,15 @@
 {
- "hora": "2026-12-21T11:28+00:00",
+ "hora": "2026-12-21T12:13+00:00",
  "intentadas": 15,
- "con_precio": 5,
+ "con_precio": 0,
  "aviso": false,
  "fallos": {
-  "portada": 3,
-  "sin_resultados_timeout": 7
+  "sin_resultados_timeout": 7,
+  "portada": 8
  },
- "diagnostico": "portada: Google mostró la portada en vez de resultados",
+ "diagnostico": "sin_resultados_timeout: Buenos Aires to Florianópolis | Google Flights",
  "objetivo": 400.0,
  "observaciones": 3736,
  "aprendizaje": 0,
- "resultados": [
-  {
-   "origen": "TUC",
-   "destino": "GIG",
-   "hub": null,
-   "ida": "2027-04-29",
-   "vuelta": "2027-05-05",
-   "precio": 342.0,
-   "nacional": 0.0,
-   "nacional_estimado": false,
-   "total": 342.0,
-   "moneda": "$",
-   "aerolinea": "JetSMART",
-   "escalas": 1,
-   "nivel": "typical"
-  },
-  {
-   "origen": "EZE",
-   "destino": "FLN",
-   "hub": "EZE",
-   "ida": "2027-02-26",
-   "vuelta": "2027-03-05",
-   "precio": 335.0,
-   "nacional": 105.0,
-   "nacional_estimado": false,
-   "total": 440.0,
-   "moneda": "$",
-   "aerolinea": "LATAM",
-   "escalas": 0,
-   "nivel": "typical"
-  },
-  {
-   "origen": "AEP",
-   "destino": "SSA",
-   "hub": "AEP",
-   "ida": "2027-04-23",
-   "vuelta": "2027-05-02",
-   "precio": 521.0,
-   "nacional": 102.0,
-   "nacional_estimado": false,
-   "total": 623.0,
-   "moneda": "$",
-   "aerolinea": "LATAM",
-   "escalas": 1,
-   "nivel": "high"
-  },
-  {
-   "origen": "AEP",
-   "destino": "GIG",
-   "hub": "AEP",
-   "ida": "2027-02-04",
-   "vuelta": "2027-02-11",
-   "precio": 490.0,
-   "nacional": 146.0,
-   "nacional_estimado": false,
-   "total": 636.0,
-   "moneda": "$",
-   "aerolinea": "JetSMART",
-   "escalas": 0,
-   "nivel": "high"
-  },
-  {
-   "origen": "AEP",
-   "destino": "NAT",
-   "hub": "AEP",
-   "ida": "2027-03-22",
-   "vuelta": "2027-03-29",
-   "precio": 768.0,
-   "nacional": 172.0,
-   "nacional_estimado": false,
-   "total": 940.0,
-   "moneda": "$",
-   "aerolinea": "JetSMART",
-   "escalas": 0,
-   "nivel": "high"
-  }
- ]
+ "resultados": []
 }
