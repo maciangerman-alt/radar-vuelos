@@ -1,5 +1,5 @@
 {
- "cursor": 8010,
+ "cursor": 8022,
  "nacionales": {
   "TUC-AEP|2027-02-17|2027-02-25": 119.0,
   "TUC-AEP|2027-02-09|2027-02-19": 140.0,
@@ -303,7 +303,6 @@
   "clave": "TUC-GIG|2027-04-19|2027-04-27"
  },
  "promos_vistas": [
-  "https://promociones-aereas.com.ar/2026/12/escapada-a-florianopolis-vuelos-directos-desde-aeroparque-jetsmart-gol-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/escapada-a-las-playas-de-rio-vuelos-directos-desde-aeroparque-gol-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/escucha-esto-asistencia-al-viajero-por-todo-el-ano-pagando-en-cuotas-av-p.html",
   "https://promociones-aereas.com.ar/2026/12/espectacular-lisboa-desde-bs-as-gol-rt-p.html",
@@ -463,6 +462,7 @@
   "https://promociones-aereas.com.ar/2026/12/no-lo-podes-creer-solo-con-conseguis-tu-asistencia-al-viajero-por-todo-un-ano-con-cuotas-sin-interes-av-p.html",
   "https://promociones-aereas.com.ar/2026/12/nordeste-brasilero-paquetes-a-isla-de-boipeba-vuelos-y-hotel-con-desayuno-desde-buenos-aires-latam-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/nueva-york-sin-escalas-vuelos-directos-con-carry-on-desde-buenos-aires-y-opciones-en-cuotas-delta-rt-p.html",
+  "https://promociones-aereas.com.ar/2026/12/off-para-vuelos-por-sudamerica-aerolineas-argentinas-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/organizadores-de-viaje-mochilas-y-valijas-los-articulos-que-necesitas-para-tu-proximo-viaje-m.html",
   "https://promociones-aereas.com.ar/2026/12/pa-que-ta-zo-isla-de-samana-rep-dominicana-en-all-inclusive-con-vuelo-directo-desde-bs-as-por-persona-en-base-doble-arajet-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/paquetazos-a-buzios-desde-bs-as-por-persona-en-base-doble-gol-jetsmart.html",
@@ -608,6 +608,6 @@
   "TUC-GIG|2027-04-29|2027-05-05": 343.0,
   "TUC-GIG|2027-04-19|2027-04-27": 362.0
  },
- "vueltas_sin_precio": 16,
- "falla_avisada": true
+ "vueltas_sin_precio": 0,
+ "falla_avisada": false
 }
