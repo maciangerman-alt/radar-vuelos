@@ -1,5 +1,5 @@
 {
- "cursor": 7986,
+ "cursor": 7998,
  "nacionales": {
   "TUC-AEP|2027-02-17|2027-02-25": 119.0,
   "TUC-AEP|2027-02-09|2027-02-19": 140.0,
@@ -303,9 +303,6 @@
   "clave": "TUC-GIG|2027-04-19|2027-04-27"
  },
  "promos_vistas": [
-  "https://promociones-aereas.com.ar/2026/12/dubrovnik-croacia-desde-buenos-aires-con-carry-on-y-en-primavera-de-alla-level-rt-p.html",
-  "https://promociones-aereas.com.ar/2026/12/edimburgo-desde-buenos-aires-sky-airline-latam-rt-p.html",
-  "https://promociones-aereas.com.ar/2026/12/el-hotel-mas-buscado-eagle-aruba-resort-off-y-cuotas-con-tarifa-flexible-ho-p.html",
   "https://promociones-aereas.com.ar/2026/12/encontramos-una-asistencia-al-viajero-con-hasta-tanto-en-coberturas-anuales-como-diarias-y-con-cuotas-sin-interes-av-p.html",
   "https://promociones-aereas.com.ar/2026/12/entradas-al-coliseo-foro-y-palatino-romano-con-audioguia-en-espanol-ac-p.html",
   "https://promociones-aereas.com.ar/2026/12/escapada-a-florianopolis-vuelos-directos-desde-aeroparque-jetsmart-gol-rt-p.html",
@@ -376,6 +373,7 @@
   "https://promociones-aereas.com.ar/2026/12/hoteles-en-barra-de-tijuca-rio-con-opciones-en-cuotas-ho-p.html",
   "https://promociones-aereas.com.ar/2026/12/hoteles-en-barra-de-tijuca-rio-en-cuotas-ho-p.html",
   "https://promociones-aereas.com.ar/2026/12/hoteles-en-buenos-aires-con-excelente-ubicacion-descuento-en-un-pago-y-cuotas-ho-p.html",
+  "https://promociones-aereas.com.ar/2026/12/hoteles-en-buenos-aires-para-el-finde-xl-de-marzo-disponibilidad-ho-p.html",
   "https://promociones-aereas.com.ar/2026/12/hoteles-en-buzios-por-noche-para-dos-personas-opciones-en-verano-y-en-cuotas-ho-p.html",
   "https://promociones-aereas.com.ar/2026/12/hoteles-en-cabo-frio-por-noche-para-dos-personas-opciones-en-verano-y-en-cuotas-ho-p.html",
   "https://promociones-aereas.com.ar/2026/12/hoteles-en-cancun-tiene-off-y-cuotas-ho-p.html",
@@ -394,6 +392,7 @@
   "https://promociones-aereas.com.ar/2026/12/hoteles-en-recoleta-buenos-aires-tienen-y-en-cuotas-ho-p.html",
   "https://promociones-aereas.com.ar/2026/12/hoteles-en-roma-cuotas-o-super-recomendados-con-muy-buena-ubicacion-ho-p.html",
   "https://promociones-aereas.com.ar/2026/12/hoteles-muy-baratos-en-maceio-muy-bien-ubicados-ho-p.html",
+  "https://promociones-aereas.com.ar/2026/12/hoteles-nickelodeon-en-riviera-maya-punta-cana-o-negril-aplicando-el-cupon-ho-p.html",
   "https://promociones-aereas.com.ar/2026/12/hoteles-riu-all-inclusive-en-punta-cana-con-off-por-noche-en-cuotas-y-tarifa-flexible-ho-p.html",
   "https://promociones-aereas.com.ar/2026/12/hoteles-riu-en-cancun-all-inclusive-tiene-off-y-cuotas-ho-p.html",
   "https://promociones-aereas.com.ar/2026/12/imperdible-este-multidestino-estambul-roma-en-primavera-de-alla-desde-buenos-aires-air-europa-md-p.html",
@@ -528,6 +527,7 @@
   "https://promociones-aereas.com.ar/2026/12/sabes-que-podes-tener-asistencia-al-viajero-por-dia-para-tus-proximas-vacaciones-de-verano-av-p.html",
   "https://promociones-aereas.com.ar/2026/12/samana-bayahibe-o-punta-cana-los-mejores-paquetes-all-inclusive-en-verano-a-republica-dominicana-arajet-sky-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/sin-excusas-vuelos-a-barcelona-en-primavera-con-carry-on-y-hasta-en-seis-cuotas-klm-air-france-rt-p.html",
+  "https://promociones-aereas.com.ar/2026/12/sin-planes-para-el-verano-vuelos-directos-a-florianopolis-diciembre-enero-febrero-desde-buenos-aires-jetsmart-gol-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/sonado-paquetes-a-nueva-york-en-navidad-vuelos-y-hotel-en-manhattan-desde-buenos-aires-latam-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/super-paquete-deluxe-a-samana-en-all-inclusive-por-persona-en-base-cuadruple-familiar-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/te-gustaria-festejar-el-ano-nuevo-en-europa-estos-son-los-mejores-vuelos-directos-a-madrid-iberia-rt-p.html",
@@ -608,6 +608,6 @@
   "TUC-GIG|2027-04-29|2027-05-05": 343.0,
   "TUC-GIG|2027-04-19|2027-04-27": 362.0
  },
- "vueltas_sin_precio": 14,
+ "vueltas_sin_precio": 15,
  "falla_avisada": true
 }
