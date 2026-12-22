@@ -1,5 +1,5 @@
 {
- "cursor": 8058,
+ "cursor": 8070,
  "nacionales": {
   "TUC-AEP|2027-02-17|2027-02-25": 119.0,
   "TUC-AEP|2027-02-09|2027-02-19": 140.0,
@@ -303,15 +303,13 @@
   "clave": "TUC-GIG|2027-04-19|2027-04-27"
  },
  "promos_vistas": [
-  "https://promociones-aereas.com.ar/2026/12/europa-o-estados-unidos-a-donde-se-consiguen-las-mejores-mejores-tarifas-para-volar-rt-p.html",
-  "https://promociones-aereas.com.ar/2026/12/excelente-hotel-wyndham-rio-de-janeiro-barra-para-dos-personas-por-noche-ho-p.html",
-  "https://promociones-aereas.com.ar/2026/12/excelente-multidestino-roma-bangkok-con-equipaje-en-bodega-desde-bs-as-ita-md-p.html",
   "https://promociones-aereas.com.ar/2026/12/excelente-orlando-con-carry-on-sacalo-hasta-en-cuotas-copa-delta-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/excelente-precio-y-ubicacion-hoteles-en-area-disney-orlando-con-desayuno-ho-p.html",
   "https://promociones-aereas.com.ar/2026/12/excelente-tarifa-a-aruba-vuelos-con-carry-on-desde-bs-as-lata-compa-airlines-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/excelente-tarifa-a-los-angeles-vuelos-desde-bs-as-delta-airlines-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/excelente-tarifa-a-rio-vuelos-desde-aeroparque-gol-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/excelente-tarifa-hoteles-en-nueva-york-con-excelente-ubicacion-ho-p.html",
+  "https://promociones-aereas.com.ar/2026/12/excelente-vuelos-a-aruba-directos-con-carry-on-en-hasta-tres-cuotas-desde-buenos-aires-aerolineas-argentinas-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/excelente-vuelos-a-cancun-desde-buenos-aires-arajet-ho-p.html",
   "https://promociones-aereas.com.ar/2026/12/excelente-vuelos-a-los-angeles-desde-bs-as-latam-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/excelentes-paquetes-a-arraial-do-cabo-vuelos-directos-alojamiento-desde-buenos-aires-gol-pa-p-2.html",
@@ -479,6 +477,7 @@
   "https://promociones-aereas.com.ar/2026/12/paquetes-a-natal-vuelos-directos-y-hotel-desayuno-media-pension-o-con-all-inclusive-elegi-la-opcion-que-mas-te-guste-jetsmart-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/paquetes-a-natal-vuelos-directos-y-hotel-desde-buenos-aires-jetsmart-pa-p-2.html",
   "https://promociones-aereas.com.ar/2026/12/paquetes-a-natal-vuelos-directos-y-hotel-desde-buenos-aires-jetsmart-pa-p-3.html",
+  "https://promociones-aereas.com.ar/2026/12/paquetes-a-natal-vuelos-directos-y-hotel-en-ponta-negra-desde-buenos-aires-gol-jetsmart-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/paquetes-a-porto-de-galinhas-vuelos-directos-y-hotel-con-desayuno-o-media-pension-elegi-la-opcion-que-mas-te-guste-jetsmart-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/paquetes-a-porto-de-galinhas-vuelos-y-hotel-con-desayuno-desde-buenos-aires-latam-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/paquetes-a-porto-de-galinhas-vuelos-y-hotel-con-desayuno-o-media-pension-elegi-la-opcion-que-mas-te-guste-gol-jetsmart-pa-p.html",
@@ -528,6 +527,7 @@
   "https://promociones-aereas.com.ar/2026/12/sin-planes-para-el-verano-vuelos-directos-a-florianopolis-diciembre-enero-febrero-desde-buenos-aires-jetsmart-gol-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/sonado-paquetes-a-nueva-york-en-navidad-vuelos-y-hotel-en-manhattan-desde-buenos-aires-latam-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/super-paquete-deluxe-a-samana-en-all-inclusive-por-persona-en-base-cuadruple-familiar-pa-p.html",
+  "https://promociones-aereas.com.ar/2026/12/te-contamos-como-conseguir-tus-tickets-universal-studios-orlando-mas-baratos-encontralo-ac-p.html",
   "https://promociones-aereas.com.ar/2026/12/te-gustaria-festejar-el-ano-nuevo-en-europa-estos-son-los-mejores-vuelos-directos-a-madrid-iberia-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/tremenda-promo-navidena-asistencia-al-viajero-descuento-en-un-pago-menores-gratis-ac-p.html",
   "https://promociones-aereas.com.ar/2026/12/tremendos-a-buzios-vuelos-directos-y-hotel-con-desayuno-desde-buenos-aires-gol-pa-p.html",
@@ -608,6 +608,6 @@
   "TUC-GIG|2027-04-29|2027-05-05": 343.0,
   "TUC-GIG|2027-04-19|2027-04-27": 362.0
  },
- "vueltas_sin_precio": 3,
+ "vueltas_sin_precio": 4,
  "falla_avisada": false
 }
