@@ -1,5 +1,5 @@
 {
- "cursor": 7998,
+ "cursor": 8010,
  "nacionales": {
   "TUC-AEP|2027-02-17|2027-02-25": 119.0,
   "TUC-AEP|2027-02-09|2027-02-19": 140.0,
@@ -303,8 +303,6 @@
   "clave": "TUC-GIG|2027-04-19|2027-04-27"
  },
  "promos_vistas": [
-  "https://promociones-aereas.com.ar/2026/12/encontramos-una-asistencia-al-viajero-con-hasta-tanto-en-coberturas-anuales-como-diarias-y-con-cuotas-sin-interes-av-p.html",
-  "https://promociones-aereas.com.ar/2026/12/entradas-al-coliseo-foro-y-palatino-romano-con-audioguia-en-espanol-ac-p.html",
   "https://promociones-aereas.com.ar/2026/12/escapada-a-florianopolis-vuelos-directos-desde-aeroparque-jetsmart-gol-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/escapada-a-las-playas-de-rio-vuelos-directos-desde-aeroparque-gol-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/escucha-esto-asistencia-al-viajero-por-todo-el-ano-pagando-en-cuotas-av-p.html",
@@ -475,6 +473,7 @@
   "https://promociones-aereas.com.ar/2026/12/paquetazos-a-tamandare-desde-bs-as-por-persona-en-base-doble-triple-o-cuadruple-jetsmart-gol-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/paquetes-a-arraial-do-cabo-vuelos-directos-hotel-desde-buenos-aires-aerolineas-argentinas-jetsmart-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/paquetes-a-bayahibe-hotel-all-inclusive-vuelos-directos-arajet-pa-p.html",
+  "https://promociones-aereas.com.ar/2026/12/paquetes-a-bayahibe-hotel-all-inclusive-vuelos-directos-por-persona-en-base-doble-pagalo-en-cuotas-arajet-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/paquetes-a-bayahibe-hotel-all-inclusive-vuelos-directos-por-persona-en-base-triple-tambien-base-doble-y-single-arajet-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/paquetes-a-cancun-hotel-all-inclusive-y-vuelos-directos-con-carry-on-por-persona-en-base-doble-desde-buenos-aires-aerolineas-argentinas-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/paquetes-a-japaratinga-alagoas-brasil-vuelos-directos-y-hotel-con-desayuno-desde-bs-as-jetsmart-pa-p.html",
@@ -556,6 +555,7 @@
   "https://promociones-aereas.com.ar/2026/12/viaja-a-florianopolis-paquetes-vuelos-directos-y-hotel-desde-buenos-aires-jetsmart-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/viaja-a-porto-de-galinhas-paquetes-hotel-con-media-pension-vuelos-directos-desde-buenos-aires-por-persona-en-base-triple-jetsmart-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/viaje-a-maragogi-vuelos-directos-a-recife-con-carry-on-desde-buenos-aires-gol-jetsmart-rt-p.html",
+  "https://promociones-aereas.com.ar/2026/12/viaje-a-maragogi-y-porto-de-galinhas-vuelos-a-recife-con-carry-on-desde-buenos-aires-jetsmart-gol-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/viaje-de-compras-a-chile-vuelos-directos-en-finde-xxl-con-equipaje-en-bodega-desde-buenos-aires-aerolineas-argentinas-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/viaje-magico-paquetes-a-orlando-vuelos-y-hotel-desde-buenos-aires-copa-airlines-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/viajecito-al-caribe-paquetes-a-punta-cana-hotel-all-inclusive-y-vuelos-directos-por-persona-en-base-doble-arajet-pa-p.html",
@@ -608,6 +608,6 @@
   "TUC-GIG|2027-04-29|2027-05-05": 343.0,
   "TUC-GIG|2027-04-19|2027-04-27": 362.0
  },
- "vueltas_sin_precio": 15,
+ "vueltas_sin_precio": 16,
  "falla_avisada": true
 }
