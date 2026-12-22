@@ -60014,5 +60014,21 @@
   "nacional_estimado": false,
   "total": 860.0,
   "visto": "2026-12-22T20:32+00:00"
+ },
+ {
+  "origen": "EZE",
+  "destino": "POA",
+  "hub": "EZE",
+  "ida": "2027-02-06",
+  "vuelta": "2027-02-15",
+  "precio": 656.0,
+  "moneda": "$",
+  "aerolinea": "LATAM",
+  "escalas": 1,
+  "nivel": "high",
+  "nacional": 168.0,
+  "nacional_estimado": false,
+  "total": 824.0,
+  "visto": "2026-12-22T22:02+00:00"
  }
 ]
