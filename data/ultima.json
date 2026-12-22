@@ -1,31 +1,14 @@
 {
- "hora": "2026-12-22T16:02+00:00",
+ "hora": "2026-12-22T16:47+00:00",
  "intentadas": 15,
- "con_precio": 1,
+ "con_precio": 0,
  "aviso": false,
  "fallos": {
-  "portada": 11,
-  "sin_resultados_timeout": 3
+  "portada": 15
  },
  "diagnostico": "portada: Google mostró la portada en vez de resultados",
  "objetivo": 400.0,
  "observaciones": 3747,
  "aprendizaje": 0,
- "resultados": [
-  {
-   "origen": "EZE",
-   "destino": "NVT",
-   "hub": "EZE",
-   "ida": "2027-01-11",
-   "vuelta": "2027-01-20",
-   "precio": 739.0,
-   "nacional": 242.0,
-   "nacional_estimado": false,
-   "total": 981.0,
-   "moneda": "$",
-   "aerolinea": "LATAM",
-   "escalas": 1,
-   "nivel": "typical"
-  }
- ]
+ "resultados": []
 }
