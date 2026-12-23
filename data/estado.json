@@ -1,5 +1,5 @@
 {
- "cursor": 8334,
+ "cursor": 8346,
  "nacionales": {
   "TUC-AEP|2027-02-17|2027-02-25": 119.0,
   "TUC-AEP|2027-02-09|2027-02-19": 140.0,
@@ -303,7 +303,6 @@
   "clave": "TUC-GIG|2027-04-19|2027-04-27"
  },
  "promos_vistas": [
-  "https://promociones-aereas.com.ar/2026/12/excelente-tarifa-hoteles-en-nueva-york-con-excelente-ubicacion-ho-p.html",
   "https://promociones-aereas.com.ar/2026/12/excelente-tarifa-para-ir-a-recife-en-verano-vuelos-desde-bs-as-y-con-carry-on-gol-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/excelente-vuelos-a-aruba-directos-con-carry-on-en-hasta-tres-cuotas-desde-buenos-aires-aerolineas-argentinas-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/excelente-vuelos-a-cancun-desde-buenos-aires-arajet-ho-p.html",
@@ -424,6 +423,7 @@
   "https://promociones-aereas.com.ar/2026/12/madrid-directo-vuelos-desde-buenos-aires-iberia-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/madrid-londres-desde-buenos-aires-latam-iberia-ryanair-md-p-md-p.html",
   "https://promociones-aereas.com.ar/2026/12/madrid-roma-desde-buenos-aires-con-carry-on-tramos-directos-md-p.html",
+  "https://promociones-aereas.com.ar/2026/12/mar-del-plata-all-inclusive-descuento-en-la-tarifa-y-te-contamos-todo-aca-ho-p.html",
   "https://promociones-aereas.com.ar/2026/12/maragogi-te-espera-paquetes-vuelos-y-hotel-con-desayuno-desde-buenos-aires-latam-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/maragogi-te-espera-paquetes-vuelos-y-hotel-con-desayuno-media-pension-o-con-all-inclusive-elegi-la-opcion-que-mas-te-guste-latam-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/maragogi-te-espera-paquetes-vuelos-y-hotel-con-desayuno-por-persona-en-base-doble-desde-buenos-aires-gol-jetsmart-pa-p.html",
@@ -608,6 +608,6 @@
   "TUC-GIG|2027-04-29|2027-05-05": 343.0,
   "TUC-GIG|2027-04-19|2027-04-27": 362.0
  },
- "vueltas_sin_precio": 8,
+ "vueltas_sin_precio": 9,
  "falla_avisada": true
 }
