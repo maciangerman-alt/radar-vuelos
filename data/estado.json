@@ -1,5 +1,5 @@
 {
- "cursor": 8346,
+ "cursor": 8358,
  "nacionales": {
   "TUC-AEP|2027-02-17|2027-02-25": 119.0,
   "TUC-AEP|2027-02-09|2027-02-19": 140.0,
@@ -303,9 +303,6 @@
   "clave": "TUC-GIG|2027-04-19|2027-04-27"
  },
  "promos_vistas": [
-  "https://promociones-aereas.com.ar/2026/12/excelente-tarifa-para-ir-a-recife-en-verano-vuelos-desde-bs-as-y-con-carry-on-gol-rt-p.html",
-  "https://promociones-aereas.com.ar/2026/12/excelente-vuelos-a-aruba-directos-con-carry-on-en-hasta-tres-cuotas-desde-buenos-aires-aerolineas-argentinas-rt-p.html",
-  "https://promociones-aereas.com.ar/2026/12/excelente-vuelos-a-cancun-desde-buenos-aires-arajet-ho-p.html",
   "https://promociones-aereas.com.ar/2026/12/excelente-vuelos-a-los-angeles-desde-bs-as-latam-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/excelentes-paquetes-a-arraial-do-cabo-vuelos-directos-alojamiento-desde-buenos-aires-gol-pa-p-2.html",
   "https://promociones-aereas.com.ar/2026/12/excelentes-paquetes-a-cancun-hotel-all-inclusive-y-vuelos-directos-con-carry-on-desde-buenos-aires-aerolineas-argentinas-pa-p-2.html",
@@ -326,6 +323,7 @@
   "https://promociones-aereas.com.ar/2026/12/fin-de-ano-en-la-costa-hoteles-en-mar-del-plata-tienen-cuotas-ho-p.html",
   "https://promociones-aereas.com.ar/2026/12/finde-largo-en-buzios-paquetes-vuelos-y-hotel-por-persona-en-base-doble-desde-buenos-aires-latam-jetsmart-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/finde-mega-xl-de-marzo-departamentos-en-florianopolis-para-dos-personas-ho-p.html",
+  "https://promociones-aereas.com.ar/2026/12/finde-xxl-de-marzo-vuelos-directos-a-florianopolis-desde-buenos-aires-jetsmart-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/florianopolis-desde-aeroparque-vuelos-directos-jetsmart-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/florianopolis-en-verano-2027-vuelos-directos-desde-buenos-aires-jetsmart-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/florianopolis-en-verano-vuelos-directos-con-carry-on-desde-aeroparque-en-3-cuotas-aerolineas-argentinas-rt-p.html",
@@ -382,6 +380,7 @@
   "https://promociones-aereas.com.ar/2026/12/hoteles-riu-en-cancun-all-inclusive-tiene-off-y-cuotas-ho-p.html",
   "https://promociones-aereas.com.ar/2026/12/imperdible-este-multidestino-estambul-roma-en-primavera-de-alla-desde-buenos-aires-air-europa-md-p.html",
   "https://promociones-aereas.com.ar/2026/12/imperdible-las-entradas-a-universal-studios-orlando-se-consiguen-ac-p.html",
+  "https://promociones-aereas.com.ar/2026/12/imperdibles-paquetes-a-arraial-do-cabo-vuelos-directos-alojamiento-desde-buenos-aires-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/imperdibles-paquetes-a-curazao-vuelos-alojamiento-desde-buenos-aires-aerolineas-argentinas-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/imperdibles-paquetes-a-maceio-vuelos-directos-y-hotel-con-desayuno-jetsmart-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/imperdibles-paquetes-a-maceio-vuelos-directos-y-hotel-desde-buenos-aires-gol-jetsmart-pa-p.html",
@@ -406,6 +405,7 @@
   "https://promociones-aereas.com.ar/2026/12/lindos-paquetes-a-arraial-do-cabo-vuelos-directos-alojamiento-desde-buenos-aires-gol-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/lindos-paquetes-a-gramado-y-canela-en-navidad-vuelos-alojamiento-desde-buenos-aires-latam-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/lindos-paquetes-a-natal-vuelos-directos-y-hotel-con-desayuno-desde-buenos-aires-jetsmart-pa-p.html",
+  "https://promociones-aereas.com.ar/2026/12/lisboa-madrid-desde-buenos-aires-con-carry-on-incluido-air-europa-latam-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/lisboa-madrid-desde-buenos-aires-con-carry-on-incluido-latam-air-europa-md-p.html",
   "https://promociones-aereas.com.ar/2026/12/locura-paquetes-a-aruba-vuelos-directos-con-carry-on-y-alojamiento-desde-buenos-aires-aerolineas-argentinas-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/locura-paquetes-a-natal-hotel-all-inclusive-y-vuelos-directos-por-persona-en-base-cuadruple-tambien-base-triple-y-doble-desde-buenos-aires-jetsmart-pa-p.html",
@@ -608,6 +608,6 @@
   "TUC-GIG|2027-04-29|2027-05-05": 343.0,
   "TUC-GIG|2027-04-19|2027-04-27": 362.0
  },
- "vueltas_sin_precio": 9,
+ "vueltas_sin_precio": 10,
  "falla_avisada": true
 }
