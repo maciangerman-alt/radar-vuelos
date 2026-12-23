@@ -1,13 +1,12 @@
 {
- "hora": "2026-12-23T01:48+00:00",
+ "hora": "2026-12-23T02:33+00:00",
  "intentadas": 15,
  "con_precio": 0,
  "aviso": false,
  "fallos": {
-  "portada": 14,
-  "sin_resultados_timeout": 1
+  "sin_resultados_timeout": 15
  },
- "diagnostico": "portada: Google mostró la portada en vez de resultados",
+ "diagnostico": "sin_resultados_timeout: https://www.google.com/sgsync?url=https%3A%2F%2Fwww.google.com%2Ftravel%2Fflights%2Fsearch%3Ftfs%3DGhoSCjIwMjctMDItMjZqBRIDRVpFcgUSA0ZMThoaEgoyMDI3LTAzLTA1agUSA0ZMTnIFEgNFWkVCAQFIAZgBAQ%253D%253D%26tfu%3DEgYIABAAGAA%26hl%3Den%26curr%3DUSD&sig=1797993207_AeR99zkSd6AldJzZv4huu8",
  "objetivo": 400.0,
  "observaciones": 3753,
  "aprendizaje": 0,
