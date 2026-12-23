@@ -1,5 +1,5 @@
 {
- "cursor": 8430,
+ "cursor": 8442,
  "nacionales": {
   "TUC-AEP|2027-02-17|2027-02-25": 119.0,
   "TUC-AEP|2027-02-09|2027-02-19": 140.0,
@@ -303,9 +303,6 @@
   "clave": "TUC-GIG|2027-04-19|2027-04-27"
  },
  "promos_vistas": [
-  "https://promociones-aereas.com.ar/2026/12/excelentes-vuelos-a-recife-desde-buenos-aires-ideales-para-visitar-maragogi-y-porto-de-galinhas-latam-rt-p.html",
-  "https://promociones-aereas.com.ar/2026/12/excelentes-vuelos-a-san-andres-desde-bs-as-y-con-carry-on-avianca-rt-p.html",
-  "https://promociones-aereas.com.ar/2026/12/excelentes-vuelos-directos-a-maceio-desde-buenos-aires-opcion-de-pago-en-cuotas-jetsmart-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/excelentes-vuelos-orlando-con-carry-on-desde-buenos-aires-copa-airlines-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/fin-de-ano-en-la-costa-hoteles-en-mar-del-plata-tienen-cuotas-ho-p.html",
   "https://promociones-aereas.com.ar/2026/12/finde-largo-en-buzios-paquetes-vuelos-y-hotel-por-persona-en-base-doble-desde-buenos-aires-latam-jetsmart-pa-p.html",
@@ -454,10 +451,12 @@
   "https://promociones-aereas.com.ar/2026/12/paquetazos-a-buzios-vuelos-directos-con-carry-on-y-hotel-con-desayuno-por-persona-en-base-doble-desde-buenos-aires-aerolineas-argentinas-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/paquetazos-a-buzios-vuelos-directos-y-alojamiento-desde-buenos-aires-pagalo-en-cuotas-gol-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/paquetazos-a-buzios-vuelos-directos-y-hotel-con-desayuno-desde-buenos-aires-gol-pa-p.html",
+  "https://promociones-aereas.com.ar/2026/12/paquetazos-a-panama-hotel-riu-all-inclusive-en-playa-blanca-y-vuelos-directos-desde-buenos-aires-copa-airlines-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/paquetazos-a-punta-cana-hotel-all-inclusive-y-vuelos-directos-desde-buenos-aires-arajet-pa-p-6.html",
   "https://promociones-aereas.com.ar/2026/12/paquetazos-a-punta-cana-hotel-nickelodeon-all-inclusive-y-vuelos-directos-desde-buenos-aires-arajet-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/paquetazos-a-tamandare-desde-bs-as-por-persona-en-base-doble-triple-o-cuadruple-jetsmart-gol-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/paquetazos-all-inclusive-a-playa-del-carmen-y-con-vuelo-directo-desde-bs-as-aerolineas-argentinas-pa-p.html",
+  "https://promociones-aereas.com.ar/2026/12/paquete-all-inclusive-a-cancun-regaladisimo-en-zona-hotelera-vuelo-directo-carry-on-desde-bs-as-por-persona-en-base-doble-aeroline-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/paquetes-a-arraial-do-cabo-vuelos-directos-hotel-desde-buenos-aires-aerolineas-argentinas-jetsmart-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/paquetes-a-bayahibe-hotel-all-inclusive-vuelos-directos-arajet-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/paquetes-a-bayahibe-hotel-all-inclusive-vuelos-directos-por-persona-en-base-doble-pagalo-en-cuotas-arajet-pa-p.html",
@@ -564,6 +563,7 @@
   "https://promociones-aereas.com.ar/2026/12/vola-a-toronto-desde-buenos-aires-american-arilines-avianca-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/vuelos-a-aruba-directos-carry-on-hasta-en-6-cuotas-aerolineas-argentinas-copa-airlines-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/vuelos-a-brasil-para-este-verano-las-mejores-tarifas-en-cuotas-gol-jetsmart-latam-rt-p.html",
+  "https://promociones-aereas.com.ar/2026/12/vuelos-a-cabo-frio-buzios-y-arraial-con-opciones-en-verano-desde-aeroparque-latam-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/vuelos-a-curazao-desde-buenos-aires-con-carry-on-incluido-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/vuelos-a-curazao-en-cuotas-con-carry-on-desde-buenos-aires-copa-airlines-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/vuelos-a-estocolmo-en-primavera-y-verano-europeos-con-equipaje-despachado-desde-buenos-aires-british-airways-finnair-rt-p.html",
@@ -608,6 +608,6 @@
   "TUC-GIG|2027-04-29|2027-05-05": 343.0,
   "TUC-GIG|2027-04-19|2027-04-27": 362.0
  },
- "vueltas_sin_precio": 16,
+ "vueltas_sin_precio": 17,
  "falla_avisada": true
 }
