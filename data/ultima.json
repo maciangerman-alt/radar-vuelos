@@ -1,14 +1,45 @@
 {
- "hora": "2026-12-23T22:07+00:00",
+ "hora": "2026-12-23T22:52+00:00",
  "intentadas": 15,
- "con_precio": 0,
+ "con_precio": 2,
  "aviso": false,
  "fallos": {
-  "portada": 15
+  "portada": 13
  },
  "diagnostico": "portada: Google mostró la portada en vez de resultados",
  "objetivo": 400.0,
- "observaciones": 3755,
+ "observaciones": 3757,
  "aprendizaje": 0,
- "resultados": []
+ "resultados": [
+  {
+   "origen": "TUC",
+   "destino": "FLN",
+   "hub": null,
+   "ida": "2027-02-04",
+   "vuelta": "2027-02-10",
+   "precio": 441.0,
+   "nacional": 0.0,
+   "nacional_estimado": false,
+   "total": 441.0,
+   "moneda": "$",
+   "aerolinea": "JetSMART",
+   "escalas": 1,
+   "nivel": "typical"
+  },
+  {
+   "origen": "TUC",
+   "destino": "FLN",
+   "hub": null,
+   "ida": "2027-04-19",
+   "vuelta": "2027-04-25",
+   "precio": 575.0,
+   "nacional": 0.0,
+   "nacional_estimado": false,
+   "total": 575.0,
+   "moneda": "$",
+   "aerolinea": "Aerolineas Argentinas and Gol",
+   "escalas": 1,
+   "nivel": "typical"
+  }
+ ]
 }

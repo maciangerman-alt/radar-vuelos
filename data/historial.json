@@ -60078,5 +60078,37 @@
   "nacional_estimado": false,
   "total": 693.0,
   "visto": "2026-12-23T05:34+00:00"
+ },
+ {
+  "origen": "TUC",
+  "destino": "FLN",
+  "hub": null,
+  "ida": "2027-02-04",
+  "vuelta": "2027-02-10",
+  "precio": 441.0,
+  "moneda": "$",
+  "aerolinea": "JetSMART",
+  "escalas": 1,
+  "nivel": "typical",
+  "nacional": 0.0,
+  "nacional_estimado": false,
+  "total": 441.0,
+  "visto": "2026-12-23T22:52+00:00"
+ },
+ {
+  "origen": "TUC",
+  "destino": "FLN",
+  "hub": null,
+  "ida": "2027-04-19",
+  "vuelta": "2027-04-25",
+  "precio": 575.0,
+  "moneda": "$",
+  "aerolinea": "Aerolineas Argentinas and Gol",
+  "escalas": 1,
+  "nivel": "typical",
+  "nacional": 0.0,
+  "nacional_estimado": false,
+  "total": 575.0,
+  "visto": "2026-12-23T22:52+00:00"
  }
 ]
