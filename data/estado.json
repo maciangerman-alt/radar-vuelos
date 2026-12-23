@@ -1,5 +1,5 @@
 {
- "cursor": 8418,
+ "cursor": 8430,
  "nacionales": {
   "TUC-AEP|2027-02-17|2027-02-25": 119.0,
   "TUC-AEP|2027-02-09|2027-02-19": 140.0,
@@ -303,8 +303,6 @@
   "clave": "TUC-GIG|2027-04-19|2027-04-27"
  },
  "promos_vistas": [
-  "https://promociones-aereas.com.ar/2026/12/excelentes-vuelos-a-lima-directos-desde-aeroparque-jetsmart-rt-p.html",
-  "https://promociones-aereas.com.ar/2026/12/excelentes-vuelos-a-malaga-hay-opciones-en-verano-de-alla-desde-bs-as-klm-air-france-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/excelentes-vuelos-a-recife-desde-buenos-aires-ideales-para-visitar-maragogi-y-porto-de-galinhas-latam-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/excelentes-vuelos-a-san-andres-desde-bs-as-y-con-carry-on-avianca-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/excelentes-vuelos-directos-a-maceio-desde-buenos-aires-opcion-de-pago-en-cuotas-jetsmart-rt-p.html",
@@ -425,6 +423,7 @@
   "https://promociones-aereas.com.ar/2026/12/miami-en-temporada-alta-vuelos-directos-con-carry-on-y-en-tres-cuotas-american-airlines-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/miami-en-verano-vuelo-directo-desde-bs-as-latam-american-airlines-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/miami-para-compras-vuelos-directos-con-equipaje-en-bodega-desde-buenos-aires-aerolineas-argentinas-rt-p.html",
+  "https://promociones-aereas.com.ar/2026/12/milan-con-equipaje-despachado-desde-buenos-aires-latam-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/mira-estos-vuelos-a-lisboa-desde-aeroparque-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/morro-de-san-pablo-en-verano-paquetes-vuelos-directos-con-carry-on-y-hotel-con-desayuno-desde-buenos-aires-aerolineas-argentinas-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/morro-de-san-pablo-re-ga-la-do-paquetes-desde-bs-as-por-persona-en-base-doble-triple-o-cuadruple-latam.html",
@@ -533,6 +532,7 @@
   "https://promociones-aereas.com.ar/2026/12/tremendos-paquetes-a-paraty-vuelos-directos-y-hotel-con-desayuno-desde-buenos-aires-gol-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/tremendos-vuelos-a-isla-de-san-andres-desde-bs-as-el-caribe-colombiano-te-espera-latam-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/tremendos-vuelos-a-natal-con-carry-on-ideal-para-recorrer-praia-da-pipa-y-el-nordeste-brasileno-latam-rt-p.html",
+  "https://promociones-aereas.com.ar/2026/12/tu-eurotrip-es-este-amsterdam-milan-paris-con-equipaje-despachado-desde-buenos-aires-air-canada-ita-md-p.html",
   "https://promociones-aereas.com.ar/2026/12/ultimas-horas-de-esta-promo-asistencia-al-viajero-av-p.html",
   "https://promociones-aereas.com.ar/2026/12/ultimo-dia-asistencia-al-viajero-off-tanto-en-coberturas-anuales-como-diarias-y-con-cuotas-av-p.html",
   "https://promociones-aereas.com.ar/2026/12/un-lujo-paquetes-a-punta-cana-hotel-riu-all-inclusive-vuelos-directos-desde-buenos-aires-arajet-pa-p.html",
@@ -608,6 +608,6 @@
   "TUC-GIG|2027-04-29|2027-05-05": 343.0,
   "TUC-GIG|2027-04-19|2027-04-27": 362.0
  },
- "vueltas_sin_precio": 15,
+ "vueltas_sin_precio": 16,
  "falla_avisada": true
 }
