@@ -1,46 +1,14 @@
 {
- "hora": "2026-12-23T05:34+00:00",
+ "hora": "2026-12-23T06:19+00:00",
  "intentadas": 15,
- "con_precio": 2,
+ "con_precio": 0,
  "aviso": false,
  "fallos": {
-  "portada": 12,
-  "sin_resultados_timeout": 1
+  "portada": 15
  },
  "diagnostico": "portada: Google mostró la portada en vez de resultados",
  "objetivo": 400.0,
  "observaciones": 3755,
  "aprendizaje": 0,
- "resultados": [
-  {
-   "origen": "TUC",
-   "destino": "GIG",
-   "hub": null,
-   "ida": "2027-04-19",
-   "vuelta": "2027-04-27",
-   "precio": 449.0,
-   "nacional": 0.0,
-   "nacional_estimado": false,
-   "total": 449.0,
-   "moneda": "$",
-   "aerolinea": "JetSMART",
-   "escalas": 1,
-   "nivel": "typical"
-  },
-  {
-   "origen": "AEP",
-   "destino": "GIG",
-   "hub": "AEP",
-   "ida": "2027-01-27",
-   "vuelta": "2027-02-05",
-   "precio": 535.0,
-   "nacional": 158.0,
-   "nacional_estimado": false,
-   "total": 693.0,
-   "moneda": "$",
-   "aerolinea": "JetSMART",
-   "escalas": 0,
-   "nivel": "typical"
-  }
- ]
+ "resultados": []
 }
