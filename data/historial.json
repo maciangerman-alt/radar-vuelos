@@ -60046,5 +60046,37 @@
   "nacional_estimado": false,
   "total": 428.0,
   "visto": "2026-12-22T22:47+00:00"
+ },
+ {
+  "origen": "TUC",
+  "destino": "GIG",
+  "hub": null,
+  "ida": "2027-04-19",
+  "vuelta": "2027-04-27",
+  "precio": 449.0,
+  "moneda": "$",
+  "aerolinea": "JetSMART",
+  "escalas": 1,
+  "nivel": "typical",
+  "nacional": 0.0,
+  "nacional_estimado": false,
+  "total": 449.0,
+  "visto": "2026-12-23T05:34+00:00"
+ },
+ {
+  "origen": "AEP",
+  "destino": "GIG",
+  "hub": "AEP",
+  "ida": "2027-01-27",
+  "vuelta": "2027-02-05",
+  "precio": 535.0,
+  "moneda": "$",
+  "aerolinea": "JetSMART",
+  "escalas": 0,
+  "nivel": "typical",
+  "nacional": 158.0,
+  "nacional_estimado": false,
+  "total": 693.0,
+  "visto": "2026-12-23T05:34+00:00"
  }
 ]
