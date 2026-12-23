@@ -1,5 +1,5 @@
 {
- "cursor": 8466,
+ "cursor": 8478,
  "nacionales": {
   "TUC-AEP|2027-02-17|2027-02-25": 119.0,
   "TUC-AEP|2027-02-09|2027-02-19": 140.0,
@@ -303,7 +303,6 @@
   "clave": "TUC-GIG|2027-04-19|2027-04-27"
  },
  "promos_vistas": [
-  "https://promociones-aereas.com.ar/2026/12/finde-largo-en-buzios-paquetes-vuelos-y-hotel-por-persona-en-base-doble-desde-buenos-aires-latam-jetsmart-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/finde-mega-xl-de-marzo-departamentos-en-florianopolis-para-dos-personas-ho-p.html",
   "https://promociones-aereas.com.ar/2026/12/finde-xxl-de-marzo-vuelos-directos-a-florianopolis-desde-buenos-aires-jetsmart-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/florianopolis-desde-aeroparque-vuelos-directos-jetsmart-rt-p.html",
@@ -333,6 +332,7 @@
   "https://promociones-aereas.com.ar/2026/12/hoteles-all-inclusive-en-aruba-con-descuento-y-cuotas-ho-p.html",
   "https://promociones-aereas.com.ar/2026/12/hoteles-all-inclusive-en-bayahibe-o-la-romana-con-descuento-en-un-pago-o-cuotas-ho-p-3.html",
   "https://promociones-aereas.com.ar/2026/12/hoteles-all-inclusive-en-brasil-y-las-tarifas-mas-baratas-que-hay-en-natal-maceio-o-porto-de-galinhas-ho-p.html",
+  "https://promociones-aereas.com.ar/2026/12/hoteles-all-inclusive-en-maragogi-en-cuotas-ho-p.html",
   "https://promociones-aereas.com.ar/2026/12/hoteles-all-inclusive-en-maragogi-en-hasta-cuotas-y-tarifa-flexible-para-completar-los-vuelos-a-recife-ho-p.html",
   "https://promociones-aereas.com.ar/2026/12/hoteles-baratos-en-miami-por-noche-para-dos-personas-ho-p-2.html",
   "https://promociones-aereas.com.ar/2026/12/hoteles-con-media-pension-en-porto-de-galinhas-por-noche-para-dos-personas-en-cuotas-ho-p.html",
@@ -608,6 +608,6 @@
   "TUC-GIG|2027-04-29|2027-05-05": 343.0,
   "TUC-GIG|2027-04-19|2027-04-27": 362.0
  },
- "vueltas_sin_precio": 19,
+ "vueltas_sin_precio": 20,
  "falla_avisada": true
 }
