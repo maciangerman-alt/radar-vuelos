@@ -1,5 +1,5 @@
 {
- "cursor": 8370,
+ "cursor": 8382,
  "nacionales": {
   "TUC-AEP|2027-02-17|2027-02-25": 119.0,
   "TUC-AEP|2027-02-09|2027-02-19": 140.0,
@@ -303,8 +303,6 @@
   "clave": "TUC-GIG|2027-04-19|2027-04-27"
  },
  "promos_vistas": [
-  "https://promociones-aereas.com.ar/2026/12/excelentes-paquetes-a-cancun-hotel-all-inclusive-y-vuelos-directos-con-carry-on-desde-buenos-aires-aerolineas-argentinas-pa-p-2.html",
-  "https://promociones-aereas.com.ar/2026/12/excelentes-paquetes-a-cancun-hotel-all-inclusive-y-vuelos-directos-con-carry-on-desde-buenos-aires-aerolineas-argentinas-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/excelentes-paquetes-a-maragogi-vuelos-y-hotel-con-desayuno-desde-buenos-aires-latam-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/excelentes-paquetes-a-porto-de-galinhas-hotel-enotel-all-inclusive-vuelos-directos-desde-bs-as-jetsmart-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/excelentes-paquetes-a-porto-de-galinhas-vuelos-y-hotel-con-desayuno-o-media-pension-gol-jetsmart-pa-p.html",
@@ -498,6 +496,7 @@
   "https://promociones-aereas.com.ar/2026/12/planeando-las-vacaciones-de-verano-te-contamos-cuales-son-los-articulos-de-playa-imperdibles-m.html",
   "https://promociones-aereas.com.ar/2026/12/playa-y-relax-en-aruba-vuelos-con-carry-on-desde-aeroparque-latam-copa-airlines-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/pleno-verano-en-pernambuco-vuelos-a-recife-con-carry-on-desde-aeroparque-latam-rt-p.html",
+  "https://promociones-aereas.com.ar/2026/12/praia-da-pipa-te-espera-paquetes-vuelos-directos-alojamiento-por-persona-en-base-doble-desde-buenos-aires-gol-jetsmart-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/preciazo-a-rio-de-janeiro-vuelos-directos-con-carry-on-desde-aeroparque-gol-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/primavera-o-verano-en-valencia-vuelos-desde-buenos-aires-klm-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/primavera-y-verano-europeos-los-mejores-vuelos-desde-buenos-aires-rt-p.html",
@@ -565,6 +564,7 @@
   "https://promociones-aereas.com.ar/2026/12/vola-a-bali-indonesia-desde-san-pablo-con-equipajes-despachados-turkish-airlines-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/vola-a-toronto-desde-buenos-aires-american-arilines-avianca-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/vuelos-a-aruba-directos-carry-on-hasta-en-6-cuotas-aerolineas-argentinas-copa-airlines-rt-p.html",
+  "https://promociones-aereas.com.ar/2026/12/vuelos-a-brasil-para-este-verano-las-mejores-tarifas-en-cuotas-gol-jetsmart-latam-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/vuelos-a-curazao-desde-buenos-aires-con-carry-on-incluido-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/vuelos-a-curazao-en-cuotas-con-carry-on-desde-buenos-aires-copa-airlines-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/vuelos-a-estocolmo-en-primavera-y-verano-europeos-con-equipaje-despachado-desde-buenos-aires-british-airways-finnair-rt-p.html",
@@ -608,6 +608,6 @@
   "TUC-GIG|2027-04-29|2027-05-05": 343.0,
   "TUC-GIG|2027-04-19|2027-04-27": 362.0
  },
- "vueltas_sin_precio": 11,
+ "vueltas_sin_precio": 12,
  "falla_avisada": true
 }
