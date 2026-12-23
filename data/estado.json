@@ -1,5 +1,5 @@
 {
- "cursor": 8358,
+ "cursor": 8370,
  "nacionales": {
   "TUC-AEP|2027-02-17|2027-02-25": 119.0,
   "TUC-AEP|2027-02-09|2027-02-19": 140.0,
@@ -303,8 +303,6 @@
   "clave": "TUC-GIG|2027-04-19|2027-04-27"
  },
  "promos_vistas": [
-  "https://promociones-aereas.com.ar/2026/12/excelente-vuelos-a-los-angeles-desde-bs-as-latam-rt-p.html",
-  "https://promociones-aereas.com.ar/2026/12/excelentes-paquetes-a-arraial-do-cabo-vuelos-directos-alojamiento-desde-buenos-aires-gol-pa-p-2.html",
   "https://promociones-aereas.com.ar/2026/12/excelentes-paquetes-a-cancun-hotel-all-inclusive-y-vuelos-directos-con-carry-on-desde-buenos-aires-aerolineas-argentinas-pa-p-2.html",
   "https://promociones-aereas.com.ar/2026/12/excelentes-paquetes-a-cancun-hotel-all-inclusive-y-vuelos-directos-con-carry-on-desde-buenos-aires-aerolineas-argentinas-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/excelentes-paquetes-a-maragogi-vuelos-y-hotel-con-desayuno-desde-buenos-aires-latam-pa-p.html",
@@ -558,9 +556,11 @@
   "https://promociones-aereas.com.ar/2026/12/viaje-a-maragogi-y-porto-de-galinhas-vuelos-a-recife-con-carry-on-desde-buenos-aires-jetsmart-gol-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/viaje-de-compras-a-chile-vuelos-directos-en-finde-xxl-con-equipaje-en-bodega-desde-buenos-aires-aerolineas-argentinas-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/viaje-magico-paquetes-a-orlando-vuelos-y-hotel-desde-buenos-aires-copa-airlines-pa-p.html",
+  "https://promociones-aereas.com.ar/2026/12/viajecito-al-caribe-paquetes-a-punta-cana-hotel-all-inclusive-y-vuelos-directos-por-persona-en-base-doble-arajet-pa-p-2.html",
   "https://promociones-aereas.com.ar/2026/12/viajecito-al-caribe-paquetes-a-punta-cana-hotel-all-inclusive-y-vuelos-directos-por-persona-en-base-doble-arajet-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/viajes-maragogi-vuelos-directos-a-maceio-para-conocer-mas-del-caribe-brasileno-desde-buenos-aires-jetsmart-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/visita-guiada-a-la-sagrada-familia-con-guia-acceso-a-las-torres-ac.html",
+  "https://promociones-aereas.com.ar/2026/12/vivi-el-carnaval-de-rio-vuelos-directos-desde-buenos-aires-latam-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/vivi-holbox-vuelos-directos-a-cancun-con-carry-on-y-cuotas-desde-buenos-aires-aerolineas-argentinas-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/vola-a-bali-indonesia-desde-san-pablo-con-equipajes-despachados-turkish-airlines-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/vola-a-toronto-desde-buenos-aires-american-arilines-avianca-rt-p.html",
@@ -608,6 +608,6 @@
   "TUC-GIG|2027-04-29|2027-05-05": 343.0,
   "TUC-GIG|2027-04-19|2027-04-27": 362.0
  },
- "vueltas_sin_precio": 10,
+ "vueltas_sin_precio": 11,
  "falla_avisada": true
 }
