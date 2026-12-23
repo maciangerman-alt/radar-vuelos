@@ -1,5 +1,5 @@
 {
- "cursor": 8442,
+ "cursor": 8454,
  "nacionales": {
   "TUC-AEP|2027-02-17|2027-02-25": 119.0,
   "TUC-AEP|2027-02-09|2027-02-19": 140.0,
@@ -303,8 +303,6 @@
   "clave": "TUC-GIG|2027-04-19|2027-04-27"
  },
  "promos_vistas": [
-  "https://promociones-aereas.com.ar/2026/12/excelentes-vuelos-orlando-con-carry-on-desde-buenos-aires-copa-airlines-rt-p.html",
-  "https://promociones-aereas.com.ar/2026/12/fin-de-ano-en-la-costa-hoteles-en-mar-del-plata-tienen-cuotas-ho-p.html",
   "https://promociones-aereas.com.ar/2026/12/finde-largo-en-buzios-paquetes-vuelos-y-hotel-por-persona-en-base-doble-desde-buenos-aires-latam-jetsmart-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/finde-mega-xl-de-marzo-departamentos-en-florianopolis-para-dos-personas-ho-p.html",
   "https://promociones-aereas.com.ar/2026/12/finde-xxl-de-marzo-vuelos-directos-a-florianopolis-desde-buenos-aires-jetsmart-rt-p.html",
@@ -316,6 +314,7 @@
   "https://promociones-aereas.com.ar/2026/12/ganga-para-madrid-en-tempora-alta-de-alla-vuelos-desde-bs-as-gol-air-china-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/grand-palladium-imbassai-all-inclusive-off-descuento-en-un-pago-ho-p.html",
   "https://promociones-aereas.com.ar/2026/12/hasta-off-en-hoteles-internacionales-descuento-en-un-pago-y-opciones-en-cuotas-ho-p-2.html",
+  "https://promociones-aereas.com.ar/2026/12/hasta-off-para-hoteles-gran-palladium-punta-cana-descuento-en-un-pago-ho-p.html",
   "https://promociones-aereas.com.ar/2026/12/hermoso-estocolmo-suecia-con-equipaje-despachado-desde-buenos-aires-en-primavera-y-verano-de-alla-finnair-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/hermoso-multidestino-lisboa-madrid-desde-buenos-aires-con-carry-on-incluido-latam-air-europa-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/hermoso-multidestino-panama-aruba-desde-buenos-aires-carry-on-incluido-copa-airlines-md-p.html",
@@ -521,6 +520,7 @@
   "https://promociones-aereas.com.ar/2026/12/super-paquete-deluxe-a-samana-en-all-inclusive-por-persona-en-base-cuadruple-familiar-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/te-contamos-como-conseguir-tus-tickets-universal-studios-orlando-mas-baratos-encontralo-ac-p.html",
   "https://promociones-aereas.com.ar/2026/12/te-gustaria-festejar-el-ano-nuevo-en-europa-estos-son-los-mejores-vuelos-directos-a-madrid-iberia-rt-p.html",
+  "https://promociones-aereas.com.ar/2026/12/tour-completo-por-londres-en-espanol-con-entradas-a-la-torre-y-las-joyas-de-la-corona-paseo-en-barco-por-el-tamesis-ac-p.html",
   "https://promociones-aereas.com.ar/2026/12/tremenda-promo-navidena-asistencia-al-viajero-descuento-en-un-pago-menores-gratis-ac-p.html",
   "https://promociones-aereas.com.ar/2026/12/tremendos-a-buzios-vuelos-directos-y-hotel-con-desayuno-desde-buenos-aires-gol-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/tremendos-a-buzios-vuelos-directos-y-hotel-con-desayuno-desde-buenos-aires-latam-pa-p.html",
@@ -608,6 +608,6 @@
   "TUC-GIG|2027-04-29|2027-05-05": 343.0,
   "TUC-GIG|2027-04-19|2027-04-27": 362.0
  },
- "vueltas_sin_precio": 17,
+ "vueltas_sin_precio": 18,
  "falla_avisada": true
 }
