@@ -261,5 +261,19 @@
   "referencia": 280.0,
   "total_estimado": 190.0,
   "visto": "2026-12-23T09:19+00:00"
+ },
+ {
+  "tipo": "falla",
+  "detalle": "6 vueltas seguidas sin precios. Fallos: {'portada': 15}. portada: Google mostró la portada en vez de resultados",
+  "visto": "2026-12-23T10:05+00:00"
+ },
+ {
+  "tipo": "promo",
+  "titulo": "¡Dale que estalló el Verano! 😎 Hasta U$D 80 OFF para Vuelos a Brasil 🍋‍🟩",
+  "precio": 80.0,
+  "link": "https://promociones-aereas.com.ar/2026/12/dale-que-estallo-el-verano-off-para-vuelos-a-brasil-latam-rt-p.html",
+  "referencia": 280.0,
+  "total_estimado": 190.0,
+  "visto": "2026-12-23T10:05+00:00"
  }
 ]
