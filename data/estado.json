@@ -1,5 +1,5 @@
 {
- "cursor": 8754,
+ "cursor": 8766,
  "nacionales": {
   "TUC-AEP|2027-02-17|2027-02-25": 119.0,
   "TUC-AEP|2027-02-09|2027-02-19": 140.0,
@@ -303,8 +303,6 @@
   "clave": "TUC-GIG|2027-04-19|2027-04-27"
  },
  "promos_vistas": [
-  "https://promociones-aereas.com.ar/2026/12/florianopolis-desde-aeroparque-vuelos-directos-jetsmart-rt-p.html",
-  "https://promociones-aereas.com.ar/2026/12/florianopolis-en-verano-2027-vuelos-directos-desde-buenos-aires-jetsmart-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/florianopolis-en-verano-vuelos-directos-con-carry-on-desde-aeroparque-en-3-cuotas-aerolineas-argentinas-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/florianopolis-te-espera-paquetes-vuelos-directos-y-hotel-desde-buenos-aires-jetsmart-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/gana-con-la-ubicacion-hoteles-en-madrid-con-opciones-en-cuotas-ho-p.html",
@@ -503,8 +501,10 @@
   "https://promociones-aereas.com.ar/2026/12/que-vuelos-a-lisboa-desde-cordoba-latam-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/radisson-aruba-tiene-habitaciones-amplias-y-muy-buena-ubicacion-en-palm-beach-ho-p.html",
   "https://promociones-aereas.com.ar/2026/12/regalate-un-viaje-vuelos-a-miami-con-equipaje-despachado-desde-buenos-aires-avianca-rt-p.html",
+  "https://promociones-aereas.com.ar/2026/12/regalito-navideno-paquetes-a-maragogi-vuelos-y-hotel-con-desayuno-desde-buenos-aires-gol-jetsmart-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/regalo-de-navidad-asistencia-al-viajero-descuento-en-un-pago-menores-gratis-av-p.html",
   "https://promociones-aereas.com.ar/2026/12/relax-en-punta-cana-vuelos-directos-desde-buenos-aires-arajet-rt-p.html",
+  "https://promociones-aereas.com.ar/2026/12/relax-y-naturaleza-en-florianopolis-vuelos-directos-con-carry-on-desde-buenos-aires-gol-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/reveillon-de-copacabana-vuelos-directos-a-rio-de-janeiro-para-pasar-ano-nuevo-jetsmart-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/rio-de-janeiro-en-semana-santa-vuelos-directos-con-carry-on-para-disfrutar-el-finde-xxl-desde-aeroparque-aerolineas-argentinas-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/rio-de-janeiro-hoteles-con-excelente-tarifa-por-noche-para-dos-personas-ho-p-2.html",
@@ -608,6 +608,6 @@
   "TUC-GIG|2027-04-29|2027-05-05": 343.0,
   "TUC-GIG|2027-04-19|2027-04-27": 362.0
  },
- "vueltas_sin_precio": 10,
+ "vueltas_sin_precio": 11,
  "falla_avisada": true
 }
