@@ -1,5 +1,5 @@
 {
- "cursor": 8838,
+ "cursor": 8850,
  "nacionales": {
   "TUC-AEP|2027-02-17|2027-02-25": 119.0,
   "TUC-AEP|2027-02-09|2027-02-19": 140.0,
@@ -303,7 +303,6 @@
   "clave": "TUC-GIG|2027-04-19|2027-04-27"
  },
  "promos_vistas": [
-  "https://promociones-aereas.com.ar/2026/12/grand-palladium-imbassai-all-inclusive-off-descuento-en-un-pago-ho-p.html",
   "https://promociones-aereas.com.ar/2026/12/hasta-off-en-hoteles-internacionales-descuento-en-un-pago-y-opciones-en-cuotas-ho-p-2.html",
   "https://promociones-aereas.com.ar/2026/12/hasta-off-para-hoteles-gran-palladium-punta-cana-descuento-en-un-pago-ho-p.html",
   "https://promociones-aereas.com.ar/2026/12/hermoso-estocolmo-suecia-con-equipaje-despachado-desde-buenos-aires-en-primavera-y-verano-de-alla-finnair-rt-p.html",
@@ -517,6 +516,7 @@
   "https://promociones-aereas.com.ar/2026/12/sin-planes-para-el-verano-vuelos-directos-a-florianopolis-diciembre-enero-febrero-desde-buenos-aires-jetsmart-gol-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/sonado-paquetes-a-nueva-york-en-navidad-vuelos-y-hotel-en-manhattan-desde-buenos-aires-latam-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/super-paquete-deluxe-a-samana-en-all-inclusive-por-persona-en-base-cuadruple-familiar-pa-p.html",
+  "https://promociones-aereas.com.ar/2026/12/super-paquetes-a-rio-en-copabacana-leblon-barra-o-ipanema-desde-bs-as-por-persona-en-base-doble-gol-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/te-contamos-como-conseguir-tus-tickets-universal-studios-orlando-mas-baratos-encontralo-ac-p.html",
   "https://promociones-aereas.com.ar/2026/12/te-gustaria-festejar-el-ano-nuevo-en-europa-estos-son-los-mejores-vuelos-directos-a-madrid-iberia-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/tour-completo-por-londres-en-espanol-con-entradas-a-la-torre-y-las-joyas-de-la-corona-paseo-en-barco-por-el-tamesis-ac-p.html",
@@ -608,6 +608,6 @@
   "TUC-GIG|2027-04-29|2027-05-05": 343.0,
   "TUC-GIG|2027-04-19|2027-04-27": 362.0
  },
- "vueltas_sin_precio": 0,
+ "vueltas_sin_precio": 1,
  "falla_avisada": false
 }
