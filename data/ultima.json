@@ -1,14 +1,31 @@
 {
- "hora": "2026-12-24T18:25+00:00",
+ "hora": "2026-12-24T19:10+00:00",
  "intentadas": 15,
- "con_precio": 0,
+ "con_precio": 1,
  "aviso": false,
  "fallos": {
-  "portada": 15
+  "portada": 13,
+  "sin_resultados_timeout": 1
  },
  "diagnostico": "portada: Google mostró la portada en vez de resultados",
  "objetivo": 400.0,
- "observaciones": 3760,
+ "observaciones": 3761,
  "aprendizaje": 0,
- "resultados": []
+ "resultados": [
+  {
+   "origen": "EZE",
+   "destino": "BPS",
+   "hub": "EZE",
+   "ida": "2027-02-16",
+   "vuelta": "2027-02-25",
+   "precio": 1174.0,
+   "nacional": 132.0,
+   "nacional_estimado": false,
+   "total": 1306.0,
+   "moneda": "$",
+   "aerolinea": "LATAM",
+   "escalas": 1,
+   "nivel": "high"
+  }
+ ]
 }
