@@ -1,5 +1,5 @@
 {
- "cursor": 8790,
+ "cursor": 8802,
  "nacionales": {
   "TUC-AEP|2027-02-17|2027-02-25": 119.0,
   "TUC-AEP|2027-02-09|2027-02-19": 140.0,
@@ -303,7 +303,6 @@
   "clave": "TUC-GIG|2027-04-19|2027-04-27"
  },
  "promos_vistas": [
-  "https://promociones-aereas.com.ar/2026/12/gana-con-la-ubicacion-hoteles-en-madrid-con-opciones-en-cuotas-ho-p.html",
   "https://promociones-aereas.com.ar/2026/12/ganga-para-madrid-en-tempora-alta-de-alla-vuelos-desde-bs-as-gol-air-china-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/grand-palladium-imbassai-all-inclusive-off-descuento-en-un-pago-ho-p.html",
   "https://promociones-aereas.com.ar/2026/12/hasta-off-en-hoteles-internacionales-descuento-en-un-pago-y-opciones-en-cuotas-ho-p-2.html",
@@ -338,6 +337,7 @@
   "https://promociones-aereas.com.ar/2026/12/hoteles-en-buzios-por-noche-para-dos-personas-opciones-en-verano-y-en-cuotas-ho-p.html",
   "https://promociones-aereas.com.ar/2026/12/hoteles-en-cabo-frio-por-noche-para-dos-personas-opciones-en-verano-y-en-cuotas-ho-p.html",
   "https://promociones-aereas.com.ar/2026/12/hoteles-en-cancun-tiene-off-y-cuotas-ho-p.html",
+  "https://promociones-aereas.com.ar/2026/12/hoteles-en-copacabana-rio-con-desayuno-y-otras-opciones-en-cuotas-ho-p-2.html",
   "https://promociones-aereas.com.ar/2026/12/hoteles-en-copacabana-rio-con-desayuno-y-otras-opciones-en-cuotas-ho-p.html",
   "https://promociones-aereas.com.ar/2026/12/hoteles-en-copacabana-rio-de-janeiro-con-desayuno-y-opciones-en-cuotas-ho-p-6.html",
   "https://promociones-aereas.com.ar/2026/12/hoteles-en-gramado-y-canela-para-navidad-con-excelente-tarifa-por-noche-para-dos-personas-ho-p.html",
@@ -608,6 +608,6 @@
   "TUC-GIG|2027-04-29|2027-05-05": 343.0,
   "TUC-GIG|2027-04-19|2027-04-27": 362.0
  },
- "vueltas_sin_precio": 13,
+ "vueltas_sin_precio": 14,
  "falla_avisada": true
 }
