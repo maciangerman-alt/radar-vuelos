@@ -1,5 +1,5 @@
 {
- "cursor": 8742,
+ "cursor": 8754,
  "nacionales": {
   "TUC-AEP|2027-02-17|2027-02-25": 119.0,
   "TUC-AEP|2027-02-09|2027-02-19": 140.0,
@@ -303,7 +303,6 @@
   "clave": "TUC-GIG|2027-04-19|2027-04-27"
  },
  "promos_vistas": [
-  "https://promociones-aereas.com.ar/2026/12/finde-xxl-de-marzo-vuelos-directos-a-florianopolis-desde-buenos-aires-jetsmart-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/florianopolis-desde-aeroparque-vuelos-directos-jetsmart-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/florianopolis-en-verano-2027-vuelos-directos-desde-buenos-aires-jetsmart-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/florianopolis-en-verano-vuelos-directos-con-carry-on-desde-aeroparque-en-3-cuotas-aerolineas-argentinas-rt-p.html",
@@ -445,6 +444,7 @@
   "https://promociones-aereas.com.ar/2026/12/off-para-vuelos-por-sudamerica-aerolineas-argentinas-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/organizadores-de-viaje-mochilas-y-valijas-los-articulos-que-necesitas-para-tu-proximo-viaje-m.html",
   "https://promociones-aereas.com.ar/2026/12/pa-que-ta-zo-isla-de-samana-rep-dominicana-en-all-inclusive-con-vuelo-directo-desde-bs-as-por-persona-en-base-doble-arajet-pa-p.html",
+  "https://promociones-aereas.com.ar/2026/12/papa-noel-asistencia-al-viajero-compra-hoy-y-tenes-tu-asistencia-para-todo-el-ano-av-p.html",
   "https://promociones-aereas.com.ar/2026/12/paquetazos-a-buzios-desde-bs-as-por-persona-en-base-doble-gol-jetsmart.html",
   "https://promociones-aereas.com.ar/2026/12/paquetazos-a-buzios-vuelos-directos-con-carry-on-y-hotel-con-desayuno-por-persona-en-base-doble-desde-buenos-aires-aerolineas-argentinas-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/paquetazos-a-buzios-vuelos-directos-y-alojamiento-desde-buenos-aires-pagalo-en-cuotas-gol-pa-p.html",
@@ -608,6 +608,6 @@
   "TUC-GIG|2027-04-29|2027-05-05": 343.0,
   "TUC-GIG|2027-04-19|2027-04-27": 362.0
  },
- "vueltas_sin_precio": 9,
+ "vueltas_sin_precio": 10,
  "falla_avisada": true
 }
