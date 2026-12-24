@@ -1,10 +1,11 @@
 {
- "hora": "2026-12-24T01:53+00:00",
+ "hora": "2026-12-24T02:38+00:00",
  "intentadas": 15,
  "con_precio": 0,
  "aviso": false,
  "fallos": {
-  "portada": 15
+  "portada": 14,
+  "sin_resultados_timeout": 1
  },
  "diagnostico": "portada: Google mostró la portada en vez de resultados",
  "objetivo": 400.0,
