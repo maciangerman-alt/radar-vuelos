@@ -1,5 +1,5 @@
 {
- "cursor": 8778,
+ "cursor": 8790,
  "nacionales": {
   "TUC-AEP|2027-02-17|2027-02-25": 119.0,
   "TUC-AEP|2027-02-09|2027-02-19": 140.0,
@@ -303,8 +303,6 @@
   "clave": "TUC-GIG|2027-04-19|2027-04-27"
  },
  "promos_vistas": [
-  "https://promociones-aereas.com.ar/2026/12/florianopolis-en-verano-vuelos-directos-con-carry-on-desde-aeroparque-en-3-cuotas-aerolineas-argentinas-rt-p.html",
-  "https://promociones-aereas.com.ar/2026/12/florianopolis-te-espera-paquetes-vuelos-directos-y-hotel-desde-buenos-aires-jetsmart-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/gana-con-la-ubicacion-hoteles-en-madrid-con-opciones-en-cuotas-ho-p.html",
   "https://promociones-aereas.com.ar/2026/12/ganga-para-madrid-en-tempora-alta-de-alla-vuelos-desde-bs-as-gol-air-china-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/grand-palladium-imbassai-all-inclusive-off-descuento-en-un-pago-ho-p.html",
@@ -436,6 +434,7 @@
   "https://promociones-aereas.com.ar/2026/12/navidad-en-gramado-y-canela-vuelos-a-porto-alegre-desde-buenos-aires-latam-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/navidad-en-nueva-york-hoteles-por-noche-para-dos-personas-ho-p.html",
   "https://promociones-aereas.com.ar/2026/12/navidad-en-nueva-york-vuelos-con-carry-on-desde-buenos-aires-copa-airlines-rt-p.html",
+  "https://promociones-aereas.com.ar/2026/12/navidad-magica-vuelos-a-orlando-con-carry-on-y-en-cuotas-desde-buenos-aires-copa-airlines-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/no-lo-podes-creer-solo-con-conseguis-tu-asistencia-al-viajero-por-todo-un-ano-con-cuotas-sin-interes-av-p.html",
   "https://promociones-aereas.com.ar/2026/12/nordeste-brasilero-paquetes-a-isla-de-boipeba-vuelos-y-hotel-con-desayuno-desde-buenos-aires-latam-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/nueva-york-sin-escalas-vuelos-directos-con-carry-on-desde-buenos-aires-y-opciones-en-cuotas-delta-rt-p.html",
@@ -560,6 +559,7 @@
   "https://promociones-aereas.com.ar/2026/12/vivi-el-carnaval-de-rio-vuelos-directos-desde-buenos-aires-latam-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/vivi-holbox-vuelos-directos-a-cancun-con-carry-on-y-cuotas-desde-buenos-aires-aerolineas-argentinas-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/vola-a-bali-indonesia-desde-san-pablo-con-equipajes-despachados-turkish-airlines-rt-p.html",
+  "https://promociones-aereas.com.ar/2026/12/vola-a-portugal-con-equipaje-despachado-lisboa-desde-buenos-aires-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/vola-a-toronto-desde-buenos-aires-american-arilines-avianca-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/vuelos-a-aruba-directos-carry-on-hasta-en-6-cuotas-aerolineas-argentinas-copa-airlines-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/vuelos-a-brasil-para-este-verano-las-mejores-tarifas-en-cuotas-gol-jetsmart-latam-rt-p.html",
@@ -608,6 +608,6 @@
   "TUC-GIG|2027-04-29|2027-05-05": 343.0,
   "TUC-GIG|2027-04-19|2027-04-27": 362.0
  },
- "vueltas_sin_precio": 12,
+ "vueltas_sin_precio": 13,
  "falla_avisada": true
 }
