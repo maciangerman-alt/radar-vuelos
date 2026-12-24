@@ -1,14 +1,46 @@
 {
- "hora": "2026-12-23T23:37+00:00",
+ "hora": "2026-12-24T00:22+00:00",
  "intentadas": 15,
- "con_precio": 0,
+ "con_precio": 2,
  "aviso": false,
  "fallos": {
-  "portada": 15
+  "sin_resultados_timeout": 4,
+  "portada": 9
  },
- "diagnostico": "portada: Google mostró la portada en vez de resultados",
+ "diagnostico": "sin_resultados_timeout: Buenos Aires to Florianópolis | Google Flights",
  "objetivo": 400.0,
- "observaciones": 3757,
+ "observaciones": 3759,
  "aprendizaje": 0,
- "resultados": []
+ "resultados": [
+  {
+   "origen": "EZE",
+   "destino": "FLN",
+   "hub": "EZE",
+   "ida": "2027-02-16",
+   "vuelta": "2027-02-22",
+   "precio": 341.0,
+   "nacional": 132.0,
+   "nacional_estimado": false,
+   "total": 473.0,
+   "moneda": "$",
+   "aerolinea": "JetSMART",
+   "escalas": 0,
+   "nivel": "typical"
+  },
+  {
+   "origen": "EZE",
+   "destino": "REC",
+   "hub": "EZE",
+   "ida": "2027-01-27",
+   "vuelta": "2027-02-04",
+   "precio": 934.0,
+   "nacional": 159.0,
+   "nacional_estimado": false,
+   "total": 1093.0,
+   "moneda": "$",
+   "aerolinea": "LATAM",
+   "escalas": 1,
+   "nivel": "high"
+  }
+ ]
 }
