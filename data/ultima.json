@@ -1,31 +1,14 @@
 {
- "hora": "2026-12-24T06:23+00:00",
+ "hora": "2026-12-24T07:08+00:00",
  "intentadas": 15,
- "con_precio": 1,
+ "con_precio": 0,
  "aviso": false,
  "fallos": {
-  "sin_resultados_timeout": 2,
-  "portada": 12
+  "portada": 15
  },
- "diagnostico": "sin_resultados_timeout: San Miguel de Tucumán to Rio de Janeiro | Google Flights",
+ "diagnostico": "portada: Google mostró la portada en vez de resultados",
  "objetivo": 400.0,
  "observaciones": 3760,
  "aprendizaje": 0,
- "resultados": [
-  {
-   "origen": "EZE",
-   "destino": "FLN",
-   "hub": "EZE",
-   "ida": "2027-02-26",
-   "vuelta": "2027-03-05",
-   "precio": 323.0,
-   "nacional": 105.0,
-   "nacional_estimado": false,
-   "total": 428.0,
-   "moneda": "$",
-   "aerolinea": "JetSMART",
-   "escalas": 0,
-   "nivel": "typical"
-  }
- ]
+ "resultados": []
 }
