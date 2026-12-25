@@ -1,5 +1,5 @@
 {
- "hora": "2026-12-25T19:59+00:00",
+ "hora": "2026-12-25T20:44+00:00",
  "intentadas": 15,
  "con_precio": 1,
  "aviso": false,
@@ -8,23 +8,23 @@
  },
  "diagnostico": "portada: Google mostró la portada en vez de resultados",
  "objetivo": 400.0,
- "observaciones": 3773,
+ "observaciones": 3774,
  "aprendizaje": 0,
  "resultados": [
   {
    "origen": "EZE",
-   "destino": "FLN",
+   "destino": "FOR",
    "hub": "EZE",
-   "ida": "2027-02-26",
-   "vuelta": "2027-03-05",
-   "precio": 323.0,
-   "nacional": 105.0,
+   "ida": "2027-01-11",
+   "vuelta": "2027-01-19",
+   "precio": 926.0,
+   "nacional": 239.0,
    "nacional_estimado": false,
-   "total": 428.0,
+   "total": 1165.0,
    "moneda": "$",
-   "aerolinea": "JetSMART",
-   "escalas": 0,
-   "nivel": "typical"
+   "aerolinea": "Turkish Airlines and LATAM",
+   "escalas": 1,
+   "nivel": "high"
   }
  ]
 }
