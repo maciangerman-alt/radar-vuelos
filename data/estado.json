@@ -1,5 +1,5 @@
 {
- "cursor": 9162,
+ "cursor": 9174,
  "nacionales": {
   "TUC-AEP|2027-02-17|2027-02-25": 119.0,
   "TUC-AEP|2027-02-09|2027-02-19": 140.0,
@@ -303,8 +303,6 @@
   "clave": "TUC-GIG|2027-04-19|2027-04-27"
  },
  "promos_vistas": [
-  "https://promociones-aereas.com.ar/2026/12/hasta-off-para-hoteles-gran-palladium-punta-cana-descuento-en-un-pago-ho-p.html",
-  "https://promociones-aereas.com.ar/2026/12/hermoso-estocolmo-suecia-con-equipaje-despachado-desde-buenos-aires-en-primavera-y-verano-de-alla-finnair-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/hermoso-multidestino-lisboa-madrid-desde-buenos-aires-con-carry-on-incluido-latam-air-europa-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/hermoso-multidestino-panama-aruba-desde-buenos-aires-carry-on-incluido-copa-airlines-md-p.html",
   "https://promociones-aereas.com.ar/2026/12/hermoso-paquetes-a-bayahibe-hotel-all-inclusive-vuelos-directos-desde-buenos-aires-arajet-pa-p-2.html",
@@ -337,6 +335,7 @@
   "https://promociones-aereas.com.ar/2026/12/hoteles-en-copacabana-rio-con-desayuno-y-otras-opciones-en-cuotas-ho-p-2.html",
   "https://promociones-aereas.com.ar/2026/12/hoteles-en-copacabana-rio-con-desayuno-y-otras-opciones-en-cuotas-ho-p.html",
   "https://promociones-aereas.com.ar/2026/12/hoteles-en-copacabana-rio-de-janeiro-con-desayuno-y-opciones-en-cuotas-ho-p-6.html",
+  "https://promociones-aereas.com.ar/2026/12/hoteles-en-fortaleza-de-descuento-para-de-cadena-beach-park-con-el-cupon-ho-p.html",
   "https://promociones-aereas.com.ar/2026/12/hoteles-en-gramado-y-canela-para-navidad-con-excelente-tarifa-por-noche-para-dos-personas-ho-p.html",
   "https://promociones-aereas.com.ar/2026/12/hoteles-en-iguazu-tienen-off-descuento-o-cuotas-ho-p.html",
   "https://promociones-aereas.com.ar/2026/12/hoteles-en-mar-del-plata-en-cuotas-sin-interes-con-desayuno-por-noche-para-dos-personas-ho-p-2.html",
@@ -401,6 +400,7 @@
   "https://promociones-aereas.com.ar/2026/12/madrid-londres-desde-buenos-aires-latam-iberia-ryanair-md-p-md-p.html",
   "https://promociones-aereas.com.ar/2026/12/madrid-roma-desde-buenos-aires-con-carry-on-tramos-directos-md-p.html",
   "https://promociones-aereas.com.ar/2026/12/mar-del-plata-all-inclusive-descuento-en-la-tarifa-y-te-contamos-todo-aca-ho-p.html",
+  "https://promociones-aereas.com.ar/2026/12/maragogi-o-porto-de-galinhas-vuelos-a-recife-en-verano-con-carry-on-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/maragogi-te-espera-paquetes-vuelos-y-hotel-con-desayuno-desde-buenos-aires-latam-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/maragogi-te-espera-paquetes-vuelos-y-hotel-con-desayuno-media-pension-o-con-all-inclusive-elegi-la-opcion-que-mas-te-guste-latam-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/maragogi-te-espera-paquetes-vuelos-y-hotel-con-desayuno-por-persona-en-base-doble-desde-buenos-aires-gol-jetsmart-pa-p.html",
@@ -608,6 +608,6 @@
   "TUC-GIG|2027-04-29|2027-05-05": 343.0,
   "TUC-GIG|2027-04-19|2027-04-27": 362.0
  },
- "vueltas_sin_precio": 5,
- "falla_avisada": false
+ "vueltas_sin_precio": 6,
+ "falla_avisada": true
 }
