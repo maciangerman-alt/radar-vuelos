@@ -1,30 +1,14 @@
 {
- "hora": "2026-12-25T20:44+00:00",
+ "hora": "2026-12-25T21:29+00:00",
  "intentadas": 15,
- "con_precio": 1,
+ "con_precio": 0,
  "aviso": false,
  "fallos": {
-  "portada": 14
+  "portada": 15
  },
  "diagnostico": "portada: Google mostró la portada en vez de resultados",
  "objetivo": 400.0,
  "observaciones": 3774,
  "aprendizaje": 0,
- "resultados": [
-  {
-   "origen": "EZE",
-   "destino": "FOR",
-   "hub": "EZE",
-   "ida": "2027-01-11",
-   "vuelta": "2027-01-19",
-   "precio": 926.0,
-   "nacional": 239.0,
-   "nacional_estimado": false,
-   "total": 1165.0,
-   "moneda": "$",
-   "aerolinea": "Turkish Airlines and LATAM",
-   "escalas": 1,
-   "nivel": "high"
-  }
- ]
+ "resultados": []
 }
