@@ -60206,5 +60206,21 @@
   "nacional_estimado": false,
   "total": 571.0,
   "visto": "2026-12-24T23:40+00:00"
+ },
+ {
+  "origen": "EZE",
+  "destino": "NAT",
+  "hub": "EZE",
+  "ida": "2027-04-25",
+  "vuelta": "2027-05-01",
+  "precio": 559.0,
+  "moneda": "$",
+  "aerolinea": "LATAM",
+  "escalas": 1,
+  "nivel": "typical",
+  "nacional": 113.0,
+  "nacional_estimado": false,
+  "total": 672.0,
+  "visto": "2026-12-25T05:41+00:00"
  }
 ]
