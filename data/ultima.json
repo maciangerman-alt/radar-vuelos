@@ -1,91 +1,14 @@
 {
- "hora": "2026-12-25T09:27+00:00",
+ "hora": "2026-12-25T10:12+00:00",
  "intentadas": 15,
- "con_precio": 5,
+ "con_precio": 0,
  "aviso": false,
  "fallos": {
-  "portada": 1,
-  "sin_resultados_timeout": 9
+  "portada": 15
  },
  "diagnostico": "portada: Google mostró la portada en vez de resultados",
  "objetivo": 400.0,
  "observaciones": 3771,
  "aprendizaje": 0,
- "resultados": [
-  {
-   "origen": "EZE",
-   "destino": "FLN",
-   "hub": "EZE",
-   "ida": "2027-02-26",
-   "vuelta": "2027-03-05",
-   "precio": 323.0,
-   "nacional": 105.0,
-   "nacional_estimado": false,
-   "total": 428.0,
-   "moneda": "$",
-   "aerolinea": "JetSMART",
-   "escalas": 0,
-   "nivel": "typical"
-  },
-  {
-   "origen": "TUC",
-   "destino": "GIG",
-   "hub": null,
-   "ida": "2027-04-19",
-   "vuelta": "2027-04-27",
-   "precio": 488.0,
-   "nacional": 0.0,
-   "nacional_estimado": false,
-   "total": 488.0,
-   "moneda": "$",
-   "aerolinea": "JetSMART",
-   "escalas": 1,
-   "nivel": "typical"
-  },
-  {
-   "origen": "EZE",
-   "destino": "NAT",
-   "hub": "EZE",
-   "ida": "2027-02-24",
-   "vuelta": "2027-03-06",
-   "precio": 651.0,
-   "nacional": 105.0,
-   "nacional_estimado": false,
-   "total": 756.0,
-   "moneda": "$",
-   "aerolinea": "LATAM",
-   "escalas": 1,
-   "nivel": "typical"
-  },
-  {
-   "origen": "TUC",
-   "destino": "GIG",
-   "hub": null,
-   "ida": "2027-01-21",
-   "vuelta": "2027-01-28",
-   "precio": 823.0,
-   "nacional": 0.0,
-   "nacional_estimado": false,
-   "total": 823.0,
-   "moneda": "$",
-   "aerolinea": "JetSMART",
-   "escalas": 1,
-   "nivel": "typical"
-  },
-  {
-   "origen": "EZE",
-   "destino": "BPS",
-   "hub": "EZE",
-   "ida": "2027-01-27",
-   "vuelta": "2027-02-04",
-   "precio": 869.0,
-   "nacional": 159.0,
-   "nacional_estimado": false,
-   "total": 1028.0,
-   "moneda": "$",
-   "aerolinea": "LATAM",
-   "escalas": 1,
-   "nivel": "high"
-  }
- ]
+ "resultados": []
 }
