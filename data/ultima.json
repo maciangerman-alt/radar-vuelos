@@ -1,31 +1,15 @@
 {
- "hora": "2026-12-25T11:42+00:00",
+ "hora": "2026-12-25T12:27+00:00",
  "intentadas": 15,
- "con_precio": 1,
+ "con_precio": 0,
  "aviso": false,
  "fallos": {
-  "sin_resultados_timeout": 2,
-  "portada": 12
+  "portada": 14,
+  "sin_resultados_timeout": 1
  },
- "diagnostico": "sin_resultados_timeout: Buenos Aires to Florianópolis | Google Flights",
+ "diagnostico": "portada: Google mostró la portada en vez de resultados",
  "objetivo": 400.0,
  "observaciones": 3772,
  "aprendizaje": 0,
- "resultados": [
-  {
-   "origen": "TUC",
-   "destino": "GIG",
-   "hub": null,
-   "ida": "2027-03-04",
-   "vuelta": "2027-03-10",
-   "precio": 468.0,
-   "nacional": 0.0,
-   "nacional_estimado": false,
-   "total": 468.0,
-   "moneda": "$",
-   "aerolinea": "JetSMART",
-   "escalas": 1,
-   "nivel": "typical"
-  }
- ]
+ "resultados": []
 }
