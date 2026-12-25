@@ -1,5 +1,5 @@
 {
- "cursor": 8970,
+ "cursor": 8982,
  "nacionales": {
   "TUC-AEP|2027-02-17|2027-02-25": 119.0,
   "TUC-AEP|2027-02-09|2027-02-19": 140.0,
@@ -608,6 +608,6 @@
   "TUC-GIG|2027-04-29|2027-05-05": 343.0,
   "TUC-GIG|2027-04-19|2027-04-27": 362.0
  },
- "vueltas_sin_precio": 5,
- "falla_avisada": false
+ "vueltas_sin_precio": 6,
+ "falla_avisada": true
 }
