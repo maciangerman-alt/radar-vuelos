@@ -1,5 +1,5 @@
 {
- "cursor": 9186,
+ "cursor": 9198,
  "nacionales": {
   "TUC-AEP|2027-02-17|2027-02-25": 119.0,
   "TUC-AEP|2027-02-09|2027-02-19": 140.0,
@@ -303,8 +303,6 @@
   "clave": "TUC-GIG|2027-04-19|2027-04-27"
  },
  "promos_vistas": [
-  "https://promociones-aereas.com.ar/2026/12/hermoso-multidestino-lisboa-madrid-desde-buenos-aires-con-carry-on-incluido-latam-air-europa-rt-p.html",
-  "https://promociones-aereas.com.ar/2026/12/hermoso-multidestino-panama-aruba-desde-buenos-aires-carry-on-incluido-copa-airlines-md-p.html",
   "https://promociones-aereas.com.ar/2026/12/hermoso-paquetes-a-bayahibe-hotel-all-inclusive-vuelos-directos-desde-buenos-aires-arajet-pa-p-2.html",
   "https://promociones-aereas.com.ar/2026/12/hermoso-paquetes-a-bayahibe-hotel-all-inclusive-vuelos-directos-desde-buenos-aires-arajet-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/hermoso-paquetes-a-punta-cana-hotel-all-inclusive-y-vuelos-directos-por-persona-en-base-triple-arajet-pa-p.html",
@@ -449,6 +447,7 @@
   "https://promociones-aereas.com.ar/2026/12/paquetazos-a-tamandare-desde-bs-as-por-persona-en-base-doble-triple-o-cuadruple-jetsmart-gol-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/paquetazos-all-inclusive-a-playa-del-carmen-y-con-vuelo-directo-desde-bs-as-aerolineas-argentinas-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/paquete-all-inclusive-a-cancun-regaladisimo-en-zona-hotelera-vuelo-directo-carry-on-desde-bs-as-por-persona-en-base-doble-aeroline-pa-p.html",
+  "https://promociones-aereas.com.ar/2026/12/paquetes-a-arraial-do-cabo-por-persona-en-base-doble-tambien-en-base-single-triple-y-cuadruple-desde-bs-as-gol-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/paquetes-a-arraial-do-cabo-vuelos-directos-hotel-desde-buenos-aires-aerolineas-argentinas-jetsmart-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/paquetes-a-bayahibe-hotel-all-inclusive-vuelos-directos-arajet-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/paquetes-a-bayahibe-hotel-all-inclusive-vuelos-directos-por-persona-en-base-doble-pagalo-en-cuotas-arajet-pa-p.html",
@@ -511,6 +510,7 @@
   "https://promociones-aereas.com.ar/2026/12/roma-directo-desde-buenos-aires-con-carry-on-incluido-aerolineas-argentinas-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/sabes-que-podes-tener-asistencia-al-viajero-por-dia-para-tus-proximas-vacaciones-de-verano-av-p.html",
   "https://promociones-aereas.com.ar/2026/12/samana-bayahibe-o-punta-cana-los-mejores-paquetes-all-inclusive-en-verano-a-republica-dominicana-arajet-sky-pa-p.html",
+  "https://promociones-aereas.com.ar/2026/12/siguen-los-paquetes-a-praia-da-pipa-desde-bs-as-por-persona-en-base-doble-tambien-en-base-single-triple-y-cuadruple-gol-jetsmart.html",
   "https://promociones-aereas.com.ar/2026/12/sin-excusas-vuelos-a-barcelona-en-primavera-con-carry-on-y-hasta-en-seis-cuotas-klm-air-france-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/sin-planes-para-el-verano-vuelos-directos-a-florianopolis-diciembre-enero-febrero-desde-buenos-aires-jetsmart-gol-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/sonado-paquetes-a-nueva-york-en-navidad-vuelos-y-hotel-en-manhattan-desde-buenos-aires-latam-pa-p.html",
@@ -608,6 +608,6 @@
   "TUC-GIG|2027-04-29|2027-05-05": 343.0,
   "TUC-GIG|2027-04-19|2027-04-27": 362.0
  },
- "vueltas_sin_precio": 7,
+ "vueltas_sin_precio": 8,
  "falla_avisada": true
 }
