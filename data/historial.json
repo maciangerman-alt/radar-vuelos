@@ -60446,5 +60446,21 @@
   "nacional_estimado": false,
   "total": 1206.0,
   "visto": "2026-12-26T12:31+00:00"
+ },
+ {
+  "origen": "AEP",
+  "destino": "NVT",
+  "hub": "AEP",
+  "ida": "2027-04-01",
+  "vuelta": "2027-04-09",
+  "precio": 402.0,
+  "moneda": "$",
+  "aerolinea": "Gol",
+  "escalas": 1,
+  "nivel": "typical",
+  "nacional": 119.0,
+  "nacional_estimado": false,
+  "total": 521.0,
+  "visto": "2026-12-26T20:46+00:00"
  }
 ]
