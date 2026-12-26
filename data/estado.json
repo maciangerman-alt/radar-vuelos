@@ -1,5 +1,5 @@
 {
- "cursor": 9510,
+ "cursor": 9522,
  "nacionales": {
   "TUC-AEP|2027-02-17|2027-02-25": 119.0,
   "TUC-AEP|2027-02-09|2027-02-19": 140.0,
@@ -303,8 +303,6 @@
   "clave": "TUC-GIG|2027-04-19|2027-04-27"
  },
  "promos_vistas": [
-  "https://promociones-aereas.com.ar/2026/12/hermoso-paquetes-a-bayahibe-hotel-all-inclusive-vuelos-directos-desde-buenos-aires-arajet-pa-p-2.html",
-  "https://promociones-aereas.com.ar/2026/12/hermoso-paquetes-a-bayahibe-hotel-all-inclusive-vuelos-directos-desde-buenos-aires-arajet-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/hermoso-paquetes-a-punta-cana-hotel-all-inclusive-y-vuelos-directos-por-persona-en-base-triple-arajet-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/hermoso-paquetes-a-punta-cana-hotel-all-inclusive-y-vuelos-directos-por-persona-en-base-triple-tambien-en-base-doble-y-single-arajet-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/hermoso-vola-directo-a-miami-con-equipaje-despachado-en-ambos-tramos-delta-rt-p.html",
@@ -539,6 +537,7 @@
   "https://promociones-aereas.com.ar/2026/12/vacaciones-en-el-caribe-vuelos-a-cartagena-desde-buenos-aires-latam-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/vacaciones-en-florianopolis-vuelos-directos-desde-aeroparque-hasta-en-cuotas-jetsmart-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/vacaciones-en-rio-vuelos-directos-con-carry-on-desde-aeroparque-en-lindas-fechas-gol-rt-p.html",
+  "https://promociones-aereas.com.ar/2026/12/vacaciones-familiares-con-esta-asistencia-al-viajero-los-adultos-tienen-off-y-los-menores-son-gratis-av-p.html",
   "https://promociones-aereas.com.ar/2026/12/veranito-no-te-olvides-de-llevarte-esto-a-la-playa-m.html",
   "https://promociones-aereas.com.ar/2026/12/verano-en-arraial-do-cabo-paquetes-vuelos-directos-alojamiento-desde-buenos-aires-gol-jetsmart-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/verano-en-florianopolis-vuelos-directos-desde-buenos-aires-opciones-en-cuotas-jetsmart-rt-p.html",
@@ -587,6 +586,7 @@
   "https://promociones-aereas.com.ar/2026/12/vuelos-directos-a-florianopolis-en-enero-desde-buenos-aires-jetsmart-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/vuelos-directos-a-florianopolis-en-verano-desde-buenos-aires-latam-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/vuelos-directos-a-maceio-para-visitar-las-playas-mas-lindas-de-alagoas-jetsmart-rt-p.html",
+  "https://promociones-aereas.com.ar/2026/12/vuelos-directos-a-madrid-desde-buenos-aires-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/vuelos-directos-a-miami-desde-buenos-aires-con-carry-on-incluido-aerolineas-argentinas-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/vuelos-directos-a-natal-desde-aeroparque-ideal-para-conocer-pipa-y-maracajau-jetsmart-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/vuelos-directos-a-natal-desde-aeroparque-para-visitar-pipa-y-playas-del-nordeste-brasileno-jetsmart-rt-p.html",
@@ -608,6 +608,6 @@
   "TUC-GIG|2027-04-29|2027-05-05": 343.0,
   "TUC-GIG|2027-04-19|2027-04-27": 362.0
  },
- "vueltas_sin_precio": 1,
+ "vueltas_sin_precio": 2,
  "falla_avisada": false
 }
