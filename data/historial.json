@@ -60462,5 +60462,21 @@
   "nacional_estimado": false,
   "total": 521.0,
   "visto": "2026-12-26T20:46+00:00"
+ },
+ {
+  "origen": "EZE",
+  "destino": "REC",
+  "hub": "EZE",
+  "ida": "2027-01-11",
+  "vuelta": "2027-01-20",
+  "precio": 976.0,
+  "moneda": "$",
+  "aerolinea": "Turkish Airlines and LATAM",
+  "escalas": 1,
+  "nivel": "high",
+  "nacional": 242.0,
+  "nacional_estimado": false,
+  "total": 1218.0,
+  "visto": "2026-12-26T23:47+00:00"
  }
 ]
