@@ -60510,5 +60510,37 @@
   "nacional_estimado": false,
   "total": 1048.0,
   "visto": "2026-12-27T05:48+00:00"
+ },
+ {
+  "origen": "EZE",
+  "destino": "GIG",
+  "hub": "EZE",
+  "ida": "2027-04-01",
+  "vuelta": "2027-04-07",
+  "precio": 390.0,
+  "moneda": "$",
+  "aerolinea": "JetSMART",
+  "escalas": 0,
+  "nivel": "high",
+  "nacional": 119.0,
+  "nacional_estimado": false,
+  "total": 509.0,
+  "visto": "2026-12-27T10:19+00:00"
+ },
+ {
+  "origen": "EZE",
+  "destino": "REC",
+  "hub": "EZE",
+  "ida": "2027-02-10",
+  "vuelta": "2027-02-19",
+  "precio": 858.0,
+  "moneda": "$",
+  "aerolinea": "Emirates and Azul",
+  "escalas": 1,
+  "nivel": "high",
+  "nacional": 140.0,
+  "nacional_estimado": false,
+  "total": 998.0,
+  "visto": "2026-12-27T10:19+00:00"
  }
 ]
