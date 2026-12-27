@@ -1,5 +1,5 @@
 {
- "cursor": 9978,
+ "cursor": 9990,
  "nacionales": {
   "TUC-AEP|2027-02-17|2027-02-25": 119.0,
   "TUC-AEP|2027-02-09|2027-02-19": 140.0,
@@ -303,7 +303,6 @@
   "clave": "TUC-GIG|2027-04-19|2027-04-27"
  },
  "promos_vistas": [
-  "https://promociones-aereas.com.ar/2026/12/hermoso-paquetes-a-punta-cana-hotel-all-inclusive-y-vuelos-directos-por-persona-en-base-triple-tambien-en-base-doble-y-single-arajet-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/hermoso-vola-directo-a-miami-con-equipaje-despachado-en-ambos-tramos-delta-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/hermoso-vuelos-a-cartagena-con-carry-on-desde-buenos-aires-cuotas-copa-airlines-aerolineas-argentinas-jetsmart-latam-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/hermosos-paquetes-a-angra-dos-reis-vuelos-directos-hotel-desde-buenos-aires-gol-pa-p.html",
@@ -483,6 +482,7 @@
   "https://promociones-aereas.com.ar/2026/12/planeando-las-vacaciones-de-verano-te-contamos-cuales-son-los-articulos-de-playa-imperdibles-m.html",
   "https://promociones-aereas.com.ar/2026/12/playa-y-relax-en-aruba-vuelos-con-carry-on-desde-aeroparque-latam-copa-airlines-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/pleno-verano-en-pernambuco-vuelos-a-recife-con-carry-on-desde-aeroparque-latam-rt-p.html",
+  "https://promociones-aereas.com.ar/2026/12/porto-seguro-a-precio-increible-vuelos-directos-con-carry-on-desde-buenos-aires-aerolineas-argentinas-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/praia-da-pipa-te-espera-paquetes-vuelos-directos-alojamiento-por-persona-en-base-doble-desde-buenos-aires-gol-jetsmart-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/preciazo-a-rio-de-janeiro-vuelos-directos-con-carry-on-desde-aeroparque-gol-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/primavera-o-verano-en-valencia-vuelos-desde-buenos-aires-klm-rt-p.html",
@@ -608,6 +608,6 @@
   "TUC-GIG|2027-04-29|2027-05-05": 343.0,
   "TUC-GIG|2027-04-19|2027-04-27": 362.0
  },
- "vueltas_sin_precio": 3,
+ "vueltas_sin_precio": 4,
  "falla_avisada": false
 }
