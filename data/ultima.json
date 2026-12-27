@@ -1,31 +1,15 @@
 {
- "hora": "2026-12-26T23:47+00:00",
+ "hora": "2026-12-27T00:32+00:00",
  "intentadas": 15,
- "con_precio": 1,
+ "con_precio": 0,
  "aviso": false,
  "fallos": {
-  "sin_resultados_timeout": 7,
-  "portada": 7
+  "portada": 14,
+  "sin_resultados_timeout": 1
  },
- "diagnostico": "sin_resultados_timeout: Buenos Aires to Florianópolis | Google Flights",
+ "diagnostico": "portada: Google mostró la portada en vez de resultados",
  "objetivo": 400.0,
  "observaciones": 3780,
  "aprendizaje": 0,
- "resultados": [
-  {
-   "origen": "EZE",
-   "destino": "REC",
-   "hub": "EZE",
-   "ida": "2027-01-11",
-   "vuelta": "2027-01-20",
-   "precio": 976.0,
-   "nacional": 242.0,
-   "nacional_estimado": false,
-   "total": 1218.0,
-   "moneda": "$",
-   "aerolinea": "Turkish Airlines and LATAM",
-   "escalas": 1,
-   "nivel": "high"
-  }
- ]
+ "resultados": []
 }
