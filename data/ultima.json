@@ -1,45 +1,15 @@
 {
- "hora": "2026-12-27T05:48+00:00",
+ "hora": "2026-12-27T06:33+00:00",
  "intentadas": 15,
- "con_precio": 2,
+ "con_precio": 0,
  "aviso": false,
  "fallos": {
-  "portada": 13
+  "portada": 13,
+  "sin_resultados_timeout": 2
  },
  "diagnostico": "portada: Google mostró la portada en vez de resultados",
  "objetivo": 400.0,
  "observaciones": 3782,
  "aprendizaje": 0,
- "resultados": [
-  {
-   "origen": "EZE",
-   "destino": "POA",
-   "hub": "EZE",
-   "ida": "2027-02-24",
-   "vuelta": "2027-03-04",
-   "precio": 393.0,
-   "nacional": 105.0,
-   "nacional_estimado": false,
-   "total": 498.0,
-   "moneda": "$",
-   "aerolinea": "LATAM",
-   "escalas": 1,
-   "nivel": "typical"
-  },
-  {
-   "origen": "EZE",
-   "destino": "REC",
-   "hub": "EZE",
-   "ida": "2027-01-31",
-   "vuelta": "2027-02-07",
-   "precio": 941.0,
-   "nacional": 107.0,
-   "nacional_estimado": false,
-   "total": 1048.0,
-   "moneda": "$",
-   "aerolinea": "LATAM",
-   "escalas": 2,
-   "nivel": "high"
-  }
- ]
+ "resultados": []
 }
