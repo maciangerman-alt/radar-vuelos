@@ -60638,5 +60638,21 @@
   "nacional_estimado": false,
   "total": 1503.0,
   "visto": "2026-12-27T21:35+00:00"
+ },
+ {
+  "origen": "AEP",
+  "destino": "REC",
+  "hub": "AEP",
+  "ida": "2027-04-19",
+  "vuelta": "2027-04-25",
+  "precio": 400.0,
+  "moneda": "$",
+  "aerolinea": "Gol",
+  "escalas": 1,
+  "nivel": "typical",
+  "nacional": 113.0,
+  "nacional_estimado": false,
+  "total": 513.0,
+  "visto": "2026-12-27T22:20+00:00"
  }
 ]
