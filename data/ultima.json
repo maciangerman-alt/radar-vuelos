@@ -1,15 +1,61 @@
 {
- "hora": "2026-12-27T20:50+00:00",
+ "hora": "2026-12-27T21:35+00:00",
  "intentadas": 15,
- "con_precio": 0,
+ "con_precio": 3,
  "aviso": false,
  "fallos": {
-  "portada": 14,
-  "sin_resultados_timeout": 1
+  "sin_resultados_timeout": 6,
+  "portada": 6
  },
- "diagnostico": "portada: Google mostró la portada en vez de resultados",
+ "diagnostico": "sin_resultados_timeout: Buenos Aires to Florianópolis | Google Flights",
  "objetivo": 400.0,
- "observaciones": 3787,
+ "observaciones": 3790,
  "aprendizaje": 0,
- "resultados": []
+ "resultados": [
+  {
+   "origen": "AEP",
+   "destino": "NAT",
+   "hub": "AEP",
+   "ida": "2027-04-09",
+   "vuelta": "2027-04-19",
+   "precio": 525.0,
+   "nacional": 102.0,
+   "nacional_estimado": false,
+   "total": 627.0,
+   "moneda": "$",
+   "aerolinea": "JetSMART",
+   "escalas": 0,
+   "nivel": "typical"
+  },
+  {
+   "origen": "AEP",
+   "destino": "GIG",
+   "hub": "AEP",
+   "ida": "2027-03-20",
+   "vuelta": "2027-03-26",
+   "precio": 547.0,
+   "nacional": 152.0,
+   "nacional_estimado": false,
+   "total": 699.0,
+   "moneda": "$",
+   "aerolinea": "LATAM",
+   "escalas": 1,
+   "nivel": "high"
+  },
+  {
+   "origen": "AEP",
+   "destino": "IGU",
+   "hub": "AEP",
+   "ida": "2027-01-05",
+   "vuelta": "2027-01-14",
+   "precio": 1036.0,
+   "nacional": 467.0,
+   "nacional_estimado": false,
+   "total": 1503.0,
+   "moneda": "$",
+   "aerolinea": "LATAM",
+   "escalas": 1,
+   "nivel": "high"
+  }
+ ]
 }
