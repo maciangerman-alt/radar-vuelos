@@ -1,5 +1,5 @@
 {
- "cursor": 10338,
+ "cursor": 10350,
  "nacionales": {
   "TUC-AEP|2027-02-17|2027-02-25": 119.0,
   "TUC-AEP|2027-02-09|2027-02-19": 140.0,
@@ -303,7 +303,6 @@
   "clave": "TUC-GIG|2027-04-19|2027-04-27"
  },
  "promos_vistas": [
-  "https://promociones-aereas.com.ar/2026/12/hoteles-all-inclusive-en-maragogi-en-hasta-cuotas-y-tarifa-flexible-para-completar-los-vuelos-a-recife-ho-p.html",
   "https://promociones-aereas.com.ar/2026/12/hoteles-baratos-en-miami-por-noche-para-dos-personas-ho-p-2.html",
   "https://promociones-aereas.com.ar/2026/12/hoteles-con-media-pension-en-porto-de-galinhas-por-noche-para-dos-personas-en-cuotas-ho-p.html",
   "https://promociones-aereas.com.ar/2026/12/hoteles-con-media-pension-en-porto-de-galinhas-por-noche-para-dos-personas-y-en-cuotas-ho-p.html",
@@ -423,6 +422,7 @@
   "https://promociones-aereas.com.ar/2026/12/off-para-all-inclusive-oasis-en-destinos-de-mexico-con-el-cupon-ho-p.html",
   "https://promociones-aereas.com.ar/2026/12/off-para-vuelos-por-sudamerica-aerolineas-argentinas-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/organizadores-de-viaje-mochilas-y-valijas-los-articulos-que-necesitas-para-tu-proximo-viaje-m.html",
+  "https://promociones-aereas.com.ar/2026/12/organizadores-de-viaje-y-comodidas-para-tus-proximos-viajes-m.html",
   "https://promociones-aereas.com.ar/2026/12/pa-que-ta-zo-isla-de-samana-rep-dominicana-en-all-inclusive-con-vuelo-directo-desde-bs-as-por-persona-en-base-doble-arajet-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/papa-noel-asistencia-al-viajero-compra-hoy-y-tenes-tu-asistencia-para-todo-el-ano-av-p.html",
   "https://promociones-aereas.com.ar/2026/12/paquetazos-a-buzios-desde-bs-as-por-persona-en-base-doble-gol-jetsmart.html",
@@ -608,6 +608,6 @@
   "TUC-GIG|2027-04-29|2027-05-05": 343.0,
   "TUC-GIG|2027-04-19|2027-04-27": 362.0
  },
- "vueltas_sin_precio": 6,
+ "vueltas_sin_precio": 7,
  "falla_avisada": true
 }
