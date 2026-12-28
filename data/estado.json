@@ -1,5 +1,5 @@
 {
- "cursor": 10350,
+ "cursor": 10362,
  "nacionales": {
   "TUC-AEP|2027-02-17|2027-02-25": 119.0,
   "TUC-AEP|2027-02-09|2027-02-19": 140.0,
@@ -303,8 +303,6 @@
   "clave": "TUC-GIG|2027-04-19|2027-04-27"
  },
  "promos_vistas": [
-  "https://promociones-aereas.com.ar/2026/12/hoteles-baratos-en-miami-por-noche-para-dos-personas-ho-p-2.html",
-  "https://promociones-aereas.com.ar/2026/12/hoteles-con-media-pension-en-porto-de-galinhas-por-noche-para-dos-personas-en-cuotas-ho-p.html",
   "https://promociones-aereas.com.ar/2026/12/hoteles-con-media-pension-en-porto-de-galinhas-por-noche-para-dos-personas-y-en-cuotas-ho-p.html",
   "https://promociones-aereas.com.ar/2026/12/hoteles-en-barra-de-tijuca-rio-con-opciones-en-cuotas-ho-p.html",
   "https://promociones-aereas.com.ar/2026/12/hoteles-en-barra-de-tijuca-rio-en-cuotas-ho-p.html",
@@ -420,6 +418,7 @@
   "https://promociones-aereas.com.ar/2026/12/nordeste-brasilero-paquetes-a-isla-de-boipeba-vuelos-y-hotel-con-desayuno-desde-buenos-aires-latam-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/nueva-york-sin-escalas-vuelos-directos-con-carry-on-desde-buenos-aires-y-opciones-en-cuotas-delta-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/off-para-all-inclusive-oasis-en-destinos-de-mexico-con-el-cupon-ho-p.html",
+  "https://promociones-aereas.com.ar/2026/12/off-para-vuelos-al-caribe-y-miami-aerolineas-argentinas-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/off-para-vuelos-por-sudamerica-aerolineas-argentinas-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/organizadores-de-viaje-mochilas-y-valijas-los-articulos-que-necesitas-para-tu-proximo-viaje-m.html",
   "https://promociones-aereas.com.ar/2026/12/organizadores-de-viaje-y-comodidas-para-tus-proximos-viajes-m.html",
@@ -457,6 +456,7 @@
   "https://promociones-aereas.com.ar/2026/12/paquetes-a-punta-cana-hotel-all-inclusive-y-vuelos-directos-por-persona-en-base-doble-arajet-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/paquetes-a-recife-vuelos-y-hotel-con-desayuno-desde-buenos-aires-latam-pa-p-2.html",
   "https://promociones-aereas.com.ar/2026/12/paquetes-a-recife-vuelos-y-hotel-con-desayuno-desde-buenos-aires-latam-pa-p.html",
+  "https://promociones-aereas.com.ar/2026/12/paquetes-a-tamandare-vuelos-directos-y-alojamiento-desde-buenos-aires-jetsmart-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/paquetes-rio-de-janeiro-vuelos-directos-y-alojamiento-copacabana-desde-buenos-aires-gol-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/paquetes-rio-de-janeiro-vuelos-directos-y-hotel-con-desayuno-en-buena-ubicacion-por-persona-en-base-doble-desde-buenos-aires-jetsmart-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/para-aprovechar-vuelos-a-estocolmo-en-epoca-de-midsummer-con-equipaje-en-bodega-american-airlines-rt-p.html",
@@ -608,6 +608,6 @@
   "TUC-GIG|2027-04-29|2027-05-05": 343.0,
   "TUC-GIG|2027-04-19|2027-04-27": 362.0
  },
- "vueltas_sin_precio": 7,
+ "vueltas_sin_precio": 8,
  "falla_avisada": true
 }
