@@ -1,5 +1,5 @@
 {
- "cursor": 10314,
+ "cursor": 10326,
  "nacionales": {
   "TUC-AEP|2027-02-17|2027-02-25": 119.0,
   "TUC-AEP|2027-02-09|2027-02-19": 140.0,
@@ -303,7 +303,6 @@
   "clave": "TUC-GIG|2027-04-19|2027-04-27"
  },
  "promos_vistas": [
-  "https://promociones-aereas.com.ar/2026/12/hoteles-all-inclusive-en-brasil-y-las-tarifas-mas-baratas-que-hay-en-natal-maceio-o-porto-de-galinhas-ho-p.html",
   "https://promociones-aereas.com.ar/2026/12/hoteles-all-inclusive-en-maragogi-en-cuotas-ho-p.html",
   "https://promociones-aereas.com.ar/2026/12/hoteles-all-inclusive-en-maragogi-en-hasta-cuotas-y-tarifa-flexible-para-completar-los-vuelos-a-recife-ho-p.html",
   "https://promociones-aereas.com.ar/2026/12/hoteles-baratos-en-miami-por-noche-para-dos-personas-ho-p-2.html",
@@ -544,6 +543,7 @@
   "https://promociones-aereas.com.ar/2026/12/verano-en-ubatuba-o-guaruja-vuelos-directos-a-san-pablo-con-full-equipaje-desde-bs-as-ho-p.html",
   "https://promociones-aereas.com.ar/2026/12/viaja-a-cartagena-paquetes-vuelos-y-hotel-con-desayuno-desde-buenos-aires-jetsmart-pa-p-2.html",
   "https://promociones-aereas.com.ar/2026/12/viaja-a-florianopolis-paquetes-vuelos-directos-y-hotel-desde-buenos-aires-jetsmart-pa-p.html",
+  "https://promociones-aereas.com.ar/2026/12/viaja-a-natal-paquetes-vuelos-directos-y-hotel-en-ponta-negra-desde-buenos-aires-gol-jetsmart-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/viaja-a-porto-de-galinhas-paquetes-hotel-con-media-pension-vuelos-directos-desde-buenos-aires-por-persona-en-base-triple-jetsmart-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/viaja-a-porto-seguro-en-el-finde-largo-de-pascua-paquetes-vuelo-directo-y-hotel-con-desayuno-desde-buenos-aires-jetsmart-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/viaje-a-maragogi-vuelos-directos-a-recife-con-carry-on-desde-buenos-aires-gol-jetsmart-rt-p.html",
@@ -608,6 +608,6 @@
   "TUC-GIG|2027-04-29|2027-05-05": 343.0,
   "TUC-GIG|2027-04-19|2027-04-27": 362.0
  },
- "vueltas_sin_precio": 4,
+ "vueltas_sin_precio": 5,
  "falla_avisada": false
 }
