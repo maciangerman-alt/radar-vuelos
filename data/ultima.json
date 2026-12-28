@@ -1,12 +1,12 @@
 {
- "hora": "2026-12-28T23:11+00:00",
+ "hora": "2026-12-28T23:56+00:00",
  "intentadas": 15,
  "con_precio": 0,
  "aviso": false,
  "fallos": {
   "captcha": 15
  },
- "diagnostico": "captcha: https://www.google.com/sorry/index?continue=https://www.google.com/travel/flights/search%3Ftfs%3DGhoSCjIwMjctMDItMjZqBRIDRVpFcgUSA0ZMThoaEgoyMDI3LTAzLTA1agUSA0ZMTnIFEgNFWkVCAQFIAZgBAQ%3D%3D%26tfu%3DEgYIABAAGAA%26hl%3Den%26curr%3DUSD&hl=en&q=EgQDKp10GIbZy9kGIjAOzb4d8U8DYPpJBRCSEbk7xrBO37UGUn",
+ "diagnostico": "captcha: https://www.google.com/sorry/index?continue=https://www.google.com/travel/flights/search%3Ftfs%3DGhoSCjIwMjctMDItMjZqBRIDRVpFcgUSA0ZMThoaEgoyMDI3LTAzLTA1agUSA0ZMTnIFEgNFWkVCAQFIAZgBAQ%3D%3D%26tfu%3DEgYIABAAGAA%26hl%3Den%26curr%3DUSD&hl=en&q=EgQDKp10GJPuy9kGIjC6p4qL-8cSIJXYkR2qk1IhA3OMpRUJRo",
  "objetivo": 400.0,
  "observaciones": 3794,
  "aprendizaje": 0,
