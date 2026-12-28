@@ -1,5 +1,5 @@
 {
- "cursor": 10278,
+ "cursor": 10290,
  "nacionales": {
   "TUC-AEP|2027-02-17|2027-02-25": 119.0,
   "TUC-AEP|2027-02-09|2027-02-19": 140.0,
@@ -303,8 +303,6 @@
   "clave": "TUC-GIG|2027-04-19|2027-04-27"
  },
  "promos_vistas": [
-  "https://promociones-aereas.com.ar/2026/12/hotel-con-muy-buena-habitacion-y-ubicacion-en-aruba-palm-beach-por-noche-para-dos-ho-p.html",
-  "https://promociones-aereas.com.ar/2026/12/hotel-en-milan-por-noche-para-dos-personas-ho-p.html",
   "https://promociones-aereas.com.ar/2026/12/hotel-llao-llao-resort-golf-spa-en-bariloche-tiene-descuento-en-un-pago-con-desayuno-buffet-y-tarifa-flexible-ho-p-3.html",
   "https://promociones-aereas.com.ar/2026/12/hotel-mabu-thermas-grand-resort-foz-de-iguazu-por-noche-para-dos-ho-p.html",
   "https://promociones-aereas.com.ar/2026/12/hoteles-all-inclusive-en-aruba-con-descuento-y-cuotas-ho-p.html",
@@ -371,6 +369,7 @@
   "https://promociones-aereas.com.ar/2026/12/lindos-paquetes-a-arraial-do-cabo-vuelos-directos-alojamiento-desde-buenos-aires-gol-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/lindos-paquetes-a-gramado-y-canela-en-navidad-vuelos-alojamiento-desde-buenos-aires-latam-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/lindos-paquetes-a-natal-vuelos-directos-y-hotel-con-desayuno-desde-buenos-aires-jetsmart-pa-p.html",
+  "https://promociones-aereas.com.ar/2026/12/lindos-paquetes-rio-de-janeiro-vuelos-directos-y-hotel-con-desayuno-en-buena-ubicacion-desde-buenos-aires-gol-jetsmart-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/lisboa-madrid-desde-buenos-aires-con-carry-on-incluido-air-europa-latam-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/lisboa-madrid-desde-buenos-aires-con-carry-on-incluido-latam-air-europa-md-p.html",
   "https://promociones-aereas.com.ar/2026/12/locura-paquetes-a-aruba-vuelos-directos-con-carry-on-y-alojamiento-desde-buenos-aires-aerolineas-argentinas-pa-p.html",
@@ -386,6 +385,7 @@
   "https://promociones-aereas.com.ar/2026/12/madrid-desde-aeroparque-avianca-rt-p-2.html",
   "https://promociones-aereas.com.ar/2026/12/madrid-desde-aeroparque-avianca-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/madrid-desde-bs-as-con-carry-on-latam.html",
+  "https://promociones-aereas.com.ar/2026/12/madrid-desde-buenos-aires-opciones-en-verano-de-alla-avianca-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/madrid-directo-vuelos-desde-buenos-aires-iberia-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/madrid-londres-desde-buenos-aires-latam-iberia-ryanair-md-p-md-p.html",
   "https://promociones-aereas.com.ar/2026/12/madrid-roma-desde-buenos-aires-con-carry-on-tramos-directos-md-p.html",
@@ -608,6 +608,6 @@
   "TUC-GIG|2027-04-29|2027-05-05": 343.0,
   "TUC-GIG|2027-04-19|2027-04-27": 362.0
  },
- "vueltas_sin_precio": 1,
+ "vueltas_sin_precio": 2,
  "falla_avisada": false
 }
