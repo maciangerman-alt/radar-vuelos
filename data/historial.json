@@ -60654,5 +60654,21 @@
   "nacional_estimado": false,
   "total": 513.0,
   "visto": "2026-12-27T22:20+00:00"
+ },
+ {
+  "origen": "AEP",
+  "destino": "SSA",
+  "hub": "AEP",
+  "ida": "2027-03-12",
+  "vuelta": "2027-03-22",
+  "precio": 511.0,
+  "moneda": "$",
+  "aerolinea": "Gol",
+  "escalas": 1,
+  "nivel": "high",
+  "nacional": 165.0,
+  "nacional_estimado": false,
+  "total": 676.0,
+  "visto": "2026-12-28T02:07+00:00"
  }
 ]
