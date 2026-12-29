@@ -60782,5 +60782,37 @@
   "nacional_estimado": false,
   "total": 710.0,
   "visto": "2026-12-29T22:28+00:00"
+ },
+ {
+  "origen": "EZE",
+  "destino": "IGU",
+  "hub": "EZE",
+  "ida": "2027-03-28",
+  "vuelta": "2027-04-06",
+  "precio": 599.0,
+  "moneda": "$",
+  "aerolinea": "LATAM",
+  "escalas": 1,
+  "nivel": "high",
+  "nacional": 131.0,
+  "nacional_estimado": false,
+  "total": 730.0,
+  "visto": "2026-12-29T23:13+00:00"
+ },
+ {
+  "origen": "AEP",
+  "destino": "NVT",
+  "hub": "AEP",
+  "ida": "2027-04-27",
+  "vuelta": "2027-05-04",
+  "precio": 548.0,
+  "moneda": "$",
+  "aerolinea": "LATAM",
+  "escalas": 1,
+  "nivel": "high",
+  "nacional": 102.0,
+  "nacional_estimado": false,
+  "total": 650.0,
+  "visto": "2026-12-29T23:13+00:00"
  }
 ]
