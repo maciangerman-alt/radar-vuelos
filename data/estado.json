@@ -1,5 +1,5 @@
 {
- "cursor": 42,
+ "cursor": 54,
  "nacionales": {
   "TUC-AEP|2027-02-17|2027-02-25": 119.0,
   "TUC-AEP|2027-02-09|2027-02-19": 140.0,
@@ -303,9 +303,6 @@
   "clave": "TUC-GIG|2027-04-19|2027-04-27"
  },
  "promos_vistas": [
-  "https://promociones-aereas.com.ar/2026/12/hoteles-en-copacabana-rio-con-desayuno-y-otras-opciones-en-cuotas-ho-p.html",
-  "https://promociones-aereas.com.ar/2026/12/hoteles-en-copacabana-rio-de-janeiro-con-desayuno-y-opciones-en-cuotas-ho-p-6.html",
-  "https://promociones-aereas.com.ar/2026/12/hoteles-en-el-centro-de-mar-del-plata-en-cuotas-sin-interes-con-desayuno-por-noche-para-dos-personas-ho-p.html",
   "https://promociones-aereas.com.ar/2026/12/hoteles-en-fortaleza-de-descuento-para-de-cadena-beach-park-con-el-cupon-ho-p.html",
   "https://promociones-aereas.com.ar/2026/12/hoteles-en-gramado-y-canela-para-navidad-con-excelente-tarifa-por-noche-para-dos-personas-ho-p.html",
   "https://promociones-aereas.com.ar/2026/12/hoteles-en-iguazu-tienen-off-descuento-o-cuotas-ho-p.html",
@@ -494,6 +491,7 @@
   "https://promociones-aereas.com.ar/2026/12/relax-y-naturaleza-en-florianopolis-vuelos-directos-con-carry-on-desde-buenos-aires-gol-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/reveillon-de-copacabana-vuelos-directos-a-rio-de-janeiro-para-pasar-ano-nuevo-jetsmart-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/rio-de-janeiro-en-semana-santa-vuelos-directos-con-carry-on-para-disfrutar-el-finde-xxl-desde-aeroparque-aerolineas-argentinas-rt-p.html",
+  "https://promociones-aereas.com.ar/2026/12/rio-de-janeiro-hoteles-con-desayuno-y-opciones-en-verano-ho-p.html",
   "https://promociones-aereas.com.ar/2026/12/rio-de-janeiro-hoteles-con-excelente-tarifa-por-noche-para-dos-personas-ho-p-2.html",
   "https://promociones-aereas.com.ar/2026/12/rio-desde-cordoba-vuelos-directos-en-tres-cuotas-jetsmart-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/rio-en-verano-vuelos-directos-con-carry-on-desde-buenos-aires-aerolineas-argentinas-rt-p.html",
@@ -562,6 +560,7 @@
   "https://promociones-aereas.com.ar/2026/12/vuelos-a-aruba-directos-carry-on-hasta-en-6-cuotas-aerolineas-argentinas-copa-airlines-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/vuelos-a-brasil-para-este-verano-las-mejores-tarifas-en-cuotas-gol-jetsmart-latam-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/vuelos-a-cabo-frio-buzios-y-arraial-con-opciones-en-verano-desde-aeroparque-latam-rt-p.html",
+  "https://promociones-aereas.com.ar/2026/12/vuelos-a-curazao-desde-buenos-aires-con-carry-on-incluido-aerolineas-argentinas-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/vuelos-a-curazao-desde-buenos-aires-con-carry-on-incluido-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/vuelos-a-curazao-en-cuotas-con-carry-on-desde-buenos-aires-copa-airlines-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/vuelos-a-estocolmo-en-primavera-y-verano-europeos-con-equipaje-despachado-desde-buenos-aires-british-airways-finnair-rt-p.html",
@@ -601,6 +600,7 @@
   "https://promociones-aereas.com.ar/2026/12/vuelos-directos-a-san-pablo-con-carry-on-y-en-verano-cerca-de-guaruja-o-ubatuba-swiss-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/vuelos-directos-florianopolis-en-enero-y-con-opciones-en-cuotas-desde-bs-as-jetsmart-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/vuelos-en-primavera-y-verano-europeos-directos-a-madrid-desde-buenos-aires-aerolineas-argetinas-rt-p.html",
+  "https://promociones-aereas.com.ar/2026/12/vuelos-miami-en-la-mejor-epoca-con-carry-on-desde-buenos-aires-avianca-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/yendo-vuelos-a-orlando-con-carry-on-y-pago-en-tres-cuotas-desde-buenos-aires-copa-airlines-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/zarpado-vuelos-directos-a-miami-con-equipaje-despachado-y-con-opciones-en-cuotas-aerolineas-argentinas-rt-p.html"
  ],
@@ -608,6 +608,6 @@
   "TUC-GIG|2027-04-29|2027-05-05": 343.0,
   "TUC-GIG|2027-04-19|2027-04-27": 362.0
  },
- "vueltas_sin_precio": 8,
+ "vueltas_sin_precio": 9,
  "falla_avisada": true
 }
