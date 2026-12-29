@@ -60734,5 +60734,21 @@
   "nacional_estimado": false,
   "total": 577.0,
   "visto": "2026-12-29T19:28+00:00"
+ },
+ {
+  "origen": "AEP",
+  "destino": "BPS",
+  "hub": "AEP",
+  "ida": "2027-01-11",
+  "vuelta": "2027-01-18",
+  "precio": 752.0,
+  "moneda": "$",
+  "aerolinea": "Gol",
+  "escalas": 2,
+  "nivel": "typical",
+  "nacional": 213.0,
+  "nacional_estimado": false,
+  "total": 965.0,
+  "visto": "2026-12-29T20:13+00:00"
  }
 ]

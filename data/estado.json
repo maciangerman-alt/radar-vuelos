@@ -1,5 +1,5 @@
 {
- "cursor": 138,
+ "cursor": 150,
  "nacionales": {
   "TUC-AEP|2027-02-17|2027-02-25": 119.0,
   "TUC-AEP|2027-02-09|2027-02-19": 140.0,
@@ -303,7 +303,6 @@
   "clave": "TUC-GIG|2027-04-19|2027-04-27"
  },
  "promos_vistas": [
-  "https://promociones-aereas.com.ar/2026/12/hoteles-en-porto-de-galinhas-all-inclusive-o-media-pension-ho-p.html",
   "https://promociones-aereas.com.ar/2026/12/hoteles-en-recoleta-buenos-aires-con-descuento-en-un-pago-y-cuotas-ho-p.html",
   "https://promociones-aereas.com.ar/2026/12/hoteles-en-recoleta-buenos-aires-ho-p.html",
   "https://promociones-aereas.com.ar/2026/12/hoteles-en-recoleta-buenos-aires-tienen-y-en-cuotas-ho-p.html",
@@ -569,6 +568,7 @@
   "https://promociones-aereas.com.ar/2026/12/vuelos-a-madrid-desde-buenos-aires-avianca-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/vuelos-a-malaga-desde-buenos-aires-con-carry-air-france-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/vuelos-a-miami-desde-cordoba-con-carry-on-y-entre-tres-o-seis-en-cuotas-delta-rt-p.html",
+  "https://promociones-aereas.com.ar/2026/12/vuelos-a-nueva-york-carry-on-o-equipaje-despachado-avianca-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/vuelos-a-nueva-york-para-pasar-ano-nuevo-desde-buenos-aires-delta-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/vuelos-a-nueva-york-para-pasar-navidad-o-ano-nuevo-desde-buenos-aires-copa-airlines-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/vuelos-a-orlando-cn-carry-on-se-puede-pagar-en-hasta-en-cuotas-copa-airlines.html",
