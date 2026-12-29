@@ -1,31 +1,14 @@
 {
- "hora": "2026-12-29T20:13+00:00",
+ "hora": "2026-12-29T20:58+00:00",
  "intentadas": 15,
- "con_precio": 1,
+ "con_precio": 0,
  "aviso": false,
  "fallos": {
-  "portada": 12,
-  "sin_resultados_timeout": 2
+  "portada": 15
  },
  "diagnostico": "portada: Google mostró la portada en vez de resultados",
  "objetivo": 400.0,
  "observaciones": 3797,
  "aprendizaje": 0,
- "resultados": [
-  {
-   "origen": "AEP",
-   "destino": "BPS",
-   "hub": "AEP",
-   "ida": "2027-01-11",
-   "vuelta": "2027-01-18",
-   "precio": 752.0,
-   "nacional": 213.0,
-   "nacional_estimado": false,
-   "total": 965.0,
-   "moneda": "$",
-   "aerolinea": "Gol",
-   "escalas": 2,
-   "nivel": "typical"
-  }
- ]
+ "resultados": []
 }
