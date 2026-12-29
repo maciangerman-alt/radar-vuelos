@@ -1,12 +1,12 @@
 {
- "hora": "2026-12-29T00:41+00:00",
+ "hora": "2026-12-29T01:26+00:00",
  "intentadas": 15,
  "con_precio": 0,
  "aviso": false,
  "fallos": {
-  "captcha": 15
+  "portada": 15
  },
- "diagnostico": "captcha: https://www.google.com/sorry/index?continue=https://www.google.com/travel/flights/search%3Ftfs%3DGhoSCjIwMjctMDItMjZqBRIDRVpFcgUSA0ZMThoaEgoyMDI3LTAzLTA1agUSA0ZMTnIFEgNFWkVCAQFIAZgBAQ%3D%3D%26tfu%3DEgYIABAAGAA%26hl%3Den%26curr%3DUSD&hl=en&q=EgQDKp10GJ6DzNkGIjDeL8tfljl8jH5g6TIseuU77-GBL882g2",
+ "diagnostico": "portada: Google mostró la portada en vez de resultados",
  "objetivo": 400.0,
  "observaciones": 3794,
  "aprendizaje": 0,
