@@ -60702,5 +60702,21 @@
   "nacional_estimado": false,
   "total": 859.0,
   "visto": "2026-12-28T12:38+00:00"
+ },
+ {
+  "origen": "TUC",
+  "destino": "GIG",
+  "hub": null,
+  "ida": "2027-04-29",
+  "vuelta": "2027-05-05",
+  "precio": 450.0,
+  "moneda": "$",
+  "aerolinea": "JetSMART",
+  "escalas": 2,
+  "nivel": "typical",
+  "nacional": 0.0,
+  "nacional_estimado": false,
+  "total": 450.0,
+  "visto": "2026-12-29T07:26+00:00"
  }
 ]
