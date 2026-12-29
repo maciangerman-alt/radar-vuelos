@@ -1,5 +1,5 @@
 {
- "cursor": 90,
+ "cursor": 102,
  "nacionales": {
   "TUC-AEP|2027-02-17|2027-02-25": 119.0,
   "TUC-AEP|2027-02-09|2027-02-19": 140.0,
@@ -303,8 +303,6 @@
   "clave": "TUC-GIG|2027-04-19|2027-04-27"
  },
  "promos_vistas": [
-  "https://promociones-aereas.com.ar/2026/12/hoteles-en-mar-del-plata-en-cuotas-sin-interes-con-desayuno-por-noche-para-dos-personas-ho-p-2.html",
-  "https://promociones-aereas.com.ar/2026/12/hoteles-en-miami-con-estacionamiento-sin-cargo-por-noche-para-dos-personas-ho-p.html",
   "https://promociones-aereas.com.ar/2026/12/hoteles-en-miami-tienen-de-descuento-por-noche-para-dos-ho-p.html",
   "https://promociones-aereas.com.ar/2026/12/hoteles-en-natal-frente-a-la-playa-con-descuento-ho-p.html",
   "https://promociones-aereas.com.ar/2026/12/hoteles-en-nueva-york-con-excelente-ubicacion-en-manhattan-ho-p-2.html",
@@ -354,6 +352,7 @@
   "https://promociones-aereas.com.ar/2026/12/lisboa-madrid-desde-buenos-aires-con-carry-on-incluido-latam-air-europa-md-p.html",
   "https://promociones-aereas.com.ar/2026/12/locura-paquetes-a-aruba-vuelos-directos-con-carry-on-y-alojamiento-desde-buenos-aires-aerolineas-argentinas-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/locura-paquetes-a-natal-hotel-all-inclusive-y-vuelos-directos-por-persona-en-base-cuadruple-tambien-base-triple-y-doble-desde-buenos-aires-jetsmart-pa-p.html",
+  "https://promociones-aereas.com.ar/2026/12/locura-paquetes-a-punta-cana-hotel-all-inclusive-y-vuelos-directos-por-persona-en-base-cuadruple-desde-buenos-aires-arajet-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/locura-vuelos-a-brasil-con-descuento-ideal-para-aprovechar-en-verano-aerolineas-argentinas-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/locura-vuelos-directos-a-miami-con-carry-on-y-en-seis-o-tres-cuotas-aerolineas-argentinas-copa-airlines-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/los-all-inclusive-mas-baratos-de-punta-cana-con-opciones-en-cuotas-ho-p.html",
@@ -531,6 +530,7 @@
   "https://promociones-aereas.com.ar/2026/12/vacaciones-en-florianopolis-vuelos-directos-desde-aeroparque-hasta-en-cuotas-jetsmart-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/vacaciones-en-rio-vuelos-directos-con-carry-on-desde-aeroparque-en-lindas-fechas-gol-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/vacaciones-familiares-con-esta-asistencia-al-viajero-los-adultos-tienen-off-y-los-menores-son-gratis-av-p.html",
+  "https://promociones-aereas.com.ar/2026/12/vas-a-hacer-un-vuelo-largo-estos-productos-no-te-pueden-faltar-m.html",
   "https://promociones-aereas.com.ar/2026/12/veranito-en-florianopolis-paquetes-vuelos-directos-y-hotel-por-persona-en-base-doble-desde-buenos-aires-aerolineas-argentinas-jetsmart-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/veranito-no-te-olvides-de-llevarte-esto-a-la-playa-m.html",
   "https://promociones-aereas.com.ar/2026/12/verano-en-arraial-do-cabo-paquetes-vuelos-directos-alojamiento-desde-buenos-aires-gol-jetsmart-pa-p.html",
@@ -608,6 +608,6 @@
   "TUC-GIG|2027-04-29|2027-05-05": 343.0,
   "TUC-GIG|2027-04-19|2027-04-27": 362.0
  },
- "vueltas_sin_precio": 12,
+ "vueltas_sin_precio": 13,
  "falla_avisada": true
 }
