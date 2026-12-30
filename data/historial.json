@@ -60830,5 +60830,37 @@
   "nacional_estimado": false,
   "total": 820.0,
   "visto": "2026-12-30T00:44+00:00"
+ },
+ {
+  "origen": "TUC",
+  "destino": "GIG",
+  "hub": null,
+  "ida": "2027-04-19",
+  "vuelta": "2027-04-27",
+  "precio": 466.0,
+  "moneda": "$",
+  "aerolinea": "JetSMART",
+  "escalas": 1,
+  "nivel": "typical",
+  "nacional": 0.0,
+  "nacional_estimado": false,
+  "total": 466.0,
+  "visto": "2026-12-30T13:31+00:00"
+ },
+ {
+  "origen": "EZE",
+  "destino": "POA",
+  "hub": "EZE",
+  "ida": "2027-01-13",
+  "vuelta": "2027-01-20",
+  "precio": 496.0,
+  "moneda": "$",
+  "aerolinea": "Gol",
+  "escalas": 1,
+  "nivel": "typical",
+  "nacional": 267.0,
+  "nacional_estimado": false,
+  "total": 763.0,
+  "visto": "2026-12-30T13:31+00:00"
  }
 ]

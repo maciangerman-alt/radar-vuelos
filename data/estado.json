@@ -1,5 +1,5 @@
 {
- "cursor": 414,
+ "cursor": 426,
  "nacionales": {
   "TUC-AEP|2027-02-17|2027-02-25": 119.0,
   "TUC-AEP|2027-02-09|2027-02-19": 140.0,
@@ -303,10 +303,6 @@
   "clave": "TUC-GIG|2027-04-19|2027-04-27"
  },
  "promos_vistas": [
-  "https://promociones-aereas.com.ar/2026/12/hoteles-en-recoleta-buenos-aires-ho-p.html",
-  "https://promociones-aereas.com.ar/2026/12/hoteles-en-recoleta-buenos-aires-tienen-y-en-cuotas-ho-p.html",
-  "https://promociones-aereas.com.ar/2026/12/hoteles-en-roma-cuotas-o-super-recomendados-con-muy-buena-ubicacion-ho-p.html",
-  "https://promociones-aereas.com.ar/2026/12/hoteles-miami-con-estacionamiento-sin-cargo-por-noche-para-dos-personas-ho-p.html",
   "https://promociones-aereas.com.ar/2026/12/hoteles-muy-baratos-en-maceio-muy-bien-ubicados-ho-p.html",
   "https://promociones-aereas.com.ar/2026/12/hoteles-nickelodeon-en-riviera-maya-punta-cana-o-negril-aplicando-el-cupon-ho-p.html",
   "https://promociones-aereas.com.ar/2026/12/hoteles-riu-all-inclusive-en-punta-cana-con-off-por-noche-en-cuotas-y-tarifa-flexible-ho-p.html",
@@ -335,6 +331,7 @@
   "https://promociones-aereas.com.ar/2026/12/las-mejores-actividades-para-hacer-en-paris-con-descuentos-ac-p.html",
   "https://promociones-aereas.com.ar/2026/12/las-mejores-mochilas-virales-para-el-proximo-viaje-m.html",
   "https://promociones-aereas.com.ar/2026/12/las-mejores-valijas-y-sus-accesorios-fundamentales-son-estos-m.html",
+  "https://promociones-aereas.com.ar/2026/12/las-tarifas-mas-baratas-hoteles-all-inclusive-en-brasil-natal-maceio-o-porto-de-galinhas-ho-p.html",
   "https://promociones-aereas.com.ar/2026/12/las-valijas-que-necesitas-para-tu-proximo-viaje-m.html",
   "https://promociones-aereas.com.ar/2026/12/lindo-vuelos-a-los-angeles-con-carry-desde-buenos-aires-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/lindos-paquetes-a-arraial-do-cabo-vuelos-directos-alojamiento-desde-buenos-aires-gol-pa-p.html",
@@ -383,6 +380,7 @@
   "https://promociones-aereas.com.ar/2026/12/multi-europeo-lisboa-madrid-desde-buenos-aires-con-carry-on-air-europa-latam-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/muy-buen-eurotrip-vuelos-a-barcelona-con-regreso-desde-roma-con-carry-on-y-en-cuotas-air-france-md-p.html",
   "https://promociones-aereas.com.ar/2026/12/muy-buena-tarifa-a-madrid-desde-cordoba-avianca-rt-p.html",
+  "https://promociones-aereas.com.ar/2026/12/muy-buenas-tarifas-a-orlando-vuelos-desde-buenos-aires-y-con-carry-on-copa-airlines-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/muy-bueno-vuelos-a-lisboa-desde-aeroparque-y-en-verano-europeo-latam-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/muy-bueno-vuelos-a-madrid-con-carry-on-y-en-hasta-seis-cuotas-latam-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/muy-bueno-vuelos-directos-a-maceio-desde-buenos-aire-jetsmart-rt-p.html",
@@ -516,6 +514,7 @@
   "https://promociones-aereas.com.ar/2026/12/tremendos-paquetes-a-arraial-do-cabo-vuelos-directos-y-hotel-con-desayuno-desde-buenos-aires-gol-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/tremendos-paquetes-a-maragogi-vuelos-directos-y-hotel-con-desayuno-desde-buenos-aires-jetsmart-l-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/tremendos-paquetes-a-paraty-vuelos-directos-y-hotel-con-desayuno-desde-buenos-aires-gol-pa-p.html",
+  "https://promociones-aereas.com.ar/2026/12/tremendos-paquetes-a-porto-de-galinhas-vuelos-y-hotel-con-desayuno-desde-buenos-aires-jetsmart-latam-pa-p-2.html",
   "https://promociones-aereas.com.ar/2026/12/tremendos-vuelos-a-isla-de-san-andres-desde-bs-as-el-caribe-colombiano-te-espera-latam-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/tremendos-vuelos-a-natal-con-carry-on-ideal-para-recorrer-praia-da-pipa-y-el-nordeste-brasileno-latam-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/tremendos-vuelos-a-washington-desde-bs-as-delta-airlines-rt-p.html",
@@ -557,6 +556,7 @@
   "https://promociones-aereas.com.ar/2026/12/vola-a-portugal-con-equipaje-despachado-lisboa-desde-buenos-aires-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/vola-a-toronto-desde-buenos-aires-american-arilines-avianca-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/vuelos-a-aruba-directos-carry-on-hasta-en-6-cuotas-aerolineas-argentinas-copa-airlines-rt-p.html",
+  "https://promociones-aereas.com.ar/2026/12/vuelos-a-barcelona-temporada-alta-travel-services-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/vuelos-a-brasil-para-este-verano-las-mejores-tarifas-en-cuotas-gol-jetsmart-latam-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/vuelos-a-cabo-frio-buzios-y-arraial-con-opciones-en-verano-desde-aeroparque-latam-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/vuelos-a-curazao-desde-buenos-aires-con-carry-on-incluido-aerolineas-argentinas-rt-p.html",
@@ -608,6 +608,6 @@
   "TUC-GIG|2027-04-29|2027-05-05": 343.0,
   "TUC-GIG|2027-04-19|2027-04-27": 362.0
  },
- "vueltas_sin_precio": 16,
- "falla_avisada": true
+ "vueltas_sin_precio": 0,
+ "falla_avisada": false
 }
