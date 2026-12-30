@@ -60862,5 +60862,21 @@
   "nacional_estimado": false,
   "total": 763.0,
   "visto": "2026-12-30T13:31+00:00"
+ },
+ {
+  "origen": "EZE",
+  "destino": "BPS",
+  "hub": "EZE",
+  "ida": "2027-03-24",
+  "vuelta": "2027-03-31",
+  "precio": 899.0,
+  "moneda": "$",
+  "aerolinea": "LATAM",
+  "escalas": 1,
+  "nivel": "high",
+  "nacional": 201.0,
+  "nacional_estimado": false,
+  "total": 1100.0,
+  "visto": "2026-12-30T19:31+00:00"
  }
 ]
