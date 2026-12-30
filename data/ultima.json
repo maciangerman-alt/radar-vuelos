@@ -1,13 +1,13 @@
 {
- "hora": "2026-12-30T10:31+00:00",
+ "hora": "2026-12-30T11:16+00:00",
  "intentadas": 15,
  "con_precio": 0,
  "aviso": false,
  "fallos": {
-  "portada": 11,
-  "sin_resultados_timeout": 4
+  "sin_resultados_timeout": 1,
+  "portada": 14
  },
- "diagnostico": "portada: Google mostró la portada en vez de resultados",
+ "diagnostico": "sin_resultados_timeout: Buenos Aires to Florianópolis | Google Flights",
  "objetivo": 400.0,
  "observaciones": 3802,
  "aprendizaje": 0,
