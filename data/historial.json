@@ -60814,5 +60814,21 @@
   "nacional_estimado": false,
   "total": 650.0,
   "visto": "2026-12-29T23:13+00:00"
+ },
+ {
+  "origen": "AEP",
+  "destino": "MCZ",
+  "hub": "AEP",
+  "ida": "2027-03-08",
+  "vuelta": "2027-03-14",
+  "precio": 691.0,
+  "moneda": "$",
+  "aerolinea": "Gol",
+  "escalas": 1,
+  "nivel": "high",
+  "nacional": 129.0,
+  "nacional_estimado": false,
+  "total": 820.0,
+  "visto": "2026-12-30T00:44+00:00"
  }
 ]
