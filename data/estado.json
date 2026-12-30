@@ -1,5 +1,5 @@
 {
- "cursor": 402,
+ "cursor": 414,
  "nacionales": {
   "TUC-AEP|2027-02-17|2027-02-25": 119.0,
   "TUC-AEP|2027-02-09|2027-02-19": 140.0,
@@ -303,7 +303,6 @@
   "clave": "TUC-GIG|2027-04-19|2027-04-27"
  },
  "promos_vistas": [
-  "https://promociones-aereas.com.ar/2026/12/hoteles-en-recoleta-buenos-aires-con-descuento-en-un-pago-y-cuotas-ho-p.html",
   "https://promociones-aereas.com.ar/2026/12/hoteles-en-recoleta-buenos-aires-ho-p.html",
   "https://promociones-aereas.com.ar/2026/12/hoteles-en-recoleta-buenos-aires-tienen-y-en-cuotas-ho-p.html",
   "https://promociones-aereas.com.ar/2026/12/hoteles-en-roma-cuotas-o-super-recomendados-con-muy-buena-ubicacion-ho-p.html",
@@ -469,6 +468,7 @@
   "https://promociones-aereas.com.ar/2026/12/posadas-en-arraial-y-cabo-frio-muy-baratas-por-noche-con-desayuno-hay-opciones-en-cuotas-ho-p.html",
   "https://promociones-aereas.com.ar/2026/12/praia-da-pipa-te-espera-paquetes-vuelos-directos-alojamiento-por-persona-en-base-doble-desde-buenos-aires-gol-jetsmart-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/preciazo-a-rio-de-janeiro-vuelos-directos-con-carry-on-desde-aeroparque-gol-rt-p.html",
+  "https://promociones-aereas.com.ar/2026/12/preciazo-vuelos-a-aruba-con-carry-on-desde-buenos-aires-copa-airlines-aerolineas-argentinas-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/primavera-o-verano-en-valencia-vuelos-desde-buenos-aires-klm-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/primavera-y-verano-europeos-los-mejores-vuelos-desde-buenos-aires-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/promo-de-ano-nuevo-asistencia-al-viajero-gratis-para-menores-av-p.html",
@@ -608,6 +608,6 @@
   "TUC-GIG|2027-04-29|2027-05-05": 343.0,
   "TUC-GIG|2027-04-19|2027-04-27": 362.0
  },
- "vueltas_sin_precio": 15,
+ "vueltas_sin_precio": 16,
  "falla_avisada": true
 }
