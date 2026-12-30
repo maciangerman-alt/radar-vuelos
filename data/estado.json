@@ -1,5 +1,5 @@
 {
- "cursor": 462,
+ "cursor": 474,
  "nacionales": {
   "TUC-AEP|2027-02-17|2027-02-25": 119.0,
   "TUC-AEP|2027-02-09|2027-02-19": 140.0,
@@ -303,8 +303,6 @@
   "clave": "TUC-GIG|2027-04-19|2027-04-27"
  },
  "promos_vistas": [
-  "https://promociones-aereas.com.ar/2026/12/imperdible-este-multidestino-estambul-roma-en-primavera-de-alla-desde-buenos-aires-air-europa-md-p.html",
-  "https://promociones-aereas.com.ar/2026/12/imperdible-las-entradas-a-universal-studios-orlando-se-consiguen-ac-p.html",
   "https://promociones-aereas.com.ar/2026/12/imperdible-paquetes-a-cozumel-hotel-all-inclusive-y-vuelos-directos-desde-buenos-aires-aerolineas-argentinas-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/imperdibles-paquetes-a-arraial-do-cabo-vuelos-directos-alojamiento-desde-buenos-aires-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/imperdibles-paquetes-a-curazao-vuelos-alojamiento-desde-buenos-aires-aerolineas-argentinas-pa-p.html",
@@ -445,6 +443,7 @@
   "https://promociones-aereas.com.ar/2026/12/paquetes-rio-de-janeiro-vuelos-directos-y-hotel-con-desayuno-en-buena-ubicacion-por-persona-en-base-doble-desde-buenos-aires-jetsmart-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/para-aprovechar-vuelos-a-estocolmo-en-epoca-de-midsummer-con-equipaje-en-bodega-american-airlines-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/para-emitir-hoy-vuelos-a-madrid-desde-buenos-aires-avianca-rt-p.html",
+  "https://promociones-aereas.com.ar/2026/12/para-emitir-roma-con-equipaje-despachado-desde-buenos-aires-fechas-en-primavera-de-alla-ethiopian-airlines-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/para-emitir-vuelos-baratos-a-nueva-york-desde-buenos-aires-arajet-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/para-emitir-ya-vuelos-a-nueva-york-con-carry-on-desde-buenos-aires-y-en-lindas-fechas-avianca-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/para-emitir-ya-vuelos-directos-a-punta-cana-pagos-en-cuotas-desde-buenos-aires-arajet-rt-p.html",
@@ -537,6 +536,7 @@
   "https://promociones-aereas.com.ar/2026/12/viaja-a-bayahibe-paquetes-hotel-all-inclusive-vuelos-directos-por-persona-en-base-doble-tambien-base-single-triple-y-cuadruple-arajet-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/viaja-a-cartagena-paquetes-vuelos-y-hotel-con-desayuno-desde-buenos-aires-jetsmart-pa-p-2.html",
   "https://promociones-aereas.com.ar/2026/12/viaja-a-florianopolis-paquetes-vuelos-directos-y-hotel-desde-buenos-aires-jetsmart-pa-p.html",
+  "https://promociones-aereas.com.ar/2026/12/viaja-a-maragogi-hay-vuelos-a-recife-con-descuento-desde-buenos-aires-latam-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/viaja-a-natal-paquetes-vuelos-directos-y-hotel-en-ponta-negra-desde-buenos-aires-gol-jetsmart-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/viaja-a-porto-de-galinhas-paquetes-hotel-con-media-pension-vuelos-directos-desde-buenos-aires-por-persona-en-base-triple-jetsmart-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/viaja-a-porto-seguro-en-el-finde-largo-de-pascua-paquetes-vuelo-directo-y-hotel-con-desayuno-desde-buenos-aires-jetsmart-pa-p.html",
@@ -608,6 +608,6 @@
   "TUC-GIG|2027-04-29|2027-05-05": 343.0,
   "TUC-GIG|2027-04-19|2027-04-27": 362.0
  },
- "vueltas_sin_precio": 3,
+ "vueltas_sin_precio": 4,
  "falla_avisada": false
 }
