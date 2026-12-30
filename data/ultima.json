@@ -1,31 +1,14 @@
 {
- "hora": "2026-12-30T00:44+00:00",
+ "hora": "2026-12-30T01:29+00:00",
  "intentadas": 15,
- "con_precio": 1,
+ "con_precio": 0,
  "aviso": false,
  "fallos": {
-  "portada": 11,
-  "sin_resultados_timeout": 3
+  "portada": 15
  },
  "diagnostico": "portada: Google mostró la portada en vez de resultados",
  "objetivo": 400.0,
  "observaciones": 3802,
  "aprendizaje": 0,
- "resultados": [
-  {
-   "origen": "AEP",
-   "destino": "MCZ",
-   "hub": "AEP",
-   "ida": "2027-03-08",
-   "vuelta": "2027-03-14",
-   "precio": 691.0,
-   "nacional": 129.0,
-   "nacional_estimado": false,
-   "total": 820.0,
-   "moneda": "$",
-   "aerolinea": "Gol",
-   "escalas": 1,
-   "nivel": "high"
-  }
- ]
+ "resultados": []
 }
