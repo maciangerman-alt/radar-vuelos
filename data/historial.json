@@ -60910,5 +60910,21 @@
   "nacional_estimado": false,
   "total": 450.0,
   "visto": "2026-12-30T22:32+00:00"
+ },
+ {
+  "origen": "AEP",
+  "destino": "POA",
+  "hub": "AEP",
+  "ida": "2027-02-20",
+  "vuelta": "2027-03-02",
+  "precio": 451.0,
+  "moneda": "$",
+  "aerolinea": "Aerolineas Argentinas",
+  "escalas": 0,
+  "nivel": "typical",
+  "nacional": 128.0,
+  "nacional_estimado": false,
+  "total": 579.0,
+  "visto": "2026-12-31T03:48+00:00"
  }
 ]
