@@ -1,10 +1,5 @@
 [
  {
-  "tipo": "falla",
-  "detalle": "6 vueltas seguidas sin precios. Fallos: {'sin_resultados_timeout': 15}. sin_resultados_timeout: https://www.google.com/sgsync?url=https%3A%2F%2Fwww.google.com%2Ftravel%2Fflights%2Fsearch%3Ftfs%3DGhoSCjIwMjctMDItMjZqBRIDRVpFcgUSA0ZMThoaEgoyMDI3LTAzLTA1agUSA0ZMTnIFEgNFWkVCAQFIAZgBAQ%253D%253D%26tfu%3DEgYIABAAGAA%26hl%3Den%26curr%3DUSD&sig=1798109623_AeR99zmrNp7gk4tT9j25pU",
-  "visto": "2026-12-24T10:53+00:00"
- },
- {
   "tipo": "promo",
   "titulo": "Relax y Naturaleza 🐒 en Florianópolis 🌴 Vuelos Directos a partir de U$D 288 Con Carry On desde Buenos Aires",
   "precio": 288.0,
@@ -392,5 +387,10 @@
   "tipo": "falla",
   "detalle": "6 vueltas seguidas sin precios. Fallos: {'portada': 15}. portada: Google mostró la portada en vez de resultados",
   "visto": "2026-12-31T03:03+00:00"
+ },
+ {
+  "tipo": "falla",
+  "detalle": "6 vueltas seguidas sin precios. Fallos: {'portada': 14, 'sin_resultados_timeout': 1}. portada: Google mostró la portada en vez de resultados",
+  "visto": "2026-12-31T12:49+00:00"
  }
 ]
