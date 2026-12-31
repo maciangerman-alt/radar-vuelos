@@ -1,5 +1,5 @@
 {
- "cursor": 798,
+ "cursor": 810,
  "nacionales": {
   "TUC-AEP|2027-02-17|2027-02-25": 119.0,
   "TUC-AEP|2027-02-09|2027-02-19": 140.0,
@@ -303,8 +303,6 @@
   "clave": "TUC-GIG|2027-04-19|2027-04-27"
  },
  "promos_vistas": [
-  "https://promociones-aereas.com.ar/2026/12/increible-toronto-canada-desde-buenos-aires-arajet-rt-p.html",
-  "https://promociones-aereas.com.ar/2026/12/increible-vuelos-directos-a-miami-con-carry-on-y-con-opciones-en-cuotas-delta-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/increible-vuelos-directos-a-miami-con-carry-on-y-opciones-en-cuotas-american-airlines-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/increibles-tarifas-hoteles-en-maragogi-por-noche-en-base-doble-ho-p-2.html",
   "https://promociones-aereas.com.ar/2026/12/increibles-tarifas-hoteles-en-maragogi-por-noche-en-base-doble-ho-p-3.html",
@@ -343,6 +341,7 @@
   "https://promociones-aereas.com.ar/2026/12/madrid-desde-aeroparque-avianca-rt-p-2.html",
   "https://promociones-aereas.com.ar/2026/12/madrid-desde-aeroparque-avianca-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/madrid-desde-bs-as-con-carry-on-latam.html",
+  "https://promociones-aereas.com.ar/2026/12/madrid-desde-buenos-aires-abril-a-agosto-avianca-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/madrid-desde-buenos-aires-opciones-en-verano-de-alla-avianca-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/madrid-directo-vuelos-desde-buenos-aires-iberia-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/madrid-en-verano-desde-buenos-aires-avianca-rt-p.html",
@@ -486,6 +485,7 @@
   "https://promociones-aereas.com.ar/2026/12/rio-desde-cordoba-vuelos-directos-en-tres-cuotas-jetsmart-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/rio-en-verano-vuelos-directos-con-carry-on-desde-buenos-aires-aerolineas-argentinas-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/rio-te-espera-vuelos-directos-con-carry-on-desde-aeroparque-gol-latam-rt-p.html",
+  "https://promociones-aereas.com.ar/2026/12/rio-te-espera-vuelos-directos-con-carry-on-opciones-en-cuotas-aerolineas-argentinas-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/riviera-maya-paquetes-hotel-grand-palladium-all-inclusive-y-vuelos-directos-desde-buenos-aires-aerolineas-argentinas-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/roma-directo-desde-buenos-aires-con-carry-on-incluido-aerolineas-argentinas-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/sabes-como-conseguir-las-mejores-para-los-tickets-a-universal-studios-orlando-te-lo-contamos-aca-ac-p.html",
@@ -608,6 +608,6 @@
   "TUC-GIG|2027-04-29|2027-05-05": 343.0,
   "TUC-GIG|2027-04-19|2027-04-27": 362.0
  },
- "vueltas_sin_precio": 6,
+ "vueltas_sin_precio": 7,
  "falla_avisada": true
 }
