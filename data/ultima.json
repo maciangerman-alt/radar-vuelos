@@ -1,14 +1,91 @@
 {
- "hora": "2026-12-31T15:49+00:00",
+ "hora": "2026-12-31T16:34+00:00",
  "intentadas": 15,
- "con_precio": 0,
+ "con_precio": 5,
  "aviso": false,
  "fallos": {
-  "portada": 15
+  "sin_resultados_timeout": 4,
+  "portada": 6
  },
- "diagnostico": "portada: Google mostró la portada en vez de resultados",
+ "diagnostico": "sin_resultados_timeout: Buenos Aires to Florianópolis | Google Flights",
  "objetivo": 400.0,
- "observaciones": 3810,
+ "observaciones": 3815,
  "aprendizaje": 0,
- "resultados": []
+ "resultados": [
+  {
+   "origen": "TUC",
+   "destino": "GIG",
+   "hub": null,
+   "ida": "2027-04-19",
+   "vuelta": "2027-04-27",
+   "precio": 463.0,
+   "nacional": 0.0,
+   "nacional_estimado": false,
+   "total": 463.0,
+   "moneda": "$",
+   "aerolinea": "JetSMART",
+   "escalas": 1,
+   "nivel": "typical"
+  },
+  {
+   "origen": "TUC",
+   "destino": "GIG",
+   "hub": null,
+   "ida": "2027-04-29",
+   "vuelta": "2027-05-05",
+   "precio": 476.0,
+   "nacional": 0.0,
+   "nacional_estimado": false,
+   "total": 476.0,
+   "moneda": "$",
+   "aerolinea": "JetSMART",
+   "escalas": 2,
+   "nivel": "typical"
+  },
+  {
+   "origen": "AEP",
+   "destino": "GIG",
+   "hub": "AEP",
+   "ida": "2027-03-08",
+   "vuelta": "2027-03-14",
+   "precio": 418.0,
+   "nacional": 129.0,
+   "nacional_estimado": false,
+   "total": 547.0,
+   "moneda": "$",
+   "aerolinea": "JetSMART",
+   "escalas": 0,
+   "nivel": "high"
+  },
+  {
+   "origen": "AEP",
+   "destino": "NVT",
+   "hub": "AEP",
+   "ida": "2027-02-28",
+   "vuelta": "2027-03-09",
+   "precio": 548.0,
+   "nacional": 105.0,
+   "nacional_estimado": false,
+   "total": 653.0,
+   "moneda": "$",
+   "aerolinea": "LATAM",
+   "escalas": 1,
+   "nivel": "typical"
+  },
+  {
+   "origen": "AEP",
+   "destino": "REC",
+   "hub": "AEP",
+   "ida": "2027-01-07",
+   "vuelta": "2027-01-13",
+   "precio": 831.0,
+   "nacional": 172.0,
+   "nacional_estimado": false,
+   "total": 1003.0,
+   "moneda": "$",
+   "aerolinea": "LATAM",
+   "escalas": 1,
+   "nivel": "typical"
+  }
+ ]
 }
