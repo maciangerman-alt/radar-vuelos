@@ -60926,5 +60926,37 @@
   "nacional_estimado": false,
   "total": 579.0,
   "visto": "2026-12-31T03:48+00:00"
+ },
+ {
+  "origen": "AEP",
+  "destino": "POA",
+  "hub": "AEP",
+  "ida": "2027-01-07",
+  "vuelta": "2027-01-17",
+  "precio": 627.0,
+  "moneda": "$",
+  "aerolinea": "LATAM",
+  "escalas": 1,
+  "nivel": "high",
+  "nacional": 185.0,
+  "nacional_estimado": false,
+  "total": 812.0,
+  "visto": "2026-12-31T08:18+00:00"
+ },
+ {
+  "origen": "AEP",
+  "destino": "NAT",
+  "hub": "AEP",
+  "ida": "2027-01-23",
+  "vuelta": "2027-02-02",
+  "precio": 875.0,
+  "moneda": "$",
+  "aerolinea": "Gol",
+  "escalas": 2,
+  "nivel": "typical",
+  "nacional": 154.0,
+  "nacional_estimado": false,
+  "total": 1029.0,
+  "visto": "2026-12-31T08:18+00:00"
  }
 ]

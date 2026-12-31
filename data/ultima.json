@@ -1,14 +1,46 @@
 {
- "hora": "2026-12-31T07:33+00:00",
+ "hora": "2026-12-31T08:18+00:00",
  "intentadas": 15,
- "con_precio": 0,
+ "con_precio": 2,
  "aviso": false,
  "fallos": {
-  "sin_resultados_timeout": 15
+  "portada": 11,
+  "sin_resultados_timeout": 2
  },
- "diagnostico": "sin_resultados_timeout: https://www.google.com/sgsync?url=https%3A%2F%2Fwww.google.com%2Ftravel%2Fflights%2Fsearch%3Ftfs%3DGhoSCjIwMjctMDItMjZqBRIDRVpFcgUSA0ZMThoaEgoyMDI3LTAzLTA1agUSA0ZMTnIFEgNFWkVCAQFIAZgBAQ%253D%253D%26tfu%3DEgYIABAAGAA%26hl%3Den%26curr%3DUSD&sig=1798702438_AeR99zkoGfSam91WI9YleB",
+ "diagnostico": "portada: Google mostró la portada en vez de resultados",
  "objetivo": 400.0,
- "observaciones": 3808,
+ "observaciones": 3810,
  "aprendizaje": 0,
- "resultados": []
+ "resultados": [
+  {
+   "origen": "AEP",
+   "destino": "POA",
+   "hub": "AEP",
+   "ida": "2027-01-07",
+   "vuelta": "2027-01-17",
+   "precio": 627.0,
+   "nacional": 185.0,
+   "nacional_estimado": false,
+   "total": 812.0,
+   "moneda": "$",
+   "aerolinea": "LATAM",
+   "escalas": 1,
+   "nivel": "high"
+  },
+  {
+   "origen": "AEP",
+   "destino": "NAT",
+   "hub": "AEP",
+   "ida": "2027-01-23",
+   "vuelta": "2027-02-02",
+   "precio": 875.0,
+   "nacional": 154.0,
+   "nacional_estimado": false,
+   "total": 1029.0,
+   "moneda": "$",
+   "aerolinea": "Gol",
+   "escalas": 2,
+   "nivel": "typical"
+  }
+ ]
 }
