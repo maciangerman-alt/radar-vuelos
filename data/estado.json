@@ -1,5 +1,5 @@
 {
- "cursor": 834,
+ "cursor": 846,
  "nacionales": {
   "TUC-AEP|2027-02-17|2027-02-25": 119.0,
   "TUC-AEP|2027-02-09|2027-02-19": 140.0,
@@ -303,9 +303,6 @@
   "clave": "TUC-GIG|2027-04-19|2027-04-27"
  },
  "promos_vistas": [
-  "https://promociones-aereas.com.ar/2026/12/jerico-jerico-je-ri-coa-coa-ra-paquetes-desde-bs-as-por-persona-en-base-doble-latam-pa-p.html",
-  "https://promociones-aereas.com.ar/2026/12/johannesburgo-con-carry-on-desde-buenos-aires-latam-rt-p.html",
-  "https://promociones-aereas.com.ar/2026/12/la-nueva-joya-de-brasil-vuelos-a-espirito-santo-con-carry-on-desde-aeroparque-gol-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/la-reserva-virgin-lodge-en-primavera-con-balcon-y-en-cuotas-ho-p.html",
   "https://promociones-aereas.com.ar/2026/12/las-mejores-actividades-para-hacer-en-miami-en-espanol-ac-p-2.html",
   "https://promociones-aereas.com.ar/2026/12/las-mejores-actividades-para-hacer-en-paris-con-descuentos-ac-p.html",
@@ -395,6 +392,7 @@
   "https://promociones-aereas.com.ar/2026/12/pa-que-ta-zo-isla-de-samana-rep-dominicana-en-all-inclusive-con-vuelo-directo-desde-bs-as-por-persona-en-base-doble-arajet-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/papa-noel-asistencia-al-viajero-compra-hoy-y-tenes-tu-asistencia-para-todo-el-ano-av-p.html",
   "https://promociones-aereas.com.ar/2026/12/paquetazos-a-buzios-desde-bs-as-por-persona-en-base-doble-gol-jetsmart.html",
+  "https://promociones-aereas.com.ar/2026/12/paquetazos-a-buzios-vuelos-directo-y-hotel-con-desayuno-desde-buenos-aires-gol-jetsmart-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/paquetazos-a-buzios-vuelos-directos-con-carry-on-y-hotel-con-desayuno-por-persona-en-base-doble-desde-buenos-aires-aerolineas-argentinas-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/paquetazos-a-buzios-vuelos-directos-y-alojamiento-desde-buenos-aires-pagalo-en-cuotas-gol-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/paquetazos-a-buzios-vuelos-directos-y-hotel-con-desayuno-desde-buenos-aires-gol-pa-p.html",
@@ -508,6 +506,7 @@
   "https://promociones-aereas.com.ar/2026/12/tremendos-paquetes-a-maragogi-vuelos-directos-y-hotel-con-desayuno-desde-buenos-aires-jetsmart-l-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/tremendos-paquetes-a-paraty-vuelos-directos-y-hotel-con-desayuno-desde-buenos-aires-gol-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/tremendos-paquetes-a-porto-de-galinhas-vuelos-y-hotel-con-desayuno-desde-buenos-aires-jetsmart-latam-pa-p-2.html",
+  "https://promociones-aereas.com.ar/2026/12/tremendos-paquetes-all-inclusive-a-cancun-y-con-vuelo-directo-desde-bs-as-aerolineas-argentinas-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/tremendos-vuelos-a-isla-de-san-andres-desde-bs-as-el-caribe-colombiano-te-espera-latam-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/tremendos-vuelos-a-natal-con-carry-on-ideal-para-recorrer-praia-da-pipa-y-el-nordeste-brasileno-latam-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/tremendos-vuelos-a-washington-desde-bs-as-delta-airlines-rt-p.html",
@@ -515,6 +514,7 @@
   "https://promociones-aereas.com.ar/2026/12/ultimas-horas-de-esta-promo-asistencia-al-viajero-av-p.html",
   "https://promociones-aereas.com.ar/2026/12/ultimas-horas-vuelos-al-caribe-y-miami-con-descuento-aerolineas-argentinas-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/ultimo-dia-asistencia-al-viajero-off-tanto-en-coberturas-anuales-como-diarias-y-con-cuotas-av-p.html",
+  "https://promociones-aereas.com.ar/2026/12/ultimo-multi-del-ano-roma-con-regreso-desde-madrid-a-buenos-aires-lufthansa-md-p.html",
   "https://promociones-aereas.com.ar/2026/12/un-lujo-paquetes-a-punta-cana-hotel-riu-all-inclusive-vuelos-directos-desde-buenos-aires-arajet-pa-p.html",
   "https://promociones-aereas.com.ar/2026/12/una-locura-vuelos-a-miami-con-carry-on-desde-buenos-aires-en-primavera-de-alla-copa-airlines-rt-p.html",
   "https://promociones-aereas.com.ar/2026/12/uno-de-los-hoteles-mas-buscados-eagle-aruba-resort-tiene-descuento-en-un-pago-o-cuotas-con-tarifa-flexible-ho-p.html",
@@ -608,6 +608,6 @@
   "TUC-GIG|2027-04-29|2027-05-05": 343.0,
   "TUC-GIG|2027-04-19|2027-04-27": 362.0
  },
- "vueltas_sin_precio": 9,
+ "vueltas_sin_precio": 10,
  "falla_avisada": true
 }
