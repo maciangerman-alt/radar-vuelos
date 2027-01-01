@@ -1,61 +1,14 @@
 {
- "hora": "2027-01-01T18:52+00:00",
+ "hora": "2027-01-01T19:37+00:00",
  "intentadas": 15,
- "con_precio": 3,
+ "con_precio": 0,
  "aviso": false,
  "fallos": {
-  "sin_resultados_timeout": 3,
-  "portada": 9
+  "sin_resultados_timeout": 15
  },
- "diagnostico": "sin_resultados_timeout: Buenos Aires to Florianópolis | Google Flights",
+ "diagnostico": "sin_resultados_timeout: https://www.google.com/sgsync?url=https%3A%2F%2Fwww.google.com%2Ftravel%2Fflights%2Fsearch%3Ftfs%3DGhoSCjIwMjctMDItMjZqBRIDRVpFcgUSA0ZMThoaEgoyMDI3LTAzLTA1agUSA0ZMTnIFEgNFWkVCAQFIAZgBAQ%253D%253D%26tfu%3DEgYIABAAGAA%26hl%3Den%26curr%3DUSD&sig=1798832253_AeR99znx8KJJnBetB9Be0l",
  "objetivo": 400.0,
  "observaciones": 3825,
  "aprendizaje": 0,
- "resultados": [
-  {
-   "origen": "EZE",
-   "destino": "GIG",
-   "hub": "EZE",
-   "ida": "2027-02-22",
-   "vuelta": "2027-03-02",
-   "precio": 397.0,
-   "nacional": 96.0,
-   "nacional_estimado": false,
-   "total": 493.0,
-   "moneda": "$",
-   "aerolinea": "British Airways",
-   "escalas": 0,
-   "nivel": "typical"
-  },
-  {
-   "origen": "EZE",
-   "destino": "MCZ",
-   "hub": "EZE",
-   "ida": "2027-04-01",
-   "vuelta": "2027-04-07",
-   "precio": 556.0,
-   "nacional": 119.0,
-   "nacional_estimado": false,
-   "total": 675.0,
-   "moneda": "$",
-   "aerolinea": "JetSMART",
-   "escalas": 0,
-   "nivel": "typical"
-  },
-  {
-   "origen": "AEP",
-   "destino": "GRU",
-   "hub": "AEP",
-   "ida": "2027-01-27",
-   "vuelta": "2027-02-04",
-   "precio": 629.0,
-   "nacional": 159.0,
-   "nacional_estimado": false,
-   "total": 788.0,
-   "moneda": "$",
-   "aerolinea": "LATAM",
-   "escalas": 1,
-   "nivel": "typical"
-  }
- ]
+ "resultados": []
 }
