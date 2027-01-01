@@ -1,106 +1,14 @@
 {
- "hora": "2027-01-01T01:35+00:00",
+ "hora": "2027-01-01T02:20+00:00",
  "intentadas": 15,
- "con_precio": 6,
+ "con_precio": 0,
  "aviso": false,
  "fallos": {
-  "sin_resultados_timeout": 5,
-  "portada": 4
+  "portada": 15
  },
- "diagnostico": "sin_resultados_timeout: Buenos Aires to Maceió | Google Flights",
+ "diagnostico": "portada: Google mostró la portada en vez de resultados",
  "objetivo": 400.0,
  "observaciones": 3822,
  "aprendizaje": 0,
- "resultados": [
-  {
-   "origen": "EZE",
-   "destino": "FLN",
-   "hub": "EZE",
-   "ida": "2027-02-26",
-   "vuelta": "2027-03-05",
-   "precio": 322.0,
-   "nacional": 105.0,
-   "nacional_estimado": false,
-   "total": 427.0,
-   "moneda": "$",
-   "aerolinea": "JetSMART",
-   "escalas": 0,
-   "nivel": "typical"
-  },
-  {
-   "origen": "TUC",
-   "destino": "GIG",
-   "hub": null,
-   "ida": "2027-04-19",
-   "vuelta": "2027-04-27",
-   "precio": 463.0,
-   "nacional": 0.0,
-   "nacional_estimado": false,
-   "total": 463.0,
-   "moneda": "$",
-   "aerolinea": "JetSMART",
-   "escalas": 1,
-   "nivel": "typical"
-  },
-  {
-   "origen": "TUC",
-   "destino": "GIG",
-   "hub": null,
-   "ida": "2027-04-29",
-   "vuelta": "2027-05-05",
-   "precio": 476.0,
-   "nacional": 0.0,
-   "nacional_estimado": false,
-   "total": 476.0,
-   "moneda": "$",
-   "aerolinea": "JetSMART",
-   "escalas": 2,
-   "nivel": "typical"
-  },
-  {
-   "origen": "AEP",
-   "destino": "GIG",
-   "hub": "AEP",
-   "ida": "2027-01-25",
-   "vuelta": "2027-01-31",
-   "precio": 546.0,
-   "nacional": 172.0,
-   "nacional_estimado": false,
-   "total": 718.0,
-   "moneda": "$",
-   "aerolinea": "JetSMART",
-   "escalas": 0,
-   "nivel": "typical"
-  },
-  {
-   "origen": "EZE",
-   "destino": "NVT",
-   "hub": "EZE",
-   "ida": "2027-03-20",
-   "vuelta": "2027-03-30",
-   "precio": 707.0,
-   "nacional": 132.0,
-   "nacional_estimado": false,
-   "total": 839.0,
-   "moneda": "$",
-   "aerolinea": "Gol",
-   "escalas": 2,
-   "nivel": "high"
-  },
-  {
-   "origen": "AEP",
-   "destino": "REC",
-   "hub": "AEP",
-   "ida": "2027-01-05",
-   "vuelta": "2027-01-13",
-   "precio": 1046.0,
-   "nacional": 466.0,
-   "nacional_estimado": false,
-   "total": 1512.0,
-   "moneda": "$",
-   "aerolinea": "LATAM",
-   "escalas": 1,
-   "nivel": "high"
-  }
- ]
+ "resultados": []
 }
