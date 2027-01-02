@@ -1,15 +1,76 @@
 {
- "hora": "2027-01-02T03:08+00:00",
+ "hora": "2027-01-02T03:53+00:00",
  "intentadas": 15,
- "con_precio": 0,
+ "con_precio": 4,
  "aviso": false,
  "fallos": {
-  "portada": 14,
-  "sin_resultados_timeout": 1
+  "portada": 8,
+  "sin_resultados_timeout": 3
  },
  "diagnostico": "portada: Google mostró la portada en vez de resultados",
  "objetivo": 400.0,
- "observaciones": 3826,
+ "observaciones": 3830,
  "aprendizaje": 0,
- "resultados": []
+ "resultados": [
+  {
+   "origen": "TUC",
+   "destino": "GRU",
+   "hub": null,
+   "ida": "2027-02-02",
+   "vuelta": "2027-02-08",
+   "precio": 651.0,
+   "nacional": 0.0,
+   "nacional_estimado": false,
+   "total": 651.0,
+   "moneda": "$",
+   "aerolinea": "Aerolineas Argentinas",
+   "escalas": 1,
+   "nivel": "typical"
+  },
+  {
+   "origen": "EZE",
+   "destino": "NAT",
+   "hub": "EZE",
+   "ida": "2027-03-02",
+   "vuelta": "2027-03-08",
+   "precio": 610.0,
+   "nacional": 105.0,
+   "nacional_estimado": false,
+   "total": 715.0,
+   "moneda": "$",
+   "aerolinea": "LATAM",
+   "escalas": 1,
+   "nivel": "typical"
+  },
+  {
+   "origen": "AEP",
+   "destino": "MCZ",
+   "hub": "AEP",
+   "ida": "2027-04-27",
+   "vuelta": "2027-05-07",
+   "precio": 643.0,
+   "nacional": 102.0,
+   "nacional_estimado": false,
+   "total": 745.0,
+   "moneda": "$",
+   "aerolinea": "LATAM",
+   "escalas": 1,
+   "nivel": "high"
+  },
+  {
+   "origen": "TUC",
+   "destino": "GIG",
+   "hub": null,
+   "ida": "2027-01-19",
+   "vuelta": "2027-01-25",
+   "precio": 869.0,
+   "nacional": 0.0,
+   "nacional_estimado": false,
+   "total": 869.0,
+   "moneda": "$",
+   "aerolinea": "Aerolineas Argentinas",
+   "escalas": 1,
+   "nivel": "typical"
+  }
+ ]
 }
