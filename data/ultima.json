@@ -1,14 +1,61 @@
 {
- "hora": "2027-01-02T09:54+00:00",
+ "hora": "2027-01-02T10:39+00:00",
  "intentadas": 15,
- "con_precio": 0,
+ "con_precio": 3,
  "aviso": false,
  "fallos": {
-  "sin_resultados_timeout": 15
+  "sin_resultados_timeout": 4,
+  "portada": 8
  },
- "diagnostico": "sin_resultados_timeout: https://www.google.com/sgsync?url=https%3A%2F%2Fwww.google.com%2Ftravel%2Fflights%2Fsearch%3Ftfs%3DGhoSCjIwMjctMDItMjZqBRIDRVpFcgUSA0ZMThoaEgoyMDI3LTAzLTA1agUSA0ZMTnIFEgNFWkVCAQFIAZgBAQ%253D%253D%26tfu%3DEgYIABAAGAA%26hl%3Den%26curr%3DUSD&sig=1798883678_AeR99znv4s7q7SowI97k0g",
+ "diagnostico": "sin_resultados_timeout: Buenos Aires to Florianópolis | Google Flights",
  "objetivo": 400.0,
- "observaciones": 3830,
+ "observaciones": 3833,
  "aprendizaje": 0,
- "resultados": []
+ "resultados": [
+  {
+   "origen": "AEP",
+   "destino": "POA",
+   "hub": "AEP",
+   "ida": "2027-02-06",
+   "vuelta": "2027-02-14",
+   "precio": 487.0,
+   "nacional": 177.0,
+   "nacional_estimado": false,
+   "total": 664.0,
+   "moneda": "$",
+   "aerolinea": "Aerolineas Argentinas",
+   "escalas": 0,
+   "nivel": "high"
+  },
+  {
+   "origen": "EZE",
+   "destino": "NVT",
+   "hub": "EZE",
+   "ida": "2027-02-18",
+   "vuelta": "2027-02-25",
+   "precio": 937.0,
+   "nacional": 119.0,
+   "nacional_estimado": false,
+   "total": 1056.0,
+   "moneda": "$",
+   "aerolinea": "LATAM",
+   "escalas": 1,
+   "nivel": "high"
+  },
+  {
+   "origen": "EZE",
+   "destino": "REC",
+   "hub": "EZE",
+   "ida": "2027-01-17",
+   "vuelta": "2027-01-26",
+   "precio": 945.0,
+   "nacional": 182.0,
+   "nacional_estimado": false,
+   "total": 1127.0,
+   "moneda": "$",
+   "aerolinea": "LATAM",
+   "escalas": 1,
+   "nivel": "high"
+  }
+ ]
 }
